@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "gpus under",
+ "secondary_keywords": [
+  "best gpus under $500 for 1440p",
+  "gpus under $400 worth buying in 2026",
+  "gpus under 300 for 1080p gaming",
+  "cheapest gpu for 1440p 144hz"
+ ],
+ "search_intent": "The reader wants a short, trustworthy list of specific graphics cards that deliver smooth 1440p gaming without crossing $600, plus clear guidance on which price tier and VRAM level actually fits their monitor, PSU and games.",
+ "h2_sections": [
+  {
+   "h2": "Best GPUs Under $600 at a Glance (2026 Price-to-Performance Table)",
+   "h3_points": [
+    "Street price vs MSRP snapshot by tier",
+    "1440p average FPS and 1% lows per card",
+    "VRAM, TDP and PSU minimum columns"
+   ],
+   "purpose": "Deliver the direct answer above the fold with a scannable comparison table so readers get picks and numbers before any prose."
+  },
+  {
+   "h2": "Why $600 Is the 1440p Sweet Spot in 2026",
+   "h3_points": [
+    "Cost per frame curve flattens past $600",
+    "Upscaling + frame gen changed the VRAM math",
+    "Where 1440p high-refresh stops being GPU-limited"
+   ],
+   "purpose": "Explain the mechanics behind the budget ceiling so the recommendation feels reasoned rather than arbitrary, and justify skipping flagship tiers."
+  },
+  {
+   "h2": "Top GPUs Under $600: Our Ranked Picks",
+   "h3_points": [
+    "Best overall: RTX 5070 / RX 9070 class",
+    "Best value: RX 9060 XT 16GB and Arc B580",
+    "Best compact/low-power: RTX 5060 Ti 16GB"
+   ],
+   "purpose": "Give named products with concrete strengths, weaknesses, ideal buyer and real-world 1440p behavior including ray tracing and upscaling quality."
+  },
+  {
+   "h2": "GPUs Under $500, Under $400 and Under $300: What You Actually Give Up",
+   "h3_points": [
+    "Tier-by-tier settings compromises at 1440p",
+    "8GB vs 16GB texture stutter examples",
+    "When dropping to 1080p is the smarter buy"
+   ],
+   "purpose": "Capture the long-tail budget queries honestly by mapping each lower price band to realistic expectations instead of overpromising."
+  },
+  {
+   "h2": "Key Buying Factors Before You Add to Cart",
+   "h3_points": [
+    "VRAM headroom, bus width and PCIe lanes",
+    "PSU wattage, connectors and case clearance",
+    "CPU bottleneck, monitor refresh and warranty"
+   ],
+   "purpose": "Cover compatibility and system-balance checks that determine whether a sub-$600 card performs as advertised in the reader's actual build."
+  },
+  {
+   "h2": "Common Mistakes When Shopping for GPUs Under $600",
+   "h3_points": [
+    "Buying 8GB variants to save $40",
+    "Trusting launch MSRPs and gray-market listings",
+    "Ignoring used-mining and ex-OEM card risks"
+   ],
+   "purpose": "Prevent costly purchase errors and returns, building trust through candid warnings about pricing traps and spec-sheet marketing."
+  },
+  {
+   "h2": "Practical Tips to Squeeze More 1440p Frames From a Budget GPU",
+   "h3_points": [
+    "Undervolt and power-limit tuning workflow",
+    "DLSS/FSR/XeSS quality-mode presets that look native",
+    "Timing buys around sales and new launches"
+   ],
+   "purpose": "Provide actionable post-purchase optimization and deal-timing advice that increases reader satisfaction and time on page."
+  }
+ ],
+ "faq_questions": [
+  "What is the best GPU under $600 for 1440p gaming in 2026?",
+  "Is 8GB of VRAM still enough for 1440p, or do I need 16GB?",
+  "Are GPUs under $300 or under $400 capable of 1440p at all?",
+  "Should I buy an NVIDIA, AMD or Intel card at this price point?",
+  "Is a used or previous-generation GPU a better deal than a new sub-$600 card?"
+ ],
+ "bottom_line_angle": "For most 1440p players a 16GB card in the $450–$600 band is the honest sweet spot — spend toward VRAM and cooler quality rather than chasing the cheapest SKU, and if your budget caps out under $400, plan on 1080p or aggressive upscaling instead of pretending otherwise."
+}

@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "bike lights",
+ "secondary_keywords": [
+  "bike lights rechargeable",
+  "bike lights for night riding",
+  "bike lights led",
+  "front and rear bike light set usb"
+ ],
+ "search_intent": "Commercial-investigation shoppers want a short, trustworthy list of USB-rechargeable front and rear bike light sets that make them visible to traffic (and optionally light the road), with real lumen/runtime specs, prices and honest trade-offs before buying.",
+ "h2_sections": [
+  {
+   "h2": "Best Bike Lights of 2026: Quick Answer and Comparison Table",
+   "h3_points": [
+    "Top 5 USB sets at a glance",
+    "Lumens, runtime, price, mount type",
+    "Best overall vs best budget vs best night-riding"
+   ],
+   "purpose": "Satisfy the direct-answer intent in the first screen with a scannable spec table and clear category winners."
+  },
+  {
+   "h2": "How Bike Lights Actually Work: Being Seen vs Seeing the Road",
+   "h3_points": [
+    "Visibility-first vs road illumination",
+    "Lumens vs lux vs beam pattern",
+    "Why reflectors and cat's eyes still matter"
+   ],
+   "purpose": "Ground the reader in the three real purposes of bicycle lighting so they stop over-buying lumens for commuting and under-buying for unlit roads."
+  },
+  {
+   "h2": "The Best Rechargeable Bike Lights We Recommend (Front and Rear Sets)",
+   "h3_points": [
+    "Commuter sets: Cygolite Dash/Hotshot, Lezyne Strip Drive, Knog Blinder",
+    "Night-riding front lights: Lezyne Macro Drive, Exposure Strada, Magicshine Monteer",
+    "Budget USB picks: CatEye AMPP/OMNI, Niterider Swift, Ravemen CR series"
+   ],
+   "purpose": "Deliver named, verifiable product recommendations grouped by use case with pros, cons and who each suits."
+  },
+  {
+   "h2": "Key Buying Factors for LED Bike Lights",
+   "h3_points": [
+    "Runtime on steady vs flash mode",
+    "USB-C charging, battery indicator, IP rating",
+    "Mount security, side visibility, legal flash rules"
+   ],
+   "purpose": "Give a decision framework covering the specs that actually change daily usability, not marketing numbers."
+  },
+  {
+   "h2": "Common Bike Light Mistakes That Cost You Visibility",
+   "h3_points": [
+    "Blinding oncoming traffic with mis-aimed beams",
+    "Trusting claimed lumens and 'daylight visible' hype",
+    "Rear-only setups and dead-battery surprises"
+   ],
+   "purpose": "Pre-empt the errors that lead to returns, near-misses and bad reviews, building trust and reducing buyer regret."
+  },
+  {
+   "h2": "Practical Setup Tips: Mounting, Aiming and Charging Routine",
+   "h3_points": [
+    "Aim the cutoff below driver eye line",
+    "Two-light redundancy and helmet backup",
+    "Weekly charge habit and winter battery care"
+   ],
+   "purpose": "Provide actionable post-purchase guidance that increases dwell time and supports internal links to maintenance content."
+  },
+  {
+   "h2": "Where to Buy Bike Lights: Amazon, Halfords, Kmart or Local Shops",
+   "h3_points": [
+    "Online range vs in-store fitting help",
+    "Warranty, returns and counterfeit risk",
+    "Price bands worth paying for"
+   ],
+   "purpose": "Capture retailer-intent queries honestly, explaining when a local shop is worth the premium over online listings."
+  }
+ ],
+ "faq_questions": [
+  "How many lumens do I actually need for commuting versus night riding on unlit roads?",
+  "Are flashing bike lights legal, and are they better than steady mode?",
+  "How long do USB-rechargeable bike lights last per charge and per year?",
+  "Do I need a rear light if my bike already has reflectors?",
+  "Can I use a cheap USB bike light set from Amazon or Kmart safely?"
+ ],
+ "bottom_line_angle": "For most riders a $40-$80 USB-C front and rear set with a shaped, aimable beam and honest runtime beats a 2000-lumen monster; buy for being seen first, add road-illuminating power only if you regularly ride unlit routes, and always run a backup rear light."
+}

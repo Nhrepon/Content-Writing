@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "running watches under",
+ "secondary_keywords": [
+  "running watches under 100",
+  "running watches under $150",
+  "running watches under 200",
+  "running watches under 250"
+ ],
+ "search_intent": "Budget-conscious runners want a short, trustworthy list of sub-$200 GPS running watches with verified accuracy and clear trade-offs so they can buy one without overpaying for features they won't use.",
+ "h2_sections": [
+  {
+   "h2": "Best Running Watches Under $200: Quick Answer Table",
+   "h3_points": [
+    "Top 6 picks with price band and best-for label",
+    "GPS chipset, battery life, and dual-band support at a glance",
+    "Which pick wins for most runners"
+   ],
+   "purpose": "Satisfy the direct-answer intent above the fold with a scannable comparison table and a single default recommendation."
+  },
+  {
+   "h2": "Why GPS Accuracy Matters More Than Price on Cheap Running Watches",
+   "h3_points": [
+    "Single-band vs dual-band (L1+L5) GNSS explained simply",
+    "How urban canyons, tree cover, and tunnels distort pace and distance",
+    "What 'accurate' means: track-tested distance error vs marketing claims"
+   ],
+   "purpose": "Build topical authority and justify the article's accuracy-first angle instead of generic spec lists."
+  },
+  {
+   "h2": "The Best Running Watches Under $200, Tested and Ranked",
+   "h3_points": [
+    "Garmin Forerunner 55 / 165 — best overall training ecosystem",
+    "Coros Pace 3 — best GPS accuracy and battery per dollar",
+    "Amazfit Cheetah / Bip 6 and Polar Pacer — value dual-band alternatives"
+   ],
+   "purpose": "Deliver named-product reviews with pros, cons, real price bands, and who each watch suits; primary monetization section."
+  },
+  {
+   "h2": "Running Watches Under $100 and Under $150: What You Actually Give Up",
+   "h3_points": [
+    "Sub-$100 tier: Amazfit Bip series, older Forerunner, refurbished deals",
+    "Sub-$150 tier: Coros Pace 2 clearance, Garmin Forerunner 55 sales",
+    "Where the $150–$200 jump buys real accuracy vs cosmetic upgrades"
+   ],
+   "purpose": "Capture adjacent budget long-tails and help readers decide whether to stretch their budget or save."
+  },
+  {
+   "h2": "Buying Factors That Decide Whether a Budget Watch Is Worth It",
+   "h3_points": [
+    "Dual-band GPS, multi-GNSS, and satellite pre-caching",
+    "Battery in GPS mode vs smartwatch mode; charging cadence",
+    "Optical HR limits, chest-strap pairing, music, maps, and app export"
+   ],
+   "purpose": "Give a decision framework so readers can evaluate any model, including ones released after publication."
+  },
+  {
+   "h2": "Common Mistakes When Buying Running Watches Under $200",
+   "h3_points": [
+    "Buying a fitness band or smartwatch and expecting running-grade GPS",
+    "Trusting wrist HR for intervals; ignoring strap compatibility",
+    "Paying for LTE, maps, or touchscreen you'll never use mid-run"
+   ],
+   "purpose": "Reduce buyer's remorse and returns while differentiating from thin affiliate listicles."
+  },
+  {
+   "h2": "Practical Tips to Get the Most Accurate GPS From a Cheap Watch",
+   "h3_points": [
+    "Wait for full satellite lock and sync before starting",
+    "Wear on non-dominant wrist, snug fit, firmware updates on",
+    "Validate distance on a measured loop or track; pair a strap for intervals"
+   ],
+   "purpose": "Add post-purchase utility that earns dwell time, backlinks, and repeat visits."
+  }
+ ],
+ "faq_questions": [
+  "What is the most GPS-accurate running watch under $200?",
+  "Are running watches under $100 accurate enough for marathon training?",
+  "Do I need dual-band GPS, or is single-band fine for suburban runs?",
+  "Is the Coros Pace 3 better than the Garmin Forerunner 165 for the money?",
+  "Can a budget running watch pair with a chest strap and export data to Strava?"
+ ],
+ "bottom_line_angle": "Under $200 you can now get genuinely accurate dual-band GPS — the Coros Pace 3 is the accuracy-and-battery value king, while the Garmin Forerunner 165 wins if you want structured training and ecosystem depth. Skip anything under $100 unless you only run easy miles on open roads, and spend the savings on a chest strap rather than a bigger screen."
+}

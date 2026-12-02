@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "portable chargers",
+ "secondary_keywords": [
+  "portable EV chargers for emergencies",
+  "Level 1 portable EV charger 120V",
+  "best portable chargers for electric cars",
+  "portable EV charger with NACS adapter"
+ ],
+ "search_intent": "Shoppers searching 'portable chargers' who land on this page want to know which pocketable Level 1 EV charging cable can rescue a stranded or outlet-only EV driver in 2026, how much range it actually adds per hour, and which unit to buy without frying a household circuit.",
+ "h2_sections": [
+  {
+   "h2": "Best Portable Chargers for EVs in 2026: Quick Answer and Range-Per-Hour Data",
+   "h3_points": [
+    "Top overall pick and budget pick at a glance",
+    "Miles added per hour: 3-5 mi typical at 12A/120V",
+    "Comparison table: amps, plug types, cord length, price band"
+   ],
+   "purpose": "Satisfy the direct-answer intent immediately with named winners and hard numbers so readers get value before scrolling."
+  },
+  {
+   "h2": "How Level 1 Portable Chargers Work (and Why 120V Still Saves You)",
+   "h3_points": [
+    "EVSE vs. onboard charger: the brick is a safety switch",
+    "8A/10A/12A selectable current and the 80% continuous-load rule",
+    "NEMA 5-15 vs 5-20 outlets, J1772 vs NACS/Tesla connectors"
+   ],
+   "purpose": "Build technical trust and explain why a cheap-looking cable is legitimately an emergency tool rather than a daily charger."
+  },
+  {
+   "h2": "The 5 Best Portable EV Chargers We'd Actually Keep in the Trunk",
+   "h3_points": [
+    "Tesla Mobile Connector, Lectron Portable Level 1/2, Emporia Level 2 EV Charger",
+    "Grizzl-E Mini / Classic and Webasto Go as rugged alternates",
+    "Who each one fits: Tesla owners, J1772 drivers, apartment dwellers"
+   ],
+   "purpose": "Deliver the affiliate core with real named products, honest trade-offs, and clear buyer-to-product matching."
+  },
+  {
+   "h2": "Buying Factors That Matter More Than Brand Name",
+   "h3_points": [
+    "UL/ETL listing, IP65+ weather rating, thermal cutoff sensors",
+    "Cord length, adapter ecosystem, and adjustable amperage",
+    "Warranty, replacement-plug availability, app vs. dumb-simple"
+   ],
+   "purpose": "Give a decision framework that reduces returns and positions safety certification as the non-negotiable filter."
+  },
+  {
+   "h2": "Common Mistakes People Make With Portable Chargers",
+   "h3_points": [
+    "Using extension cords or daisy-chained power strips",
+    "Plugging into shared garage circuits and tripping breakers",
+    "Confusing phone/laptop power banks with EV-capable EVSEs"
+   ],
+   "purpose": "Prevent fire-risk and disappointment scenarios while naturally disambiguating the broad 'portable chargers' query."
+  },
+  {
+   "h2": "Practical Tips: Getting Real Miles From a Wall Outlet",
+   "h3_points": [
+    "Overnight math: 10 hours x 4 miles = ~40 miles of buffer",
+    "Testing an unknown outlet, cold-weather charging losses",
+    "Trunk kit checklist: adapter, gloves, 5-20 pigtail, outlet tester"
+   ],
+   "purpose": "Turn the purchase into usable outcomes and increase dwell time with actionable, scenario-based guidance."
+  },
+  {
+   "h2": "When a Portable Charger Isn't Enough (and What to Do Instead)",
+   "h3_points": [
+    "Road trips, towing, and daily 80+ mile commutes",
+    "Level 2 home install cost vs. free public charging reality",
+    "Roadside-assistance mobile charging and DC fast-charge fallback"
+   ],
+   "purpose": "Set honest expectations, capture adjacent intent, and avoid overselling a product category with real limits."
+  }
+ ],
+ "faq_questions": [
+  "How many miles of range does a Level 1 portable charger add per hour?",
+  "Can I plug a portable EV charger into any regular household outlet?",
+  "Do I need an adapter to use a portable charger with a Tesla or NACS vehicle?",
+  "Is it safe to leave a portable EV charger plugged in overnight or in the rain?",
+  "Are portable EV chargers worth buying if I already have a Level 2 charger at home?"
+ ],
+ "bottom_line_angle": "A Level 1 portable charger is insurance, not infrastructure: buy one UL-listed unit with adjustable amperage and the right connector, keep it in the trunk, and expect roughly 40 miles overnight — enough to reach a real charger, never enough to replace one."
+}

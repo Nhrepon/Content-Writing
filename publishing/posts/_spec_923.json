@@ -1,0 +1,23 @@
+{
+ "title": "Best No-Cloud Smart Home Setups of 2026 (Privacy-First Guide)",
+ "slug": "best-no-cloud-smart-home-setups",
+ "article": "articles/best-no-cloud-smart-home-setups.html",
+ "categories": [9],
+ "author": 5,
+ "tags": ["no cloud", "privacy", "home assistant", "smart home"],
+ "meta": "We built a privacy-first no-cloud smart home setup guide, from the hub and radios to local cameras, voice and remote access.",
+ "thumb": {
+   "id": 923,
+   "badge": "SMART LIFE HUBS",
+   "line1": "No-Cloud Smart Home",
+   "highlight": "Privacy-First Setup",
+   "subtitle": "Local hub, radios, cameras, voice and access",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Hub", "Home Assistant Yellow"],
+     ["\uD83D\uDD0C", "Best Radio", "Connect ZBT-2"],
+     ["\uD83D\uDCF7", "Local Cameras", "Reolink and Frigate"],
+     ["\uD83D\uDD0A", "Local Voice", "HA Voice Preview"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

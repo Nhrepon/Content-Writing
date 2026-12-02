@@ -1,0 +1,23 @@
+{
+ "title": "Best Plug-In Home Batteries of 2026 (No Hardwiring Required)",
+ "slug": "best-plug-in-home-batteries",
+ "article": "articles/best-plug-in-home-batteries.html",
+ "categories": [9],
+ "author": 5,
+ "tags": ["home battery", "plug-in solar", "energy storage", "buying guide"],
+ "meta": "We compared the best plug-in home batteries of 2026, from the EcoFlow Stream Ultra to Anker and Zendure, with capacity and prices.",
+ "thumb": {
+   "id": 916,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Plug-In Batteries",
+   "highlight": "No Hardwiring Picks",
+   "subtitle": "EcoFlow vs Anker vs Zendure - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Cheapest In", "EcoFlow Stream Ultra"],
+     ["\uD83D\uDCB0", "Best Per kWh", "Stream 5000"],
+     ["\uD83D\uDD0C", "10ms Backup", "Anker E5000 Pro"],
+     ["\uD83E\uDDF1", "Most Modular", "Zendure 2400 AC+"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

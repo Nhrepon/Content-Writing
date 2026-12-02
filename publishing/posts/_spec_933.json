@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Humidity Sensors of 2026 (Ikea Timmerflotte vs Eve vs Aqara)",
+ "slug": "best-smart-humidity-sensors",
+ "article": "articles/best-smart-humidity-sensors.html",
+ "categories": [9],
+ "author": 17,
+ "tags": ["humidity sensor", "smart sensors", "mould", "buying guide"],
+ "meta": "We compared the best smart humidity sensors of 2026, from the Ikea Timmerflotte and Aqara to Eve, with placement and threshold tips.",
+ "thumb": {
+   "id": 933,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Humidity Sensors",
+   "highlight": "Room Climate Picks",
+   "subtitle": "Ikea vs Eve vs Aqara - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Ikea Timmerflotte"],
+     ["\uD83D\uDCCA", "With a Hub", "Aqara W100"],
+     ["\uD83D\uDD0B", "Best Screen", "SwitchBot Meter S1"],
+     ["\uD83D\uDCA7", "Best Budget", "Govee H5075"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

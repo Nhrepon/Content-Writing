@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Radiator Valves of 2026 (Eve vs Tado vs Meross)",
+ "slug": "best-smart-radiator-valves",
+ "article": "articles/best-smart-radiator-valves.html",
+ "categories": [9],
+ "author": 18,
+ "tags": ["radiator valve", "smart heating", "thermostat", "buying guide"],
+ "meta": "We compared the best smart radiator valves of 2026, from Tado and Eve to Meross, Aqara and Netatmo, with hub and subscription notes.",
+ "thumb": {
+   "id": 932,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Radiator Valves",
+   "highlight": "Room-by-Room Heating",
+   "subtitle": "Eve vs Tado vs Meross - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Tado V3+"],
+     ["\uD83C\uDFE0", "Apple Home", "Eve Thermo"],
+     ["\uD83D\uDCB0", "Best Budget", "Meross MTS150"],
+     ["\uD83E\uDDFA", "Matter Budget", "Aqara E1"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

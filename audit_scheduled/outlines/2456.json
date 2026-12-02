@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "matter devices",
+ "secondary_keywords": [
+  "matter devices list",
+  "matter devices home assistant",
+  "matter devices google",
+  "matter devices uk"
+ ],
+ "search_intent": "Shoppers and smart-home upgraders want a current, verified list of Matter-certified devices plus a plain-English explanation of Thread border routers so they can buy gear that actually works across Alexa, Google Home, Apple Home and Home Assistant.",
+ "h2_sections": [
+  {
+   "h2": "Best Matter Devices of 2026: Quick Answer and Comparison Table",
+   "h3_points": [
+    "Top 8 picks by category with price bands",
+    "Matter-over-Thread vs Matter-over-Wi-Fi column",
+    "Which hub each pick needs"
+   ],
+   "purpose": "Satisfy the 'just tell me what to buy' intent above the fold with a scannable table and affiliate-ready product names."
+  },
+  {
+   "h2": "How Matter Works and Why Thread Border Routers Decide Everything",
+   "h3_points": [
+    "Matter = shared language; Thread = low-power mesh transport",
+    "Border router vs hub vs bridge explained",
+    "Why one border router is the minimum for battery sensors"
+   ],
+   "purpose": "Resolve the core confusion behind the query and establish topical authority before recommendations."
+  },
+  {
+   "h2": "The 2026 Matter Devices List: Real Products Worth Buying",
+   "h3_points": [
+    "Lighting and plugs: Philips Hue Bridge Pro, Eve Energy, Nanoleaf Essentials, TP-Link Tapo P125M",
+    "Locks and sensors: Aqara U200/U300, Yale Assure Lock 2, Eve Door & Window, Aqara P2",
+    "Hubs and border routers: Apple TV 4K (3rd gen), HomePod mini, Echo (4th gen)/Echo Hub, Nest Hub 2nd gen, SmartThings Station, Aqara M3, Home Assistant Connect ZBT-2 + SkyConnect"
+   ],
+   "purpose": "Deliver the named-product depth searchers expect from a 'best of' page and capture long-tail brand queries."
+  },
+  {
+   "h2": "Matter Devices by Ecosystem: Google, Apple, Alexa and Home Assistant",
+   "h3_points": [
+    "Matter devices Google Home supports vs feature gaps",
+    "Apple Home and Alexa pairing quirks",
+    "Matter devices Home Assistant setup with ZBT-2 and Thread network sharing"
+   ],
+   "purpose": "Match ecosystem-specific related searches and prevent post-purchase compatibility disappointment."
+  },
+  {
+   "h2": "Buying Factors: Region, Certification and Future-Proofing",
+   "h3_points": [
+    "Matter devices UK, Australia and India availability and plug/voltage differences",
+    "Checking the CSA certification database and firmware-upgrade promises",
+    "Device categories still missing or partial in Matter 1.4/1.5 (cameras, robot vacuums, appliances)"
+   ],
+   "purpose": "Cover geo-modified keywords and give honest purchase criteria that reduce returns and refunds."
+  },
+  {
+   "h2": "Common Matter Mistakes That Break Your Setup",
+   "h3_points": [
+    "Buying Thread devices with no border router at home",
+    "Assuming Matter transfers every feature (adaptive lighting, energy dashboards, chimes)",
+    "Multiple competing Thread networks and stale QR/setup codes"
+   ],
+   "purpose": "Address high-friction pain points seen in forums, boosting dwell time and trust signals."
+  },
+  {
+   "h2": "Practical Setup Tips and the Matter App Workflow",
+   "h3_points": [
+    "Pair once, then multi-admin share to a second ecosystem",
+    "Placement rules for border routers and mains-powered Thread repeaters",
+    "Using the Matter app / controller logs to verify Thread vs Wi-Fi commissioning"
+   ],
+   "purpose": "Provide actionable post-purchase guidance that earns links, saves and repeat visits."
+  }
+ ],
+ "faq_questions": [
+  "Do I need a Thread border router for every Matter device?",
+  "Which Matter devices work with Google Home without an extra hub?",
+  "Can I add the same Matter device to Apple Home and Alexa at the same time?",
+  "Are Matter devices available in the UK, Australia and India yet?",
+  "Does Home Assistant support Matter over Thread without a cloud account?"
+ ],
+ "bottom_line_angle": "Matter genuinely fixes cross-platform pairing, but it does not fix features or replace hubs: buy Matter-over-Wi-Fi plugs and bulbs freely, and only invest in Thread locks and sensors once you own a real border router (Apple TV 4K, HomePod mini, Echo Hub, SmartThings Station or a Home Assistant ZBT-2) — otherwise start with two or three certified devices and expand deliberately."
+}

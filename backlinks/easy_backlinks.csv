@@ -1,0 +1,30 @@
+name,url,type,status
+Medium,https://medium.com,web2.0,todo
+Dev.to,https://dev.to,web2.0,todo
+Hashnode,https://hashnode.com,web2.0,todo
+Blogger,https://www.blogger.com,web2.0,todo
+Tumblr,https://www.tumblr.com,web2.0,todo
+WordPress.com,https://wordpress.com,web2.0,todo
+Substack,https://substack.com,web2.0,todo
+Notion,https://notion.site,web2.0,todo
+GitHub Pages,https://pages.github.com,hosting,todo
+Netlify,https://www.netlify.com,hosting,todo
+Vercel,https://vercel.com,hosting,todo
+Google Business Profile,https://business.google.com,directory,todo
+Bing Places,https://www.bingplaces.com,directory,todo
+Yelp,https://biz.yelp.com,directory,todo
+Foursquare,https://foursquare.com,directory,todo
+Hotfrog,https://www.hotfrog.com,directory,todo
+Manta,https://www.manta.com,directory,todo
+LinkedIn,https://www.linkedin.com,social,todo
+Facebook Page,https://www.facebook.com/pages/create,social,todo
+Pinterest,https://www.pinterest.com,social,todo
+Instagram,https://www.instagram.com,social,todo
+Twitter/X,https://twitter.com,social,todo
+YouTube,https://www.youtube.com,social,todo
+SlideShare,https://www.slideshare.net,docs,todo
+Scribd,https://www.scribd.com,docs,todo
+Flickr,https://www.flickr.com,image,todo
+Imgur,https://imgur.com,image,todo
+Reddit,https://www.reddit.com,forum,todo
+Quora,https://www.quora.com,forum,todo

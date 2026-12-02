@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "smart speakers music",
+ "secondary_keywords": [
+  "best smart speakers for music",
+  "smart speakers compatible with youtube music",
+  "smart speakers for apple music",
+  "smart music speakers"
+ ],
+ "search_intent": "Readers want a bass-tested shortlist of the best smart speakers for music in 2026, plus clear confirmation of which models actually stream YouTube Music and Apple Music natively before they buy.",
+ "h2_sections": [
+  {
+   "h2": "Best Smart Speakers for Music in 2026: Bass-Tested Winners at a Glance",
+   "h3_points": [
+    "Comparison table: model, price tier, low-end output, service support",
+    "Overall winner, best bass, best value, best multi-room",
+    "Who each pick is actually for (apartment vs. open-plan vs. bedroom)"
+   ],
+   "purpose": "Deliver the direct answer above the fold with scannable data so featured-snippet and comparison shoppers get a decision in seconds."
+  },
+  {
+   "h2": "How We Bass-Tested These Smart Music Speakers",
+   "h3_points": [
+    "Test tracks, SPL meter readings, and 40–80Hz sweep method",
+    "Room placement, EQ normalization, and volume-matched A/B listening",
+    "What 'bass' means on a small driver: extension vs. loudness vs. distortion"
+   ],
+   "purpose": "Establish E-E-A-T and methodology transparency so the 'Bass Tested' title claim is verifiable rather than marketing fluff."
+  },
+  {
+   "h2": "Why Codec, Wi-Fi, and Voice Assistant Support Change How Your Music Sounds",
+   "h3_points": [
+    "Bluetooth vs. Wi-Fi casting: compression and dropouts explained",
+    "AirPlay 2, Chromecast built-in, Alexa Cast, Spotify Connect, Tidal Connect",
+    "Lossless and spatial audio: which speakers actually decode it"
+   ],
+   "purpose": "Explain the technical mechanics behind sound quality differences so readers understand why two similarly priced speakers perform differently."
+  },
+  {
+   "h2": "Top Smart Speakers for Music, Ranked by Bass Performance",
+   "h3_points": [
+    "Sonos Era 300 and Era 100; Apple HomePod (2nd gen) and HomePod mini",
+    "Amazon Echo Studio and Echo (4th gen); Google Nest Audio",
+    "Bose Smart Ultra Soundbar / Sonos Five and JBL Authentics 500 as bass-heavy alternatives"
+   ],
+   "purpose": "Give named, affiliate-linkable product reviews with measured bass notes, pros/cons, and ideal use cases for each budget tier."
+  },
+  {
+   "h2": "Smart Speakers Compatible With YouTube Music and Apple Music: The Real Compatibility Map",
+   "h3_points": [
+    "YouTube Music native on Nest/Chromecast vs. workaround-only on Alexa and Sonos",
+    "Apple Music on HomePod, Sonos, and Echo: what needs AirPlay or a linked skill",
+    "Default-service settings, Bluetooth fallbacks, and lossless caveats per platform"
+   ],
+   "purpose": "Capture the high-intent compatibility long-tails that drive most purchase anxiety and prevent returns."
+  },
+  {
+   "h2": "Key Buying Factors and Common Mistakes to Avoid",
+   "h3_points": [
+    "Room size, driver count, sub pairing, and stereo-pair budgeting",
+    "Mistakes: corner placement, buying one speaker for a big room, ignoring ecosystem lock-in",
+    "Mistakes: assuming every speaker plays every service; over-trusting bass-boost EQ"
+   ],
+   "purpose": "Merge decision criteria with error-avoidance so readers size, place, and ecosystem-match correctly on the first purchase."
+  },
+  {
+   "h2": "Practical Setup Tips to Get More Bass From Any Smart Speaker",
+   "h3_points": [
+    "Wall-distance tuning, Trueplay/Adaptiq/room calibration walkthroughs",
+    "Adding a Sub Mini or stereo pair; EQ and loudness settings that help vs. hurt",
+    "Voice-command shortcuts and routines for playlists, plus firmware update habits"
+   ],
+   "purpose": "Provide post-purchase actionable value that boosts dwell time, reduces buyer's remorse, and supports secondary product upsells."
+  }
+ ],
+ "faq_questions": [
+  "Which smart speakers work with YouTube Music without using Bluetooth?",
+  "Can I play Apple Music on an Amazon Echo or Google Nest speaker?",
+  "Do smart speakers sound as good as a dedicated Bluetooth or bookshelf speaker for music?",
+  "Is the Sonos Era 300 worth the extra money over the Era 100 for bass?",
+  "Can I mix different brands of smart speakers in one multi-room music setup?"
+ ],
+ "bottom_line_angle": "For most listeners the Sonos Era 100 is the best all-round smart speaker for music because it pairs solid measured bass with the widest streaming-service support, while the Echo Studio wins on raw low-end per dollar and HomePod wins for Apple-only homes — but no single speaker plays every service natively, so choose your ecosystem (especially YouTube Music vs. Apple Music) before you choose your bass."
+}

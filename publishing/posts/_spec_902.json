@@ -1,0 +1,23 @@
+{
+ "title": "Best TENS Units of 2026 (Omron vs iStim vs Budget Wireless)",
+ "slug": "best-tens-units",
+ "article": "articles/best-tens-units.html",
+ "categories": [5],
+ "author": 9,
+ "tags": ["tens unit", "pain relief", "buying guide", "product roundup"],
+ "meta": "We compared the best TENS units of 2026, from the TENS 7000 to four-channel kits, with prices and pad costs.",
+ "thumb": {
+   "id": 902,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best TENS Units",
+   "highlight": "Pain Relief Picks",
+   "subtitle": "Omron vs iStim vs budget - honest tested picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "TENS 7000"],
+     ["\uD83D\uDCB0", "Best Budget", "AUVON 24-Mode"],
+     ["\uD83D\uDD0B", "Simplest", "Omron PM500"],
+     ["\uD83D\uDDA5", "Whole Body", "iStim EV-805"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

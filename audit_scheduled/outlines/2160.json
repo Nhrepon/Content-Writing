@@ -1,0 +1,74 @@
+{
+ "primary_keyword": "steam deck accessories",
+ "secondary_keywords": [
+  "steam deck accessories must have",
+  "steam deck accessories reddit",
+  "steam deck accessories uk",
+  "steam deck accessories 2026"
+ ],
+ "search_intent": "Owners researching which Steam Deck accessories are genuinely worth buying in 2026 — docks, SSDs, cases and chargers — want a short prioritized list with real product names, compatibility caveats for OLED vs LCD, and regional buying options.",
+ "h2_sections": [
+  {
+   "h2": "Best Steam Deck Accessories of 2026: The Short Answer",
+   "h3_points": [
+    "Must-have tier vs nice-to-have tier",
+    "Budget split: ~$40 basics, ~$150 comfort build, ~$300 docked setup",
+    "OLED vs LCD compatibility flag on every pick"
+   ],
+   "purpose": "Deliver the direct answer above the fold with a scannable priority table so readers get value without scrolling."
+  },
+  {
+   "h2": "Why These Steam Deck Accessories Actually Matter (Ports, Power and Thermals)",
+   "h3_points": [
+    "USB-C single-port bottleneck and PD passthrough math",
+    "2230 NVMe limits, heat and battery drain",
+    "Handheld ergonomics: weight, grip width, wrist load"
+   ],
+   "purpose": "Explain the technical constraints that make each accessory category necessary, building trust before recommendations."
+  },
+  {
+   "h2": "Top Picks by Category: Docks, SSDs, Cases and Power",
+   "h3_points": [
+    "Docks: Valve Docking Station, JSAUX 6-in-1, Anker 555/341 hubs",
+    "Storage: Sabrent Rocket 2230, Corsair MP600 Mini, WD SN740 + microSD Samsung Pro Plus",
+    "Cases/grips: tomtoc Arccos, Skull & Co GripCase, dbrand Killswitch; power: Anker 737, UGREEN 65W"
+   ],
+   "purpose": "Give concrete named products per category with price bands, key specs and who each suits, enabling affiliate clicks."
+  },
+  {
+   "h2": "How to Choose: Key Buying Factors Before You Add to Cart",
+   "h3_points": [
+    "Dock: HDMI 2.0 vs 2.1, 4K60, Ethernet, PD wattage headroom",
+    "SSD: 2230 length, single-sided, DRAM-less efficiency, warranty/clone method",
+    "Chargers/cables: 45W+ PD, E-marked cables, case cutouts and screen protector fit"
+   ],
+   "purpose": "Provide a decision framework so readers can evaluate any listing themselves, including Amazon and local stock."
+  },
+  {
+   "h2": "Common Mistakes People Regret (Reddit's Most-Repeated Warnings)",
+   "h3_points": [
+    "Buying 2280 SSDs or cheap no-name docks that fry ports",
+    "Underpowered chargers and non-PD hubs causing slow charge/black screens",
+    "Overbuying: cooling fans, gimmick stands, duplicate storage"
+   ],
+   "purpose": "Address risk and objection intent using community-sourced pain points, reducing returns and boosting credibility."
+  },
+  {
+   "h2": "Practical Setup Tips: Docking, Cloning and Travel Kits",
+   "h3_points": [
+    "Clone with USB enclosure + Clonezilla/Rescuezilla before swapping",
+    "Dock firmware updates, resolution/refresh settings, Ethernet over Wi-Fi",
+    "Travel kit checklist and UK/AU plug, voltage and retailer notes"
+   ],
+   "purpose": "Turn purchases into working setups with actionable steps plus regional availability guidance for UK and Australia readers."
+  }
+ ],
+ "faq_questions": [
+  "What are the must-have Steam Deck accessories for a new owner?",
+  "Can I use any USB-C dock or charger with the Steam Deck OLED?",
+  "Is upgrading to a 2TB 2230 SSD better than a fast microSD card?",
+  "Do Steam Deck LCD cases and screen protectors fit the OLED model?",
+  "Where can I buy Steam Deck accessories in the UK or Australia without import fees?"
+ ],
+ "bottom_line_angle": "Skip the accessory haul: a 45W+ PD charger, a protective case and one fast microSD cover 90% of owners. Spend on a dock only if you actually play on a TV, and on a 2230 SSD only when your library outgrows 1TB — everything else is optional comfort, not necessity."
+}

@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "robot lawn mowers",
+ "secondary_keywords": [
+  "robot lawn mowers for large lawns",
+  "wire free robot lawn mowers",
+  "robot lawn mowers uk",
+  "robot lawn mowers reviews"
+ ],
+ "search_intent": "Commercial-investigation shoppers who want a wire-free (no perimeter cable) robot mower in 2026 and need named models, real coverage specs, prices and honest trade-offs before buying.",
+ "h2_sections": [
+  {
+   "h2": "Best Wire-Free Robot Lawn Mowers of 2026: Quick Answer Table",
+   "h3_points": [
+    "Top 6 picks with max area, navigation type, price band",
+    "Best overall / best value / best for slopes at a glance",
+    "Who should still buy a wired model instead"
+   ],
+   "purpose": "Satisfy the immediate 'just tell me which one' intent above the fold with scannable comparison data and affiliate-ready product rows."
+  },
+  {
+   "h2": "How Wire-Free Robot Lawn Mowers Actually Navigate (RTK vs LiDAR vs Vision)",
+   "h3_points": [
+    "RTK-GPS + antenna placement and signal shadowing",
+    "LiDAR/vision SLAM: no antenna, works under trees",
+    "Hybrid systems and what happens when signal drops"
+   ],
+   "purpose": "Explain the core technology difference that defines the 'wire free' category so readers can judge marketing claims and match tech to their yard."
+  },
+  {
+   "h2": "The Best Robot Lawn Mowers of 2026, Reviewed",
+   "h3_points": [
+    "Segway Navimow i/H series, Mammotion LUBA 2 AWD & YUKA, Ecovacs GOAT",
+    "Husqvarna Automower EPOS/NERA, Worx Landroid Vision, Dreame A1/A2",
+    "Real-world cut quality, app reliability, obstacle misses per model"
+   ],
+   "purpose": "Deliver the depth behind the table with named products, spec-backed pros/cons and use-case verdicts to capture 'robot lawn mowers reviews' demand."
+  },
+  {
+   "h2": "Robot Lawn Mowers for Large Lawns, Slopes and Complex Yards",
+   "h3_points": [
+    "Coverage tiers: 500m², 1,000m², 3,000m²+ and multi-zone mapping",
+    "AWD vs 2WD slope limits and narrow-passage handling",
+    "Battery, cutting width and mow-time maths for big acreage"
+   ],
+   "purpose": "Target the high-value long-tail 'robot lawn mowers for large lawns' and prevent the most common under-sizing purchase error."
+  },
+  {
+   "h2": "Key Buying Factors: Price, Availability and Running Costs",
+   "h3_points": [
+    "UK, Ireland and Australia availability, warranty and dealer support",
+    "Budget options (Lidl Parkside, Yard Force) vs premium RTK kits",
+    "Blades, subscriptions, SIM/data fees and winter servicing"
+   ],
+   "purpose": "Cover regional and budget modifiers (uk, ireland, australia, lidl, for sale) plus total cost of ownership that most roundups omit."
+  },
+  {
+   "h2": "Common Mistakes When Buying and Setting Up a Robot Mower",
+   "h3_points": [
+    "Buying by advertised max area instead of usable mowing area",
+    "Antenna sited under trees/eaves; ignoring 4G or Wi-Fi dead zones",
+    "Skipping hedgehog/wildlife night-mow rules and edge-trim expectations"
+   ],
+   "purpose": "Build trust and reduce returns by naming failure modes seen in owner forums and negative reviews, differentiating from pure sales pages."
+  },
+  {
+   "h2": "Practical Setup and Maintenance Tips for a Better Cut",
+   "h3_points": [
+    "First-week mapping walkthrough and no-go zone tuning",
+    "Mow schedule, height ramp-down and stripe/pattern settings",
+    "Blade swaps, deck cleaning, firmware and off-season storage"
+   ],
+   "purpose": "Serve post-purchase and 'will it actually work for me' intent, add dwell time and internal-link hooks to how-to content."
+  }
+ ],
+ "faq_questions": [
+  "Do wire-free robot lawn mowers really work without a perimeter wire?",
+  "How much does a decent robot lawn mower cost in 2026?",
+  "Can a robot lawn mower handle slopes, tree cover and narrow passages?",
+  "Are cheap robot mowers from Lidl or Amazon worth buying?",
+  "Do robot lawn mowers cut the edges, and are they safe around pets and wildlife?"
+ ],
+ "bottom_line_angle": "Wire-free robot mowers are finally good enough to replace a perimeter-wire install for most suburban lawns — but only if you match the navigation tech to your tree cover and size the mower to your real mowing area, not the headline acreage. Buy RTK for open plots, LiDAR/vision for shaded or walled gardens, and skip the cheapest no-name units where spare blades and support disappear."
+}

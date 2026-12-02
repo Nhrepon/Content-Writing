@@ -1,0 +1,74 @@
+{
+ "primary_keyword": "kids headphones volume",
+ "secondary_keywords": [
+  "kids headphones volume limit",
+  "kids wired headphones volume limited",
+  "jbl kids headphones volume control",
+  "kids headphones safe volume"
+ ],
+ "search_intent": "Parents and school buyers want to know what volume level is actually safe for children, whether a given pair truly limits output, and which specific volume-limited headphones to buy for classroom and travel use.",
+ "h2_sections": [
+  {
+   "h2": "Kids Headphones Volume Limits: The Short Answer (85dB vs 94dB)",
+   "h3_points": [
+    "85dB standard vs 94dB 'travel' mode explained",
+    "WHO/CDC guidance: 85dB for 8 hours, halve time per +3dB",
+    "Quick verdict table: safest pick, best value, best wired"
+   ],
+   "purpose": "Satisfy the direct-answer intent in the first screen with numbers, standards context, and an at-a-glance recommendation before any product detail."
+  },
+  {
+   "h2": "How Kids Headphones Volume Limiting Actually Works (And Why It Fails)",
+   "h3_points": [
+    "Inline resistors vs DSP/firmware limiting vs app caps",
+    "Why Bluetooth pairs can bypass the cap on some devices",
+    "Passive isolation as the real hearing-safety lever"
+   ],
+   "purpose": "Build technical trust and explain the mechanism behind 'not volume limited' complaints so readers understand why cheap caps underperform."
+  },
+  {
+   "h2": "Best Volume-Limited Kids Headphones of 2026: Tested Picks",
+   "h3_points": [
+    "JBL JR310BT / JR460NC and their volume control behavior",
+    "Puro Sound Labs BT2200 & PuroQuiet; BuddyPhones Play/Explore+",
+    "LilGadgets Untangled Pro+, Onanoff BuddyPhones Wired, Panasonic RP-HT21 budget wired"
+   ],
+   "purpose": "Deliver the commercial core with named products, measured or spec'd dB ceilings, price bands, and affiliate-ready pros/cons per model."
+  },
+  {
+   "h2": "Buying Factors: Kids Wired Headphones Volume Limited vs Wireless",
+   "h3_points": [
+    "Wired 3.5mm for Chromebooks/iPads and school testing rules",
+    "Battery life, USB-C, mic quality for remote learning",
+    "Headband clamp force, ear pad size, weight by age 3-6 / 7-12"
+   ],
+   "purpose": "Match the wired-vs-wireless and school-compatibility sub-intents while covering fit and durability factors that drive returns."
+  },
+  {
+   "h2": "Common Mistakes That Leave Kids Headphones Not Volume Limited",
+   "h3_points": [
+    "Trusting '85dB' labels without checking max output at full source volume",
+    "Stacking device EQ/volume boosters or using non-original cables",
+    "Buying adult ANC cans and assuming low volume equals safe"
+   ],
+   "purpose": "Address the negative-intent keywords directly and prevent the exact purchase errors that generate unsafe listening levels."
+  },
+  {
+   "h2": "Practical Tips to Keep Kids Headphones Safe Volume All Year",
+   "h3_points": [
+    "Set OS-level caps: iOS Headphone Safety, Android/Family Link, Chromebook",
+    "The arm's-length talk test and 60/60 rule for daily use",
+    "Cleaning pads, cable strain relief, and re-checking limits after firmware updates"
+   ],
+   "purpose": "Give post-purchase utility that earns dwell time, backlinks, and repeat visits beyond the affiliate click."
+  }
+ ],
+ "faq_questions": [
+  "What is a safe volume level for kids headphones?",
+  "Are 85dB-limited headphones quiet enough for a noisy plane or car?",
+  "Do JBL kids headphones have a volume control parents can lock?",
+  "Why do some kids headphones sound louder than their advertised limit?",
+  "Do schools require wired volume-limited headphones for testing?"
+ ],
+ "bottom_line_angle": "A printed '85dB' claim is marketing until it's verified: buy a headphone with a hardware-level limiter plus good passive seal, then add an OS-level volume cap as backup — for most families a wired 85dB pair for school and one wireless set with a locked travel mode covers everything, and no volume-limited headphone makes unlimited listening hours safe."
+}

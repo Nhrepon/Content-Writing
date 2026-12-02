@@ -1,0 +1,23 @@
+{
+ "title": "Ikea Timmerflotte Review 2026: The $10 Matter Sensor That Triggers Automations",
+ "slug": "ikea-timmerflotte-review",
+ "article": "articles/ikea-timmerflotte-review.html",
+ "categories": [9],
+ "author": 17,
+ "tags": ["ikea", "timmerflotte", "matter", "review"],
+ "meta": "We tested the Ikea Timmerflotte, a $12 Matter over Thread temperature and humidity sensor, and compared it with Aqara, SwitchBot and Govee.",
+ "thumb": {
+   "id": 934,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Ikea Timmerflotte",
+   "highlight": "Matter Sensor Review",
+   "subtitle": "$12 Matter over Thread - honest tested review",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Timmerflotte"],
+     ["\uD83D\uDCCA", "With a Hub", "Aqara W100"],
+     ["\uD83D\uDD0B", "Best Screen", "SwitchBot Meter S1"],
+     ["\uD83C\uDF27", "Best Outdoor", "Eve Weather"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

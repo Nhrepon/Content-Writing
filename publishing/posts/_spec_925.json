@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Home Devices for Renters of 2026 (Zero Landlord Impact)",
+ "slug": "best-smart-home-devices-for-renters",
+ "article": "articles/best-smart-home-devices-for-renters.html",
+ "categories": [9],
+ "author": 17,
+ "tags": ["renters", "rental", "smart home", "no drilling"],
+ "meta": "We picked the best smart home devices for renters in 2026, all plug-in, battery or removable, with nothing that needs a drill or a deposit risk.",
+ "thumb": {
+   "id": 925,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Renter Devices",
+   "highlight": "Zero Landlord Impact",
+   "subtitle": "Plug-in and battery picks that move with you",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Kasa Smart Plug"],
+     ["\uD83D\uDD12", "No-Drill Lock", "SwitchBot Lock Pro"],
+     ["\uD83D\uDCF7", "Best Doorbell", "Eufy Video Doorbell"],
+     ["\uD83E\uDDF9", "Best Cleaning", "Roborock Q5"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

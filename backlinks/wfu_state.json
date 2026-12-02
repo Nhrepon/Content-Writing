@@ -1,0 +1,927 @@
+{
+ "thefitnessfalcon.com": {
+  "live": "https://thefitnessfalcon.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:22Z"
+ },
+ "modernhealthblog.com": {
+  "live": "https://www.modernhealthblog.com/submit-guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:22Z"
+ },
+ "wellsyfit.com": {
+  "live": "https://wellsyfit.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:22Z"
+ },
+ "freedomwithwriting.com": {
+  "live": "https://www.freedomwithwriting.com/freedom/uncategorized/14-fitness-magazines-websites-that-pay-writers-submission-guidelines-payment-rates/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:23Z"
+ },
+ "inhealthyliving.com": {
+  "live": "https://www.inhealthyliving.com/fitness-guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:23Z"
+ },
+ "fitnessmentors.com": {
+  "live": "https://www.fitnessmentors.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:23Z"
+ },
+ "debrabernier.com": {
+  "live": "https://debrabernier.com/fitness-write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:23Z"
+ },
+ "ocoach.app": {
+  "live": "https://blog.ocoach.app/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:23Z"
+ },
+ "drworkout.fitness": {
+  "live": "https://www.drworkout.fitness/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:23Z"
+ },
+ "yogadigest.com": {
+  "live": "https://yogadigest.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "hotshotfitness.com": {
+  "live": "https://www.hotshotfitness.com/contributor-guidelines/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "writeforushealth.com": {
+  "live": "https://www.writeforushealth.com/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "fitnesswithnidhi.com": {
+  "live": "https://fitnesswithnidhi.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "exercisepick.com": {
+  "live": "https://exercisepick.com/what-factors-contribute-to-fitness/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techrika.com": {
+  "live": "https://www.techrika.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "technumero.com": {
+  "live": "https://technumero.com/write-for-us-guest-blogging/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "technoworldnews.com": {
+  "live": "https://www.technoworldnews.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "blogheist.com": {
+  "live": "https://blogheist.com/technology-guest-posting-sites-list/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techcrunch.com": {
+  "live": "https://techcrunch.com/2019/11/20/submit-a-guest-post-to-extra-crunch/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "beingapps.com": {
+  "live": "https://www.beingapps.com/tech-gadgets-write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "technected.com": {
+  "live": "https://www.technected.com/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techdogs.com": {
+  "live": "https://www.techdogs.com/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "technology-in-business.net": {
+  "live": "https://www.technology-in-business.net/submit-guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techwyse.com": {
+  "live": "https://www.techwyse.com/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "google.com": {
+  "live": "https://sites.google.com/view/guest-posting-technology/home?authuser=2",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techjockey.com": {
+  "live": "https://www.techjockey.com/blog/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "computertechreviews.com": {
+  "live": "https://www.computertechreviews.com/gadgets-write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techgyo.com": {
+  "live": "https://techgyo.com/guest-posting-guidlines",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "mcstarters.com": {
+  "live": "https://mcstarters.com/blog/write-for-us-technology/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techupdatesinfo.com": {
+  "live": "https://techupdatesinfo.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techwebupdate.com": {
+  "live": "https://www.techwebupdate.com/p/submit-guest-post-technology-business.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techwebspace.com": {
+  "live": "https://www.techwebspace.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "ursuperb.com": {
+  "live": "https://ursuperb.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techyflavors.com": {
+  "live": "https://www.techyflavors.com/p/technology-write-for-us.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techtodayinfo.com": {
+  "live": "https://www.techtodayinfo.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "kea-home.com": {
+  "live": "https://kea-home.com/write-for-us-home/?utm_source=chatgpt.com",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "ra-electronics.com": {
+  "live": "https://ra-electronics.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "writeforustechnology.com": {
+  "live": "https://www.writeforustechnology.com/tech-guest-post-sites/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techsmashable.com": {
+  "live": "https://www.techsmashable.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "gadgetuser.com": {
+  "live": "https://gadgetuser.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "technewsinfo.com": {
+  "live": "https://technewsinfo.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "thetechspree.com": {
+  "live": "https://www.thetechspree.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techcults.com": {
+  "live": "https://www.techcults.com/gadgets-write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techgeekers.com": {
+  "live": "https://techgeekers.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techdee.com": {
+  "live": "https://www.techdee.com/digital-marketing-write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "techiesense.com": {
+  "live": "https://www.techiesense.com/write-for-us-techiesense/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "bloggerspassion.com": {
+  "live": "https://bloggerspassion.com/guest-posting-sites-list/#seo-blogs",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "namasteui.com": {
+  "live": "https://www.namasteui.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "proprofs.com": {
+  "live": "https://www.proprofs.com/c/submit-an-article-on-education/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "completeconnection.ca": {
+  "live": "https://www.completeconnection.ca/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "fundsforwriters.com": {
+  "live": "https://fundsforwriters.com/markets/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "martech.zone": {
+  "live": "https://martech.zone/beware-guest-posts/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "growmeorganic.com": {
+  "live": "https://www.growmeorganic.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "creately.com": {
+  "live": "https://creately.com/blog/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "fitreign.com": {
+  "live": "https://fitreign.com/write-for-us-health/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "thefitscene.com": {
+  "live": "https://thefitscene.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "sourcedigit.com": {
+  "live": "https://sourcedigit.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "alustforlife.com": {
+  "live": "https://www.alustforlife.com/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "allbusiness.com": {
+  "live": "https://www.allbusiness.com/guest-post-overview",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "edtechreview.in": {
+  "live": "https://www.edtechreview.in/contribute/write-for-us-edtechreview-edtech-guest-post-blog-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "canadian-nurse.com": {
+  "live": "https://www.canadian-nurse.com/about-us/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "copywritercollective.com": {
+  "live": "https://copywritercollective.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "mindmajix.com": {
+  "live": "https://mindmajix.com/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "analyticsinsight.net": {
+  "live": "https://www.analyticsinsight.net/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "stretchburner.com": {
+  "live": "https://stretchburner.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "timewire.com.au": {
+  "live": "https://timewire.com.au/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "growthrocks.com": {
+  "live": "https://growthrocks.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "topuniversities.com": {
+  "live": null,
+  "dead": true,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "omniconvert.com": {
+  "live": "https://www.omniconvert.com/blog/write-for-us-guest-blogging/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "addicted2success.com": {
+  "live": "https://addicted2success.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "bustedhalo.com": {
+  "live": "https://bustedhalo.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "searchenginejournal.com": {
+  "live": "https://www.searchenginejournal.com/writers-guidelines-for-search-engine-journal/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "barbaraiweins.com": {
+  "live": "https://barbaraiweins.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "digitfeast.com": {
+  "live": "https://www.digitfeast.com/p/submit-post.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "imocha.io": {
+  "live": "https://blog.imocha.io/imocha-write-for-us-page",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "myfitstation.com": {
+  "live": "https://myfitstation.com/become-contributor/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "simpleprogrammer.com": {
+  "live": "https://simpleprogrammer.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "benchmarkemail.com": {
+  "live": "https://www.benchmarkemail.com/blog/marketing-professionals-write-guest-blogs-for-benchmark-email/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "clickz.com": {
+  "live": "https://clickz.com/submit-an-article/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "legalcheek.com": {
+  "live": "https://www.legalcheek.com/how-to-write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "converge.org.nz": {
+  "live": null,
+  "dead": true,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "healthgrad.com": {
+  "live": "https://www.healthgrad.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "ihworld.com": {
+  "live": "https://ihworld.com/ih-journal/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "internationalliving.com": {
+  "live": "https://internationalliving.com/about-il/write-for-il/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "thedigitalgroup.com": {
+  "live": "https://blog.thedigitalgroup.com/submit-guest-post",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:44Z"
+ },
+ "thestudentpocketguide.com": {
+  "live": null,
+  "dead": true,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "acodez.in": {
+  "live": "https://acodez.in/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "berkeley.edu": {
+  "live": "http://ggsc.berkeley.edu/get_involved/write_for_us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "taggbox.com": {
+  "live": "https://taggbox.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "collegeatlas.org": {
+  "live": "https://www.collegeatlas.org/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "workforce50.com": {
+  "live": "https://www.workforce50.com/content/write-for-us.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "blackhillsparent.com": {
+  "live": "https://blackhillsfamily.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "wellbeing.com.au": {
+  "live": "https://www.wellbeing.com.au/contribute",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "charityjob.co.uk": {
+  "live": "https://www.charityjob.co.uk/careeradvice/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "fonepaw.com": {
+  "live": "https://www.fonepaw.com/write-for-us.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "thearches.co.uk": {
+  "live": "https://www.thearches.co.uk/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "gliving.tv": {
+  "live": "https://gliving.tv/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "sandandsteelfitness.com": {
+  "live": "https://www.sandandsteelfitness.com/guest-post-form/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "swarajyamag.com": {
+  "live": "https://swarajyamag.com/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "intpolicydigest.org": {
+  "live": "https://intpolicydigest.org/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "edutopia.org": {
+  "live": "https://www.edutopia.org/about/your-turn-write-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "microsoftpressstore.com": {
+  "live": "https://www.microsoftpressstore.com/about/writeforus",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "dotnetcurry.com": {
+  "live": "https://www.dotnetcurry.com/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "wonderoftech.com": {
+  "live": "https://wonderoftech.com/policies/guest-post-policy/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "stackify.com": {
+  "live": "https://stackify.com/guest-blogging-guidelines/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "adweek.com": {
+  "live": "https://www.adweek.com/media/want-write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "eduonix.com": {
+  "live": "https://blog.eduonix.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "inc42.com": {
+  "live": "https://inc42.com/contact/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "spanglobalservices.com": {
+  "live": "https://www.spanglobalservices.com/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "foxnomad.com": {
+  "live": "https://foxnomad.com/about/guest-posts/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "rightnowintech.com": {
+  "live": "http://www.rightnowintech.com/p/guest-post-at-rnit.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "wrongplanet.net": {
+  "live": "https://wrongplanet.net/forums/viewtopic.php?start=2160&t=389740",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "active.com": {
+  "live": "https://www.active.com/content_submission_guidelines",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "indiatimes.com": {
+  "live": "https://timesofindia.indiatimes.com/travel/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "lifehacker.com": {
+  "live": "https://lifehacker.com/want-to-contribute-to-lifehacker-1174273961",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "socialmediarevolver.com": {
+  "live": "https://socialmediarevolver.com/guest-posts/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "crictracker.com": {
+  "live": "https://www.crictracker.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "ncte.org": {
+  "live": "https://ncte.org/resources/journals/english-education/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "whatcareerlive.co.uk": {
+  "live": "https://www.whatcareerlive.co.uk/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "wikilawn.com": {
+  "live": "https://www.wikilawn.com/contact/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "fit-pro.com": {
+  "live": "https://fit-pro.com/flex-26-SUBMIT-AN-ARTICLE.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "nelrc.org": {
+  "live": "https://changeagent.nelrc.org/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:31:51Z"
+ },
+ "nomadsworld.com": {
+  "live": "https://nomadsworld.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "singlegrain.com": {
+  "live": "https://www.singlegrain.com/write-for-single-grain/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "smashingmagazine.com": {
+  "live": "https://www.smashingmagazine.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "jerrypournelle.com": {
+  "live": "https://www.jerrypournelle.com/archives/archivesmail/mail6.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "getresponse.com": {
+  "live": "https://www.getresponse.com/blog/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "banyanbotanicals.com": {
+  "live": "https://www.banyanbotanicals.com/pages/customer-service-write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "dogsnaturallymagazine.com": {
+  "live": "https://www.dogsnaturallymagazine.com/contribute/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "sogolytics.com": {
+  "live": "https://www.sogolytics.com/blog/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "careercontessa.com": {
+  "live": "https://www.careercontessa.com:443/about/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "manning.com": {
+  "live": "https://www.manning.com/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "mit.edu": {
+  "live": "https://web.mit.edu/shass/soundings/issue_02f/home_02f.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "foodforfitness.co.uk": {
+  "live": "https://www.foodforfitness.co.uk/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "electronicsmedia.info": {
+  "live": "https://www.electronicsmedia.info/submit-guest-post-sponsored-blog/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "fatbit.com": {
+  "live": "https://www.fatbit.com/fab/write-for-fablog/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "mention.com": {
+  "live": "https://mention.com/en/blog/guest-blogging/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "careerride.com": {
+  "live": "https://www.careerride.com/Write-for-us.aspx",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "collegetribune.ie": {
+  "live": "http://www.collegetribune.ie/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "goabroad.com": {
+  "live": "https://www.goabroad.com/careers",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "ciscopress.com": {
+  "live": "https://www.ciscopress.com/about/write_for_us.asp",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "informit.com": {
+  "live": "https://www.informit.com/about/write_for_us.aspx",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "yourtango.com": {
+  "live": "https://www.yourtango.com/submissions",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "answerprime.com": {
+  "live": "https://answerprime.com/contact-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "eyogaguru.com": {
+  "live": "https://eyogaguru.com/write-for-eyogaguru/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "theguardian.com": {
+  "live": "https://www.theguardian.com/info/1999/nov/22/contributors-guide-and-contacts",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "hudibaba.com": {
+  "live": "https://hudibaba.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "publishthispost.com": {
+  "live": "https://publishthispost.com/write-for-us-submit-guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "highviolet.com": {
+  "live": "https://www.highviolet.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "liveplanetnews.com": {
+  "live": "https://www.liveplanetnews.com/write-for-us-or-submit-guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "topmobiletech.com": {
+  "live": "https://topmobiletech.com/submit-guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "lifeofamissfit.com": {
+  "live": "https://lifeofamissfit.com/work-with-me/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "99techpost.com": {
+  "live": "https://www.99techpost.com/write-for-us-on-seo-tech-web-apps-to-submit-guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "seosandwitch.com": {
+  "live": "https://seosandwitch.com/write-for-us-real-estate-guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "allnetarticles.com": {
+  "live": "https://www.allnetarticles.net/submit-a-guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "digitalet.net": {
+  "live": "https://digitalet.net/write-for-us-education/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "flexhouse.org": {
+  "live": "https://www.flexhouse.org/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "alternativeto.io": {
+  "live": "https://alternativeto.io/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "amfastech.com": {
+  "live": "https://www.amfastech.com/p/guest-post.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "safeandhealthylife.com": {
+  "live": "https://www.safeandhealthylife.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "thehealthsciencejournal.com": {
+  "live": "https://www.thehealthsciencejournal.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "webupdatesdaily.com": {
+  "live": "https://www.webupdatesdaily.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "scoopify.org": {
+  "live": "https://www.scoopify.org/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "tgtube.org": {
+  "live": "https://www.tgtube.org/write-for-us-best-guest-posting-service-tg-tube/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "mippin.com": {
+  "live": "https://www.mippin.com/write-for-us-guest-post-sponsored-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "seventech.org": {
+  "live": "https://www.seventech.ai/submit-a-guest-post-technology-news-or-business-ideas/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "versaceoutletinc.com": {
+  "live": "https://www.versaceoutletinc.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "aiiottalk.com": {
+  "live": "https://www.aiiottalk.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "semupdates.com": {
+  "live": "https://semupdates.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "blogspot.com": {
+  "live": "https://hucksblog.blogspot.com/2006/03/words-words-words.html",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "emcit.com": {
+  "live": "http://www.emcit.com/emcit006.shtml",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "jungleworks.com": {
+  "live": "https://jungleworks.com/juggernaut/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "beautyglimpse.com": {
+  "live": "https://www.beautyglimpse.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "ybicoalition.com": {
+  "live": "http://ybicoalition.com/write-for-us-monthly-column/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "bestdirecthealth.com": {
+  "live": "https://bestdirecthealth.com/write-for-us-guest-post-guidelines/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "naukri.com": {
+  "live": "https://www.naukri.com/blog/write-for-naukri/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "mediapost.com": {
+  "live": "https://www.mediapost.com/publications/masthead/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "teachpe.com": {
+  "live": "https://www.teachpe.com/submit-an-article",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "educationthatinspires.ca": {
+  "live": "https://www.educationthatinspires.ca/write-for-imagined/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "rugsandbeyond.com": {
+  "live": "https://www.rugsandbeyond.com/blog/write-for-us",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "waiterrant.net": {
+  "live": "https://www.waiterrant.net/2009/11/i-need-a-massage/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "domstechblog.com": {
+  "live": "https://www.domstechblog.com/guest-post/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "writersrebel.com": {
+  "live": "https://writersrebel.com/consumption-and-the-human-soul/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "makingdifferent.com": {
+  "live": "https://makingdifferent.com/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ },
+ "cmhnetwork.org": {
+  "live": "https://www.cmhnetwork.org/write-for-us/",
+  "dead": false,
+  "checked_at": "2026-09-27T09:32:06Z"
+ }
+}

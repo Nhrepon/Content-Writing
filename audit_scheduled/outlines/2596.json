@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "smart thermostat savings",
+ "secondary_keywords": [
+  "smart thermostat energy savings",
+  "ecobee smart thermostat savings",
+  "smart thermostat average savings",
+  "smart thermostat savings calculator"
+ ],
+ "search_intent": "Readers want proof of how much money a smart thermostat actually saves per year, backed by real usage data and honest caveats, before deciding whether to buy one or which model to pick.",
+ "h2_sections": [
+  {
+   "h2": "Smart Thermostat Savings: What 12 Months of Real Data Showed",
+   "h3_points": [
+    "Monthly kWh and dollar deltas vs. prior year",
+    "Weather-normalized comparison method",
+    "Payback timeline in months, not marketing claims"
+   ],
+   "purpose": "Answer the query immediately with concrete numbers, ranges, and the measurement method so skeptical readers trust the rest."
+  },
+  {
+   "h2": "How Smart Thermostat Energy Savings Actually Happen",
+   "h3_points": [
+    "Setback scheduling and occupancy sensing",
+    "HVAC runtime reduction vs. comfort tradeoffs",
+    "Why heat pumps and gas furnaces behave differently"
+   ],
+   "purpose": "Explain the mechanism behind the numbers so readers understand which homes capture savings and which won't."
+  },
+  {
+   "h2": "Ecobee Smart Thermostat Savings vs. Nest, Honeywell, and Amazon",
+   "h3_points": [
+    "ecobee Smart Thermostat Premium + SmartSensor results",
+    "Google Nest Learning Thermostat (4th gen) auto-schedule",
+    "Honeywell Home T9 and Amazon Smart Thermostat budget tier"
+   ],
+   "purpose": "Compare named products on measured performance, sensors, and price-to-payback rather than spec sheets."
+  },
+  {
+   "h2": "Key Factors That Decide Your Smart Thermostat Cost Savings",
+   "h3_points": [
+    "Climate zone, fuel type, and utility rate structure",
+    "C-wire, HVAC compatibility, and multi-stage systems",
+    "Rebates, time-of-use plans, and demand-response credits"
+   ],
+   "purpose": "Give readers a self-assessment checklist so they can predict their own outcome instead of copying someone else's."
+  },
+  {
+   "h2": "Using a Smart Thermostat Savings Calculator Without Fooling Yourself",
+   "h3_points": [
+    "Heating/cooling degree days normalization",
+    "Isolating HVAC load from total bill noise",
+    "Utility portal green-button data and runtime reports"
+   ],
+   "purpose": "Teach a repeatable verification method that satisfies the calculator and Reddit-skeptic search intent."
+  },
+  {
+   "h2": "Common Mistakes That Erase Smart Thermostat Average Savings",
+   "h3_points": [
+    "Constant manual overrides and hold mode",
+    "Aggressive setbacks causing aux heat strip run",
+    "Bad sensor placement and phantom occupancy"
+   ],
+   "purpose": "Preempt the failure modes that produce 'it saved me nothing' complaints and reduce reader returns/refunds."
+  },
+  {
+   "h2": "Practical Setup Tips to Maximize Year-One Savings",
+   "h3_points": [
+    "First-week schedule tuning and eco mode limits",
+    "Remote sensors in bedrooms and home offices",
+    "Seasonal changeover checklist and filter reminders"
+   ],
+   "purpose": "Deliver actionable steps readers can execute the day the device arrives, supporting affiliate conversion confidence."
+  }
+ ],
+ "faq_questions": [
+  "How much does a smart thermostat actually save per year?",
+  "Do smart thermostats save money if I work from home all day?",
+  "Is ecobee or Nest better for real energy savings?",
+  "Will a smart thermostat work without a C-wire?",
+  "How long until a smart thermostat pays for itself?"
+ ],
+ "bottom_line_angle": "Smart thermostats deliver modest but real savings — typically single-digit to low-double-digit percentages on heating and cooling, not the 20-30% headline claims — and the biggest gains come from consistent scheduling and rebates, not the hardware brand; homes with steady occupancy or heat pumps running aggressive setbacks may see almost nothing."
+}

@@ -1,0 +1,1402 @@
+[
+ {
+  "site": "thefitnessfalcon.com",
+  "page": "https://thefitnessfalcon.com/7-best-health-and-fitness-wearables-in-2024/",
+  "broken": "https://www.garmin.co.in/minisite/vivo/venu-sq-2/",
+  "anchor": "Garmin Venu Sq 2",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "thefitnessfalcon.com",
+  "page": "https://thefitnessfalcon.com/7-best-health-and-fitness-wearables-in-2024/",
+  "broken": "https://www.garmin.co.in/minisite/vivo/venu-2/",
+  "anchor": "Garmin Venu 2",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "thefitnessfalcon.com",
+  "page": "https://thefitnessfalcon.com/7-best-health-and-fitness-wearables-in-2024/",
+  "broken": "https://www.garmin.co.in/products/wearables/venu-2-plus-white/",
+  "anchor": "Garmin Venu 2 Plus",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "freedomwithwriting.com",
+  "page": "https://www.freedomwithwriting.com/freedom/uncategorized/14-fitness-magazines-websites-that-pay-writers-submission-guidelines-payment-rates/",
+  "broken": "https://www.theptdc.com/about/write-for-us/",
+  "anchor": "contributor guidelines here",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "hotshotfitness.com",
+  "page": "https://www.hotshotfitness.com/hydration-101-tips-for-keeping-your-cool/",
+  "broken": "https://drinkmagnak.com/what-to-take-for-leg-cramps/",
+  "anchor": "find out",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "techgyo.com",
+  "page": "https://techgyo.com/ces-2025-the-most-groundbreaking-tech-innovations-unveiled-at-the-worlds-top-tech-show",
+  "broken": "https://www.samsung.com/us/micro-led",
+  "anchor": "Samsung’s official site",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "techgyo.com",
+  "page": "https://techgyo.com/how-effectively-can-tech-tools-predict-economic-ups-downs",
+  "broken": "https://towardsdatascience.com/predicting-stock-market-crashes-with-statistical-machine-learning-techniques-and-neural-networks-bb66bc3e3ccd",
+  "anchor": "future economic conditions.",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "blogheist.com",
+  "page": "https://blogheist.com/best-fitness-side-hustles/",
+  "broken": "https://aliontherunblog.com/",
+  "anchor": "Ali on Run",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "blogheist.com",
+  "page": "https://blogheist.com/best-fitness-side-hustles/",
+  "broken": "https://www.barnesandnoble.com/w/yoga-in-bed-for-all-ages-lisa-shea",
+  "anchor": "Yoga in Bed for All Ages",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "completeconnection.ca",
+  "page": "https://www.completeconnection.ca/how-to-recognize-new-trends-on-google-10-things-to-consider/",
+  "broken": "http://www.scoutmi.com/",
+  "anchor": "Scout Market Intelligence Australia",
+  "status": 500,
+  "reject_reason": "status 500 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "proprofs.com",
+  "page": "https://www.proprofs.com/quiz-school/case-study/recovery-resources/",
+  "broken": "https://www.recres.org/",
+  "anchor": "www.recres.org/",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "copywritercollective.com",
+  "page": "https://copywritercollective.com/steps-took-become-great-marketer-in-my-field/",
+  "broken": "https://www.invespcro.com/blog/about/",
+  "anchor": "five times more",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "techdee.com",
+  "page": "https://www.techdee.com/7-best-tech-gadgets-in-2020/",
+  "broken": "https://bariway.com/best-vinyl-cutter-under-300/",
+  "anchor": "bariway.com",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "techdee.com",
+  "page": "https://www.techdee.com/7-best-tech-gadgets-in-2020/",
+  "broken": "https://retailoria.com/best-receiver-for-outdoor-speakers/",
+  "anchor": "retailoria.com",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "techwyse.com",
+  "page": "https://www.techwyse.com/blog/search-engine-optimization/5-greaton-page-blog-optimization-techniques",
+  "broken": "http://www.myfavoritewebstuff.com/",
+  "anchor": "Internet Marketing Blog",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "techwyse.com",
+  "page": "https://www.techwyse.com/blog/social-media-marketing/the-best-instagram-tools-to-use-for-your-ecommerce-brand",
+  "broken": "https://www.wishpond.com/hashtag-contest/",
+  "anchor": "Hashtag Contest App",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "techwyse.com",
+  "page": "https://www.techwyse.com/blog/social-media-marketing/the-best-instagram-tools-to-use-for-your-ecommerce-brand",
+  "broken": "https://dispatchridersinlagos.com/",
+  "anchor": "James Maxwell",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "alustforlife.com",
+  "page": "https://www.alustforlife.com/tools/the-power-of-running",
+  "broken": "http://www.strongrunnerapp.com/",
+  "anchor": "Strong Runner App",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "alustforlife.com",
+  "page": "https://www.alustforlife.com/tools/mental-health/the-power-of-music",
+  "broken": "http://www.acquiredbraininjury.com/abi_manual/what-does-the-brain-do",
+  "anchor": "What does the brain do",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "alustforlife.com",
+  "page": "https://www.alustforlife.com/tools/mental-health/the-power-of-music",
+  "broken": "http://www.paulborgese.com/report_mozarteffect.html",
+  "anchor": "Report Mozart effect",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "alustforlife.com",
+  "page": "https://www.alustforlife.com/tools/mental-health/the-power-of-music",
+  "broken": "http://patricialohan.com/studies-confirm-sound-therapy-heals-arthritis-cancer-tinnitus-autoimmune-disease-and-more-using-vibrational-frequencies",
+  "anchor": "Studies confirm sound therapy heals arthritis cancer tinnitus autoimmune disease and more using vibrational frequencies",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "alustforlife.com",
+  "page": "https://www.alustforlife.com/tools/mental-health/the-power-of-music",
+  "broken": "http://www.yalemedlaw.com/2011/08/doctor-can-you-prescribe-me-some-mozart",
+  "anchor": "Doctor can you prescribe me some Mozart",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "allbusiness.com",
+  "page": "https://www.allbusiness.com/10-workflow-automation-tools-that-will-streamline-your-day-209464-1.html",
+  "broken": "https://digitalday.com/",
+  "anchor": "Digital Day",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "allbusiness.com",
+  "page": "https://www.allbusiness.com/web-resources-first-time-home-buyers-17185-1.html",
+  "broken": "https://www.nahi.org/",
+  "anchor": "The National Association of Home Inspectors",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "addicted2success.com",
+  "page": "https://addicted2success.com/spirituality/4-yoga-principles-that-will-make-you-unstoppable-in-business/",
+  "broken": "http://www.3ho.org/aquarian-experience/2011/09/the-5-sutras-of-the-aquarian-age/",
+  "anchor": "there is a way through every block",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "addicted2success.com",
+  "page": "https://addicted2success.com/success-advice/5-surefire-ways-to-become-the-best-and-greatest-in-whatever-you-do/",
+  "broken": "https://www.twenty20.com/home/signature",
+  "anchor": "Twenty20.com",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "addicted2success.com",
+  "page": "https://addicted2success.com/success-advice/5-surefire-ways-to-become-the-best-and-greatest-in-whatever-you-do/",
+  "broken": "http://www.naturetorch.com/",
+  "anchor": "Nature Torch",
+  "status": 503,
+  "reject_reason": "status 503 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "addicted2success.com",
+  "page": "https://addicted2success.com/motivation/8-dynamic-ways-to-become-a-powerful-influencer/",
+  "broken": "https://tuckerferwerda.com/home",
+  "anchor": "Click here to get your Digital Marketing Kit",
+  "status": 404,
+  "reject_reason": "anchor reads as spam/promo/recruitment, not a citation"
+ },
+ {
+  "site": "myfitstation.com",
+  "page": "https://myfitstation.com/10-best-workout-programs-for-women-in-2023/",
+  "broken": "https://try.lesmillsondemand.com/cardio-30/",
+  "anchor": "Work Out Anywhere",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "myfitstation.com",
+  "page": "https://myfitstation.com/10-best-workout-programs-for-women-in-2023/",
+  "broken": "https://www.bodybuilding.com/workout-plans/about/the-female-training-bible-12-week-program",
+  "anchor": "The Female Training Bible",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "intpolicydigest.org",
+  "page": "https://intpolicydigest.org/why-we-need-to-stop-shaming-and-start-helping-the-homeless/",
+  "broken": "http://online.rutgers.edu/resources/infographics/mpa-how-much-evidence-is-enough-learning-how-to-use-evidence-based-policy-and-practice/",
+  "anchor": "evidence-based practice",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "intpolicydigest.org",
+  "page": "https://intpolicydigest.org/why-we-need-to-stop-shaming-and-start-helping-the-homeless/",
+  "broken": "http://onlinemph.unr.edu/resources/articles/the-intersection-of-public-health-and-religious-and-social-attitudes/",
+  "anchor": "creates a conflict of interest",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "intpolicydigest.org",
+  "page": "https://intpolicydigest.org/why-we-need-to-stop-shaming-and-start-helping-the-homeless/",
+  "broken": "http://www.healthline.com/health-news/providing-clean-needles-and-basic-healthcare-under-one-roof-082015",
+  "anchor": "one-stop-shop",
+  "status": 410,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "benchmarkemail.com",
+  "page": "https://www.benchmarkemail.com/blog/6-trends-that-suggest-email-marketing-is-still-the-top-marketing-technique/",
+  "broken": "https://litmus.com/scope/kgosyhgxk5ke",
+  "anchor": "interactivity in their email campaigns",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "benchmarkemail.com",
+  "page": "https://www.benchmarkemail.com/blog/6-trends-that-suggest-email-marketing-is-still-the-top-marketing-technique/",
+  "broken": "https://litmus.com/blog/email-client-market-share-trends-first-half-of-2018",
+  "anchor": "46% of email opens",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "benchmarkemail.com",
+  "page": "https://www.benchmarkemail.com/blog/how-to-avoid-cutting-down-on-the-essentials-of-running-an-e-commerce-site/",
+  "broken": "https://blog.tryoncourse.com/the-15-best-sales-apps-for-2020/",
+  "anchor": "Popular sales apps",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/best-automation-frameworks/",
+  "broken": "https://github.com/angelovstanton/Projects/tree/master/PatternsInAutomation.Tests",
+  "anchor": "3) Automate The Planet Frameworks",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/step-step-path-becoming-great-software-developer/",
+  "broken": "https://www.servicenow.com/products/devops/what-is-sdlc.html",
+  "anchor": "software development life cycle",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/step-step-path-becoming-great-software-developer/",
+  "broken": "https://techbeacon.com/app-dev-testing/5-key-software-testing-steps-every-engineer-should-perform",
+  "anchor": "Run a test",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/step-step-path-becoming-great-software-developer/",
+  "broken": "https://money.usnews.com/careers/best-jobs/software-developer/salary",
+  "anchor": "Software Developers",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "https://www.coursera.org/learn/software-security",
+  "anchor": "Software Security",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "https://www.coursera.org/learn/agile-development",
+  "anchor": "Testing With Agile",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "https://www.joecolantonio.com/category/software-test-automation/",
+  "anchor": "Learn test automation",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "https://www.joecolantonio.com/2016/07/21/pair-testing-free-testers/",
+  "anchor": "Learn about pair testing",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "https://www.joecolantonio.com/2016/07/19/3-free-api-security-tools/",
+  "anchor": "Learn about security testing",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "https://www.joecolantonio.com/2010/08/12/quicktest-object-recognition/",
+  "anchor": "Learn QTP / UFT",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "https://www.joecolantonio.com/category/mobile-testing/",
+  "anchor": "Learn mobile test automation",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "http://www.elementalselenium.com/tips/70-grid-extras",
+  "anchor": "How to work with Selenium Grid",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "http://www.elementalselenium.com/tips/69-safari",
+  "anchor": "How to use Safari",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "http://www.elementalselenium.com/tips/68-load-testing-revisited",
+  "anchor": "How to do load testing with JMeter and Selenium",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "http://www.elementalselenium.com/tips/67-broken-images",
+  "anchor": "How to test for broken images",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "http://apps.testinsane.com/mindmaps/basics-of-cross-browser-testing-get-started",
+  "anchor": "Cross Browser Testing",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "http://apps.testinsane.com/mindmaps/Mobile-Testing-In-a-Nutshell",
+  "anchor": "Mobile Testing",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "http://www.elementalselenium.com/",
+  "anchor": "Dave Haeffner",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "simpleprogrammer.com",
+  "page": "https://simpleprogrammer.com/resources-to-learn-automation-testing/",
+  "broken": "https://www.joecolantonio.com/",
+  "anchor": "Joe Colantonio",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "sandandsteelfitness.com",
+  "page": "https://www.sandandsteelfitness.com/top-50-list-fitness-equipment-food-and-supplements/",
+  "broken": "http://amzn.to/2FnRIvl",
+  "anchor": "Bed Buddy Heating Pad",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "sandandsteelfitness.com",
+  "page": "https://www.sandandsteelfitness.com/top-50-list-fitness-equipment-food-and-supplements/",
+  "broken": "https://amzn.to/2HXU1Yc",
+  "anchor": "Tiger Balm",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "sandandsteelfitness.com",
+  "page": "https://www.sandandsteelfitness.com/top-50-list-fitness-equipment-food-and-supplements/",
+  "broken": "http://amzn.to/2oSCGro",
+  "anchor": "Quest Bars",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "sandandsteelfitness.com",
+  "page": "https://www.sandandsteelfitness.com/top-50-list-fitness-equipment-food-and-supplements/",
+  "broken": "https://huel.mention-me.com/me/referee/registerko/19254895/88609202/er/699ed3e06aa99488e18b38f6676f7ce4bc41f032/fe/cw",
+  "anchor": "Huel also makes a very nice meal replacement powder",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "sandandsteelfitness.com",
+  "page": "https://www.sandandsteelfitness.com/top-50-list-fitness-equipment-food-and-supplements/",
+  "broken": "http://amzn.to/2tpdKwp",
+  "anchor": "electronic food scale",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "stackify.com",
+  "page": "https://stackify.com/best-cloud-tools-infrastructure-automation/",
+  "broken": "http://www.cisco.com/c/en/us/solutions/service-provider/prime-cloud-automation/index.html",
+  "anchor": "Cisco Intelligent Automation for Cloud",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "stackify.com",
+  "page": "https://stackify.com/best-cloud-tools-infrastructure-automation/",
+  "broken": "http://www.pontusvision.com/",
+  "anchor": "PontusVision Thread Manager",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "stackify.com",
+  "page": "https://stackify.com/your-complete-guide-to-automation-testing-for-it-teams/",
+  "broken": "https://launchspace.net/software-comparison/best-database-software/",
+  "anchor": "database software",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "jerrypournelle.com",
+  "page": "https://www.jerrypournelle.com/chaosreports/Recommended.html",
+  "broken": "http://www.olympusamerica.com/cgi-bin/section.cgi",
+  "anchor": "Olympus D400 Zoom",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/08/02/cultural-passwords-gadgets-for-the-road-and-more-a-travel-tech-roundup/",
+  "broken": "http://www.techguidefortravel.com/2011/07/05/cultural-commonalities-of-default-wireless-passwords-around-the-world/",
+  "anchor": "Cultural Commonalities Of Default Wireless Passwords Around The World",
+  "status": 503,
+  "reject_reason": "status 503 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/08/02/cultural-passwords-gadgets-for-the-road-and-more-a-travel-tech-roundup/",
+  "broken": "http://www.techguidefortravel.com/2011/07/26/traveler-tech-should-i-upgrade-my-macbook-to-apples-new-os-x-lion/",
+  "anchor": "Should I Upgrade My MacBook To Apple’s New OS X Lion?",
+  "status": 503,
+  "reject_reason": "status 503 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/08/02/cultural-passwords-gadgets-for-the-road-and-more-a-travel-tech-roundup/",
+  "broken": "http://www.techguidefortravel.com/2011/05/10/how-to-stay-online-from-anywhere-3-levels-of-remote-connectivity/",
+  "anchor": "How To Stay Online From Anywhere – 3 Levels Of Remote Connectivity",
+  "status": 503,
+  "reject_reason": "status 503 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/08/02/cultural-passwords-gadgets-for-the-road-and-more-a-travel-tech-roundup/",
+  "broken": "http://www.techguidefortravel.com/2011/03/22/find-out-if-the-tap-on-your-travels-is-safe-with-can-i-drink-the-water/",
+  "anchor": "Find Out If The Tap On Your Travels Is Safe With Can I Drink The Water",
+  "status": 503,
+  "reject_reason": "status 503 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/08/02/cultural-passwords-gadgets-for-the-road-and-more-a-travel-tech-roundup/",
+  "broken": "http://www.techguidefortravel.com/",
+  "anchor": "Tech Guide For Travel",
+  "status": 503,
+  "reject_reason": "status 503 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/02/17/how-to-make-use-of-your-desktop-at-home-while-youre-traveling-the-world/",
+  "broken": "http://www.techguidefortravel.com/2010/08/03/4-ways-to-save-your-digital-photos-from-crooks-and-corruption/",
+  "anchor": "end up with a corrupt memory card",
+  "status": 503,
+  "reject_reason": "status 503 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/02/17/how-to-make-use-of-your-desktop-at-home-while-youre-traveling-the-world/",
+  "broken": "http://www.techguidefortravel.com/2011/01/18/firefox-plugin-video-downloadhelper-lets-you-easily-save-embedded-videos-for-offline-viewing/",
+  "anchor": "using Video DownloadHelper",
+  "status": 503,
+  "reject_reason": "status 503 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/02/17/how-to-make-use-of-your-desktop-at-home-while-youre-traveling-the-world/",
+  "broken": "http://brookevstheworld.com/",
+  "anchor": "Brooke vs. the World",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/03/08/the-best-city-to-visit-travel-tournament-2011-second-round/",
+  "broken": "http://www.bluegreenresortsblog.com/",
+  "anchor": "BlueGreen Kirk",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2015/03/05/the-best-city-to-visit-travel-tournament-2015-second-round/",
+  "broken": "https://photos.foxnomad.com/Other/My-Smug-Mug/n-JLVBs/i-5kvjbp2/A",
+  "anchor": "Click here to see the full sized version the bracket above",
+  "status": 502,
+  "reject_reason": "status 502 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2016/03/08/best-city-visit-travel-tournament-2016-second-round/",
+  "broken": "http://www.somedayillbethere.com/",
+  "anchor": "Mina Mahrous",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "getresponse.com",
+  "page": "https://www.getresponse.com/blog/what-is-marketing-automation-guide",
+  "broken": "https://9%20higher%20education%20email%20marketing%20strategies%20for%20better%20student%20enrollment/",
+  "anchor": "Email marketing strategies for Higher Education Institutions",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "edutopia.org",
+  "page": "https://www.edutopia.org/technology-integration-guide-resources/",
+  "broken": "http://video/tech-fueled-differentiated-instruction-engages-elementary-school-students",
+  "anchor": "Tech-Fueled Differentiated Instruction Engages Students",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "edutopia.org",
+  "page": "https://www.edutopia.org/technology-integration-guide-resources/",
+  "broken": "https://archive.sri.com/about/organization/education/ctl",
+  "anchor": "Center for Technology in Learning",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "edutopia.org",
+  "page": "https://www.edutopia.org/technology-integration-guide-resources/",
+  "broken": "http://joanganzcooneycenter.org/Reports-31.html",
+  "anchor": "Take a Giant Step: A Blueprint for Teaching Young Children in a Digital Age",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "edutopia.org",
+  "page": "https://www.edutopia.org/technology-integration-research-tools-programs/",
+  "broken": "http://www.sascurriculumpathways.com/portal/",
+  "anchor": "SAS Curriculum Pathways",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "edutopia.org",
+  "page": "https://www.edutopia.org/technology-integration-research-tools-programs/",
+  "broken": "http://www.educationsuperhighway.org/index.html",
+  "anchor": "Education Superhighway",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "edutopia.org",
+  "page": "https://www.edutopia.org/technology-integration-research-tools-programs/",
+  "broken": "https://yri.youthradio.org/for-teachers/",
+  "anchor": "Teach Youth Radio",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "edutopia.org",
+  "page": "https://www.edutopia.org/technology-integration-research-tools-programs/",
+  "broken": "http://welcome.curriki.org/",
+  "anchor": "Curriki.org",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "edutopia.org",
+  "page": "https://www.edutopia.org/technology-integration-research-tools-programs/",
+  "broken": "http://www.iearn.org.au/fp/",
+  "anchor": "First Peoples' Project",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "edutopia.org",
+  "page": "https://www.edutopia.org/technology-integration-research-tools-programs/",
+  "broken": "http://www.openhighschool.org/",
+  "anchor": "Open High School of Utah",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "wonderoftech.com",
+  "page": "https://wonderoftech.com/qr-codes-the-next-great-tech-you-havent-heard-of-yet/",
+  "broken": "http://www.engagingeducators.com/blog/2011/11/16/scanning-qr-codes-no-smartphone-no-problem/",
+  "anchor": "Scanning QR Codes: No SmartPhone? No Problem!",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "wonderoftech.com",
+  "page": "https://wonderoftech.com/upgrading-personal-tech-is-the-latest-really-the-greatest/",
+  "broken": "http://defenderofthemiddleclass.com/",
+  "anchor": "Paul Betzler",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "wonderoftech.com",
+  "page": "https://wonderoftech.com/10-best-road-trip-tech-tools-for-drivers/",
+  "broken": "https://market.android.com/details",
+  "anchor": "Android Market",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wonderoftech.com",
+  "page": "https://wonderoftech.com/your-ultimate-holiday-tech-gift-guide/",
+  "broken": "http://www.barnesandnoble.com/p/nook-tablet-barnes-noble/1104687969",
+  "anchor": "Nook Tablet",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wonderoftech.com",
+  "page": "https://wonderoftech.com/your-ultimate-holiday-tech-gift-guide/",
+  "broken": "http://billdorman.me/",
+  "anchor": "Bill Dorman",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "yourtango.com",
+  "page": "https://www.yourtango.com/family/rare-traits-of-parents-who-become-practically-besties-with-their-kids",
+  "broken": "https://greatergood.berkeley.edu/article/item/what_happens_when_parents_say_i_was_wrong",
+  "anchor": "acknowledge their mistakes",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "yourtango.com",
+  "page": "https://www.yourtango.com/self/things-someones-home-reveal-unusually-bad-luck-feng-shui",
+  "broken": "https://education.nationalgeographic.org/resource/feng-shui/",
+  "anchor": "ancient practice of feng shui",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "publishthispost.com",
+  "page": "https://publishthispost.com/10-best-gadgets-that-make-travelling-easier-for-parents-with-kids/",
+  "broken": "https://familysmartguide.com/best-baby-carriers-review/",
+  "anchor": "best baby carrier",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "publishthispost.com",
+  "page": "https://publishthispost.com/10-best-gadgets-that-make-travelling-easier-for-parents-with-kids/",
+  "broken": "https://familysmartguide.com/best-infant-car-seats-review/",
+  "anchor": "best infant car seat",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "publishthispost.com",
+  "page": "https://publishthispost.com/top-secrets-to-hiring-a-home-construction-service/",
+  "broken": "https://servicesquare.com.pk/construction-services",
+  "anchor": "new home construction service",
+  "status": 500,
+  "reject_reason": "status 500 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "publishthispost.com",
+  "page": "https://publishthispost.com/top-secrets-to-hiring-a-home-construction-service/",
+  "broken": "https://servicesquare.com.pk/remodeling-services",
+  "anchor": "Specialize in building remodeling",
+  "status": 500,
+  "reject_reason": "status 500 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "publishthispost.com",
+  "page": "https://publishthispost.com/top-secrets-to-hiring-a-home-construction-service/",
+  "broken": "https://servicesquare.com.pk/interior-design-services",
+  "anchor": "interior renovation services",
+  "status": 500,
+  "reject_reason": "status 500 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "publishthispost.com",
+  "page": "https://publishthispost.com/best-work-from-home-essentials/",
+  "broken": "https://pixengo.com/best-earbuds-under-20/",
+  "anchor": "cheap earbuds",
+  "status": 404,
+  "reject_reason": "anchor reads as spam/promo/recruitment, not a citation"
+ },
+ {
+  "site": "allnetarticles.com",
+  "page": "https://www.allnetarticles.net/ecommerce-branding-the-ultimate-guide-to-build-your-brand-19332/",
+  "broken": "https://www.softwarefirms.co/blog/how-to-start-an-e-commerce-business-in-2021",
+  "anchor": "ecommerce websites",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "wellbeing.com.au",
+  "page": "https://www.wellbeing.com.au/at-home/Small-things-big-effect.html",
+  "broken": "https://www.weeklyads2.com/winn-dixie/",
+  "anchor": "Winn Dixie Ad",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "amfastech.com",
+  "page": "https://www.amfastech.com/2021/03/perfect-laptops-work-from-home-elearning.html",
+  "broken": "https://iprice.ph/asus/computing/laptops/",
+  "anchor": "Asus laptops",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "amfastech.com",
+  "page": "https://www.amfastech.com/2019/02/howto-watch-all-format-videos-iphone-best-technique-2019.html",
+  "broken": "https://www.videoproc.com/",
+  "anchor": "free trial of VideoProc software",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "semupdates.com",
+  "page": "https://semupdates.com/try-these-top-9-tried-and-tested-techniques-of-guest-blogging/",
+  "broken": "https://www.maxeffectmarketing.com/seo-consulting-services/",
+  "anchor": "Search Engine Optimization",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "semupdates.com",
+  "page": "https://semupdates.com/try-these-top-9-tried-and-tested-techniques-of-guest-blogging/",
+  "broken": "https://www.maxeffectmarketing.com/digital-marketing-services/",
+  "anchor": "digital marketing for business",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "topmobiletech.com",
+  "page": "https://topmobiletech.com/best-tech-devices-available-online/",
+  "broken": "https://instantappliances.com/portfolio-item/vortex-6-qt-air-fryer/",
+  "anchor": "Instant Vortex Air Fryer",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "topmobiletech.com",
+  "page": "https://topmobiletech.com/best-tips-and-tricks-for-remote-work-5-must-have-work-from-home-tools/",
+  "broken": "https://www.mckinsey.com/business-functions/people-and-organizational-performance/our-insights/what-employees-are-saying-about-the-future-of-remote-work",
+  "anchor": "Industry experts",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/mobile-2/top-10-mobile-optimization-best-practices-for-ecommerce-sites/",
+  "broken": "http://scotthurff.com/posts/how-to-design-for-thumbs-in-the-era-of-huge-screens",
+  "anchor": "Thumb Zone",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/mobile-2/top-10-mobile-optimization-best-practices-for-ecommerce-sites/",
+  "broken": "https://www.bigcommerce.com/blog/mobile-checkout-optimization/",
+  "anchor": "essential part of mobile checkout optimization",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/mobile-2/top-10-mobile-optimization-best-practices-for-ecommerce-sites/",
+  "broken": "https://ampbyexample.com/components/amp-video/",
+  "anchor": "AMP video",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/mobile-2/top-10-mobile-optimization-best-practices-for-ecommerce-sites/",
+  "broken": "https://ampbyexample.com/components/amp-accordion/",
+  "anchor": "AMP accordion",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/mobile-2/top-10-mobile-optimization-best-practices-for-ecommerce-sites/",
+  "broken": "http://www.seosandwitch.com/2014/10/macro-and-micro-conversions-for-online.html",
+  "anchor": "that align with the customer micro moments",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/social-media-management/best-practices/sluggish-customer-acquisition-6-proven-recommendations/",
+  "broken": "https://singlegrain.leadpages.co/leadbox/1478896f3f72a2%3A12e881446b46dc/5708935625441280/",
+  "anchor": "Click here to download it free.",
+  "status": 404,
+  "reject_reason": "anchor reads as spam/promo/recruitment, not a citation"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/social-media-management/best-practices/sluggish-customer-acquisition-6-proven-recommendations/",
+  "broken": "https://www.boundless.com/communications/textbooks/boundless-communications-textbook/learning-to-listen-and-helping-others-do-the-same-5/understanding-listening-29/the-importance-of-listening-132-8285/",
+  "anchor": "Degrees of Active Listening",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/social-media-management/best-practices/sluggish-customer-acquisition-6-proven-recommendations/",
+  "broken": "http://www.bsu.edu/libraries/ahafner/awh-th-math-pareto.html",
+  "anchor": "Italian economist Vilfredo Pareto",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/social-media-management/best-practices/sluggish-customer-acquisition-6-proven-recommendations/",
+  "broken": "http://blog.readytomanage.com/employee-productivity-the-80-20-rule/",
+  "anchor": "Ready To Manage",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/blog/ms/ai-marketing-tools/",
+  "broken": "https://zipdo.co/statistics/ai-in-marketing/",
+  "anchor": "97% of industry leaders",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "singlegrain.com",
+  "page": "https://www.singlegrain.com/abm/11-best-linkedin-inmail-automation-platforms-in-2025-expert-analysis-comparison/",
+  "broken": "https://autoposting.ai/linkedhelper-review/",
+  "anchor": "23% of users experienced LinkedIn account restrictions",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "http://thegatemuseum.org/collections-highlights/",
+  "anchor": "Collections Highlights",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://alexanderhomesteadweddings.com/stressfree/",
+  "anchor": "Stress Free: The Way Your Wedding Should Be",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://pinecroftmansion.com/social/",
+  "anchor": "Rich English Elegance for Your Cincinnati Celebration",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://www.cincinnatiparks.com/cincinnati-parks-rank-5th-in-the-nation/",
+  "anchor": "Cincinnati Parks Rank 5th in the Nation",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://www.ramblingroseranch.com/blog/2019/1/7/naturestressrelief",
+  "anchor": "Nature=Stress Relief",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://venue.artspace111.com/elopements-and-intimate-ceremonies/",
+  "anchor": "Elopements and Intimate Ceremonies",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "http://www.moffittoaks.com/outdoor-wedding-venues-in-houston-that-will-get-the-party-started/",
+  "anchor": "Outdoor Wedding Venues in Houston That Will Get the Party Started",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://www.royalpalmshotel.com/weddings-outdoor-venues/",
+  "anchor": "Weddings Outdoor Venues",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://www.themeadowsraleigh.com/ournotebook/gonecamping",
+  "anchor": "Gone Camping: The Big Fake Wedding",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://www.merrimonwynne.com/blog/non-diamond-engagement-rings-that-still-have-plenty-of-sparkle",
+  "anchor": "8 Non-Diamond Engagement Rings That Still Have Plenty of Sparkle",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "http://shylaurel.com/rainy-day-wedding-rustic-perfection-1850-settlement/",
+  "anchor": "Rainy Day Wedding",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://lambermontevents.com/showers-and-birthdays",
+  "anchor": "Afternoon Tea Party",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "http://www.thekeelerproperty.com/wedding-music/",
+  "anchor": "How Wedding Music Can Make — or Break — Your Reception",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://stonebrookmanor.com/5-ways-to-make-an-entrance-at-your-wedding-reception/",
+  "anchor": "5 Ways to Make an Entrance at Your Wedding Reception",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/landscaping/best-landscaped-outdoor-wedding-venues/",
+  "broken": "https://www.redbuttegarden.org/the-garden-misses-you/",
+  "anchor": "The Garden Misses You",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/home-and-garden/50-best-gardening-blogs/",
+  "broken": "https://blog.parkseed.com/2020/02/20/rascally-rabbits-how-to-stop-rabbits-from-eating-plants/",
+  "anchor": "Rascally Rabbits: How to Stop Rabbits From Eating Plants",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/home-and-garden/50-best-gardening-blogs/",
+  "broken": "https://harvesttotable.com/companion_planting_in_the_vege/",
+  "anchor": "Companion Planting in the Vegetable Garden",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/home-and-garden/50-best-gardening-blogs/",
+  "broken": "https://seedmoney.org/blog/update/roosevelt-high-school-urban-farm-three-sisters-culinary-garden/",
+  "anchor": "Roosevelt High School Urban Farm, Three Sisters Culinary Garden",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/home-and-garden/50-best-gardening-blogs/",
+  "broken": "https://www.familyfoodgarden.com/how-to-keep-your-greenhouse-cool-in-the-summer/",
+  "anchor": "How to Keep Your Greenhouse Cool in the Summer",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/home-and-garden/50-best-gardening-blogs/",
+  "broken": "https://www.green-talk.com/lighting-to-grow-seeds-indoors/",
+  "anchor": "How to Successfully Grow Indoor Seedlings Using the Right Light",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/home-and-garden/50-best-gardening-blogs/",
+  "broken": "https://www.maydreamsgardens.com/2020/05/the-garden-fairies-may-need-to-defend.html",
+  "anchor": "The Garden Fairies May Need to Defend Themselves",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "wikilawn.com",
+  "page": "https://www.wikilawn.com/blog/home-and-garden/50-best-gardening-blogs/",
+  "broken": "https://shawnacoronado.com/purple-basil-great-ornamental-edible/",
+  "anchor": "Purple Basil Is a Great Ornamental Edible",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "beautyglimpse.com",
+  "page": "https://www.beautyglimpse.com/best-home-remedies-indigestion/",
+  "broken": "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes",
+  "anchor": "Symptoms & Causes of Indigestion What are the symptoms of indigestion?",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "beautyglimpse.com",
+  "page": "https://www.beautyglimpse.com/benefits-barley-great-skin-hair-health/",
+  "broken": "https://thewholeu.uw.edu/2015/08/05/secrets-of-super-grains/",
+  "anchor": "Secrets of Super Grains",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "jungleworks.com",
+  "page": "https://jungleworks.com/sharing-economy-banking-of-things/",
+  "broken": "https://www.sparkstudio.co/",
+  "anchor": "Sparkstudio Live Online classes",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "jungleworks.com",
+  "page": "https://jungleworks.com/health-care-app-development-the-ultimate-guide/",
+  "broken": "https://bit.ly/2YSf2R2",
+  "anchor": "healthcare industry",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "jungleworks.com",
+  "page": "https://jungleworks.com/health-care-app-development-the-ultimate-guide/",
+  "broken": "https://www.mckinsey.com/industries/healthcare-systems-and-services/our-insights/telehealth-a-quarter-trillion-dollar-post-covid-19-reality",
+  "anchor": "McKinsey’s research",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "jungleworks.com",
+  "page": "https://jungleworks.com/health-care-app-development-the-ultimate-guide/",
+  "broken": "https://bit.ly/3ctDqvz",
+  "anchor": "How To Start Online Healthcare Consultation Business – Everything You Need To Know",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "educationthatinspires.ca",
+  "page": "https://www.educationthatinspires.ca/2020/02/13/wont-students-become-bored-with-their-topics-a-response-to-lid-concerns/",
+  "broken": "http://www.circe-sfu.ca/practice/imaginative-education-ie/",
+  "anchor": "Imaginative Education",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "educationthatinspires.ca",
+  "page": "https://www.educationthatinspires.ca/2016/10/04/calling-all-second-language-teachers-whats-in-your-toolkit/",
+  "broken": "http://www.educ.sfu.ca/kegan/",
+  "anchor": "Dr. Kieran Egan",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "seosandwitch.com",
+  "page": "https://seosandwitch.com/best-google-ad-extensions-for-ecommerce/",
+  "broken": "https://www.salecycle.com/blog/strategies/mobile-apps-still-important-retailers-stats/",
+  "anchor": "three times higher",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "growmeorganic.com",
+  "page": "https://www.growmeorganic.com/",
+  "broken": "https://www.closechimp.com/",
+  "anchor": "Access Now →",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "barbaraiweins.com",
+  "page": "https://barbaraiweins.com/write-for-us/",
+  "broken": "https://peru.com/actualidad/otras-noticias/asi-lucen-personas-cuando-son-fotografiadas-7-manana-noticia-475041-1500625",
+  "anchor": "peru.com",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "techjockey.com",
+  "page": "https://www.techjockey.com:443/",
+  "broken": "https://www.techjockey.com/category/retail-billing-software target=",
+  "anchor": "Retail Billing Software",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "ncte.org",
+  "page": "https://ncte.org/blog/2019/04/lgbtq-ya-literature-recommendations/",
+  "broken": "http://www.ala.org/rt/glbtrt/award/stonewall/honored",
+  "anchor": "Stonewall Book Awards",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "ncte.org",
+  "page": "https://ncte.org/blog/2019/04/lgbtq-ya-literature-recommendations/",
+  "broken": "https://rowman.com/ISBN/9781475842395/Queer-Adolescent-Literature-as-a-Complement-to-the-English-Language-Arts-Curriculum",
+  "anchor": "Queer Adolescent Literature as a Complement to the English Language Arts Curriculum",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "ncte.org",
+  "page": "https://ncte.org/blog/2019/02/book-recommendations-ya-books-deal-grief/",
+  "broken": "https://www2.ncte.org/resources/curated-journal-resources/",
+  "anchor": "even more resources here",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "ncte.org",
+  "page": "https://ncte.org/blog/2018/06/build-your-stack-read-aloud-recommendations/",
+  "broken": "http://jewellparkerrhodes.com/children/books/ghost-boys/",
+  "anchor": "Ghost Boys",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "ncte.org",
+  "page": "https://ncte.org/blog/2018/04/2018-book-recommendations-poetry/",
+  "broken": "https://secure.ncte.org/store/poetry",
+  "anchor": "NCTE’s books about poetry",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "ncte.org",
+  "page": "https://ncte.org/blog/2018/04/2018-book-recommendations-poetry/",
+  "broken": "https://secure.ncte.org/store/living-voices",
+  "anchor": "Living Voices: Multicultural Poetry in the Middle School Classroom",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "ncte.org",
+  "page": "https://ncte.org/blog/2018/04/2018-book-recommendations-poetry/",
+  "broken": "https://secure.ncte.org/store/studying-poetry",
+  "anchor": "tudying Poetry: Activities, Resources, and Texts",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "clickz.com",
+  "page": "https://clickz.com/",
+  "broken": "https://engage.clickz.com/",
+  "anchor": "Promote your business",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "clickz.com",
+  "page": "https://clickz.com/submit-an-article/",
+  "broken": "https://goo.gl/forms/IpwsIZuqZfkxiHt83",
+  "anchor": "Submit a one-off article",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "gliving.tv",
+  "page": "https://gliving.tv/write-for-us/",
+  "broken": "https://www.designlabthemes.com/",
+  "anchor": "Design Lab",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "dotnetcurry.com",
+  "page": "https://www.dotnetcurry.com/write-for-us",
+  "broken": "http://www.dncmagazine.com/",
+  "anchor": "www.dncmagazine.com",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "https://selc.edu.au/",
+  "anchor": "View Work",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "http://trusted.acodez.ca/",
+  "anchor": "View Work",
+  "status": 502,
+  "reject_reason": "status 502 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "http://cutlecrap.acodez.ca/",
+  "anchor": "View Work",
+  "status": 502,
+  "reject_reason": "status 502 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "http://awa.acodez.ca/",
+  "anchor": "View Work",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "http://marketcube.acodez.ca/",
+  "anchor": "View Work",
+  "status": 502,
+  "reject_reason": "status 502 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "http://hereisthedemo.com/RemitMoney/html/",
+  "anchor": "View Work",
+  "status": 404,
+  "reject_reason": "anchor has <2 concrete topic words"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "https://ixsight.acosystem.acodez.ca/",
+  "anchor": "View Work",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "http://elegantreports.com/",
+  "anchor": "View Work",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "http://realestate.acodez.ca/",
+  "anchor": "View Work",
+  "status": 502,
+  "reject_reason": "status 502 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "acodez.in",
+  "page": "https://acodez.in/",
+  "broken": "http://trueparkings.acodez.ca/",
+  "anchor": "View Work",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "mention.com",
+  "page": "https://mention.com/en/",
+  "broken": "https://en.support.mention.com/en/",
+  "anchor": "Help Center",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "ciscopress.com",
+  "page": "https://www.ciscopress.com/",
+  "broken": "http://www.cisco.com/",
+  "anchor": "Cisco Systems, Inc.",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ },
+ {
+  "site": "goabroad.com",
+  "page": "https://goabroad.com/",
+  "broken": "http://www.goabroad.org/",
+  "anchor": "GoAbroad Foundation",
+  "status": 0,
+  "reject_reason": "status 0 is not a proven dead link (403/429/0 = blocked or timeout)"
+ }
+]

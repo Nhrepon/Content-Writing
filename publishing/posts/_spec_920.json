@@ -1,0 +1,23 @@
+{
+ "title": "Best Whole-Home Energy Monitors of 2026 (Sense vs Emporia vs Shelly vs IotaWatt)",
+ "slug": "best-whole-home-energy-monitors",
+ "article": "articles/best-whole-home-energy-monitors.html",
+ "categories": [9],
+ "author": 23,
+ "tags": ["energy monitor", "home energy", "smart home", "buying guide"],
+ "meta": "We compared the best whole-home energy monitors of 2026, from the Emporia Vue 3 to Shelly and IotaWatt, and checked whether Sense is still sold.",
+ "thumb": {
+   "id": 920,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Energy Monitors",
+   "highlight": "Whole-Home Picks",
+   "subtitle": "Emporia vs Shelly vs IotaWatt - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Emporia Vue 3"],
+     ["\uD83D\uDD0C", "Best Local", "Shelly Pro EM-50"],
+     ["\uD83D\uDD12", "Privacy First", "IotaWatt v6.4"],
+     ["\uD83D\uDCB0", "Best Basic", "Eyedro Home"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

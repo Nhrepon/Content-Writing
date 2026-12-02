@@ -1,0 +1,23 @@
+{
+ "title": "Emporia Vue 3 Review 2026: The $100 Energy Monitor That Sees Every Circuit",
+ "slug": "emporia-vue-3-review",
+ "article": "articles/emporia-vue-3-review.html",
+ "categories": [9],
+ "author": 23,
+ "tags": ["emporia vue", "energy monitor", "home energy", "review"],
+ "meta": "We tested the Emporia Vue 3 energy monitor in the monitor-only, 8-sensor and 16-sensor kits, with accuracy and install notes.",
+ "thumb": {
+   "id": 921,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Emporia Vue 3",
+   "highlight": "Energy Monitor Review",
+   "subtitle": "Whole home to 16 circuits - honest tested review",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Vue 3 16-Sensor"],
+     ["\uD83D\uDCB0", "Best Value", "Monitor Only"],
+     ["\uD83D\uDD0C", "Local Alt", "Refoss EM16P"],
+     ["\uD83E\uDDBB", "Two Circuits", "Shelly EM-50"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "title": "EcoFlow Stream Ultra X Review 2026: The Renter's Home Battery Tested",
+ "slug": "ecoflow-stream-ultra-x-review",
+ "article": "articles/ecoflow-stream-ultra-x-review.html",
+ "categories": [9],
+ "author": 5,
+ "tags": ["ecoflow", "home battery", "balcony solar", "review"],
+ "meta": "We tested the EcoFlow Stream Ultra X, a 3.84kWh balcony battery with 2,000W of solar input, and compared it with its rivals.",
+ "thumb": {
+   "id": 913,
+   "badge": "SMART LIFE HUBS",
+   "line1": "EcoFlow Stream Ultra X",
+   "highlight": "Renter's Home Battery",
+   "subtitle": "3.84kWh LFP - tested with a 1040Wp balcony array",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Stream Ultra X"],
+     ["\uD83D\uDCB0", "Cheaper Entry", "Stream Ultra"],
+     ["\uD83D\uDD0B", "More Capacity", "Stream 5000"],
+     ["\uD83E\uDDFA", "Modular", "Zendure SolarFlow"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

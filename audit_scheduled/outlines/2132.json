@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "capture cards streaming",
+ "secondary_keywords": [
+  "capture cards for streaming ps5",
+  "capture cards for streaming xbox",
+  "capture cards for streaming switch",
+  "capture cards for streaming pc"
+ ],
+ "search_intent": "Shoppers want a short, trustworthy list of capture cards that reliably record and stream console or PC gameplay at 1080p60 or 4K, plus clear guidance on which model fits their setup, budget, and software.",
+ "h2_sections": [
+  {
+   "h2": "Best Capture Cards for Streaming in 2026: Quick Answer and Comparison Table",
+   "h3_points": [
+    "Top overall, best budget, best 4K passthrough picks named upfront",
+    "Side-by-side table: max capture res/fps, passthrough spec, interface, price band",
+    "One-line verdict per card so readers can decide in 30 seconds"
+   ],
+   "purpose": "Satisfy the immediate commercial-investigation intent with a scannable answer block and comparison data before any long explanation."
+  },
+  {
+   "h2": "How Capture Cards Work for Streaming (and Why Passthrough Matters)",
+   "h3_points": [
+    "HDMI in, USB/PCIe out: capture vs. passthrough signal paths explained",
+    "Why 4K60 passthrough with 1080p60 capture is the sweet spot for most streamers",
+    "Latency, HDCP, and why OBS preview lag is normal"
+   ],
+   "purpose": "Build the technical vocabulary buyers need to interpret specs, and prevent the most common purchase regret: buying a card that caps their monitor's refresh rate."
+  },
+  {
+   "h2": "Top Capture Cards for Streaming: Tested Picks by Use Case",
+   "h3_points": [
+    "Elgato HD60 X and 4K X; AVerMedia Live Gamer Ultra 2.1 / Mini; Razer Ripsaw HD",
+    "Internal option: Elgato 4K Pro PCIe for dual-PC and high-refresh setups",
+    "Budget tier: EVGA XR1 lite, generic UVC dongles, and where they fall short"
+   ],
+   "purpose": "Deliver the core affiliate value with real named products grouped by scenario, each with honest pros, cons, and who should skip it."
+  },
+  {
+   "h2": "Matching a Capture Card to Your Console or PC Setup",
+   "h3_points": [
+    "PS5 and Xbox Series X: 4K120/VRR passthrough limits and HDCP toggle steps",
+    "Nintendo Switch and Steam Deck: docked HDMI vs. USB-C quirks",
+    "Single-PC vs. dual-PC streaming, and when you don't need a card at all"
+   ],
+   "purpose": "Capture the high-volume console-specific long-tails and resolve compatibility anxiety that blocks the purchase decision."
+  },
+  {
+   "h2": "Key Buying Factors: Resolution, Interface, Software, and Real Cost",
+   "h3_points": [
+    "Capture spec vs. passthrough spec vs. advertised '4K' marketing claims",
+    "USB 3.0 bandwidth, UVC driverless support, OBS/Streamlabs compatibility",
+    "Hidden costs: HDMI 2.1 cables, powered hubs, audio splitters, chat link cables"
+   ],
+   "purpose": "Give readers a reusable evaluation framework and set accurate total-cost expectations, reducing returns and boosting trust signals."
+  },
+  {
+   "h2": "Common Capture Card Mistakes That Ruin Stream Quality",
+   "h3_points": [
+    "Plugging into a USB 2.0 port or unpowered hub and blaming the card",
+    "Leaving HDCP on, cloning instead of extending displays, wrong OBS color range",
+    "Buying 4K capture when your encoder and upload speed can't handle it"
+   ],
+   "purpose": "Address post-purchase failure modes that dominate Reddit threads, matching the 'capture cards for streaming reddit' skepticism intent."
+  },
+  {
+   "h2": "Setup Tips for Clean 1080p60 and 4K Footage",
+   "h3_points": [
+    "OBS source settings, NVENC/AV1 encoder choice, and bitrate targets",
+    "Fixing audio desync, game/chat balance, and party chat routing",
+    "Where to buy locally vs. online, return windows, and warranty checks"
+   ],
+   "purpose": "Provide actionable post-purchase value that earns dwell time and covers the 'near me/nearby' local-buying queries without pretending to have store inventory data."
+  }
+ ],
+ "faq_questions": [
+  "Do I need a capture card to stream from a single gaming PC?",
+  "What capture card works best for PS5 and Xbox Series X at 4K?",
+  "Can a cheap USB capture card really do 1080p60 without lag?",
+  "Will a capture card add input lag to my gameplay?",
+  "Is 4K capture worth it, or should I capture 1080p60 with 4K passthrough?"
+ ],
+ "bottom_line_angle": "Most streamers should buy a 1080p60 capture card with 4K60 passthrough, not an expensive 4K capture model: platforms and encoders rarely justify the cost, and the real quality gains come from correct USB ports, HDCP settings, and OBS configuration rather than a bigger spec sheet."
+}

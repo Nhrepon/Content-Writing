@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Home Devices for Garages of 2026 (Security and Climate)",
+ "slug": "best-smart-home-devices-for-garages",
+ "article": "articles/best-smart-home-devices-for-garages.html",
+ "categories": [9],
+ "author": 15,
+ "tags": ["garage", "security camera", "dehumidifier", "buying guide"],
+ "meta": "We compared the best smart home devices for garages of 2026, from PoE cameras and smart door controllers to heaters and dehumidifiers.",
+ "thumb": {
+   "id": 957,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best for Garages",
+   "highlight": "Security and Climate",
+   "subtitle": "Cameras, doors and damp - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Garage Camera", "Reolink 810A"],
+     ["\uD83D\uDEAA", "Best Door Control", "Meross Opener"],
+     ["\uD83D\uDD25", "Best Garage Heat", "Midea 1,500W"],
+     ["\uD83D\uDCA7", "Best Humidity", "hOmeLabs 4,500"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

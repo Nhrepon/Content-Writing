@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Doorbells with Local Storage of 2026 (Aqara G400 vs Eufy vs Reolink)",
+ "slug": "best-smart-doorbells-with-local-storage",
+ "article": "articles/best-smart-doorbells-with-local-storage.html",
+ "categories": [9],
+ "author": 15,
+ "tags": ["video doorbell", "local storage", "no subscription", "buying guide"],
+ "meta": "We compared the best smart doorbells with local storage of 2026, from the Aqara G400 and Reolink PoE to Eufy, Tapo and Amcrest.",
+ "thumb": {
+   "id": 928,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Local Doorbells",
+   "highlight": "No Subscription Picks",
+   "subtitle": "Aqara G400 vs Eufy vs Reolink - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Aqara G400"],
+     ["\uD83D\uDD0C", "Best NVR", "Reolink PoE"],
+     ["\uD83D\uDCF7", "Dual Camera", "Eufy E340"],
+     ["\uD83D\uDCB0", "Best Budget", "Tapo D230"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

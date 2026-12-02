@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "android auto wireless",
+ "secondary_keywords": [
+  "android auto wireless adapter",
+  "android auto wireless keeps disconnecting",
+  "android auto wireless not connecting",
+  "android auto wireless adapter uk"
+ ],
+ "search_intent": "Commercial-investigation intent: readers want to know which Android Auto wireless adapter actually works reliably in their car, plus how to fix the dropouts and pairing failures they've already experienced.",
+ "h2_sections": [
+  {
+   "h2": "Best Android Auto Wireless Adapters of 2026: Quick Answer",
+   "h3_points": [
+    "Top overall pick vs best budget dongle",
+    "Best for UK/EU cars and best for stubborn head units",
+    "Price bands and who should skip adapters entirely"
+   ],
+   "purpose": "Satisfy the direct-answer/data intent in the first screen with a scannable comparison table (model, chipset, price band, boot time, dropout reputation) so featured-snippet and AI-overview extraction is easy."
+  },
+  {
+   "h2": "How Android Auto Wireless Actually Works (And Why Your Car Needs a Dongle)",
+   "h3_points": [
+    "Wi-Fi Direct + Bluetooth handshake explained simply",
+    "Wired-only vs factory-wireless head units",
+    "5GHz vs 2.4GHz, latency and battery drain reality"
+   ],
+   "purpose": "Build technical trust and pre-qualify readers by explaining the compatibility gate (car must support wired Android Auto) before they buy, reducing returns-style dissatisfaction and bounce."
+  },
+  {
+   "h2": "The Top Android Auto Wireless Adapters Tested and Compared",
+   "h3_points": [
+    "Motorola MA1, AAWireless TWO+, Carlinkit 5.0 2air",
+    "Ottocast U2-Air / Play2Video and Quad Lock Wireless Adapter",
+    "Real-world boot times, firmware updates and app support"
+   ],
+   "purpose": "Deliver the core commercial payload with named products, honest pros/cons, use-case matching and affiliate placement anchored to specific vehicle/head-unit scenarios rather than generic praise."
+  },
+  {
+   "h2": "Buying Factors That Decide Whether It Works In Your Car",
+   "h3_points": [
+    "Head unit brand quirks: Pioneer, Kenwood, Hyundai/Kia, VW",
+    "Phone-side limits: Pixel, Samsung, Xiaomi region locks",
+    "UK/EU availability, warranty and firmware update cadence"
+   ],
+   "purpose": "Capture long-tail compatibility and 'adapter uk' queries while giving readers a decision checklist that filters out incompatible purchases — the highest-value section for conversion quality."
+  },
+  {
+   "h2": "Fixing Android Auto Wireless Not Connecting or Keeps Disconnecting",
+   "h3_points": [
+    "Re-pair sequence, USB port power and cable-quality fixes",
+    "Wi-Fi channel conflicts, hotspot and VPN interference",
+    "When disconnect-and-reconnect loops mean a dying dongle"
+   ],
+   "purpose": "Own the high-volume troubleshooting cluster ('not connecting', 'keeps disconnecting and reconnecting') with an ordered diagnostic flow that keeps post-purchase readers on-page and earns repeat visits."
+  },
+  {
+   "h2": "Common Mistakes That Ruin an Android Auto Wireless Setup",
+   "h3_points": [
+    "Buying for a car without wired Android Auto",
+    "Cheap unbranded clones and stale firmware",
+    "Wrong USB port, hub daisy-chains, ignoring phone Wi-Fi settings"
+   ],
+   "purpose": "Pre-empt the failure modes that generate negative reviews and refunds, differentiating the article from thin affiliate listicles through candid warnings."
+  },
+  {
+   "h2": "Practical Tips for a Faster, More Stable Wireless Connection",
+   "h3_points": [
+    "Dongle placement, heat management and hidden routing",
+    "Battery-saver exclusions and auto-launch routines",
+    "Firmware update habits and dual-driver pairing"
+   ],
+   "purpose": "Provide actionable post-purchase value that boosts dwell time, supports internal links to smart-car accessories, and gives the article genuine E-E-A-T utility beyond product promotion."
+  }
+ ],
+ "faq_questions": [
+  "Can I add Android Auto wireless to a car that only has wired Android Auto?",
+  "Why does my Android Auto wireless keep disconnecting and reconnecting while driving?",
+  "Is the Motorola MA1 still worth buying over AAWireless TWO+ in 2026?",
+  "Which Android Auto wireless adapters are available and supported in the UK?",
+  "Does a wireless Android Auto adapter drain my phone battery or add audio lag?"
+ ],
+ "bottom_line_angle": "Wireless Android Auto is a genuine convenience upgrade, but reliability depends more on your head unit and phone than on the dongle's marketing: buy an actively updated adapter from a brand with a real support app, confirm your car supports wired Android Auto first, and accept that a small minority of vehicles will never hold a stable connection — in which case a good short cable is the honest answer."
+}

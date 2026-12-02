@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "gpu under",
+ "secondary_keywords": [
+  "best gpu under 400 for 1080p gaming",
+  "budget gpu under 300 dollars",
+  "gpu under 400 vs used gpu",
+  "cheap gpu under 200 worth buying"
+ ],
+ "search_intent": "A budget-conscious gamer wants a specific, current graphics card recommendation that reliably hits high frame rates at 1080p ultra settings without exceeding $400.",
+ "h2_sections": [
+  {
+   "h2": "Best GPU Under $400 in 2026: The Short Answer",
+   "h3_points": [
+    "Top overall pick and runner-up named upfront",
+    "Expected 1080p ultra FPS ranges by game type",
+    "Price-to-performance snapshot table"
+   ],
+   "purpose": "Satisfy the direct-answer intent immediately with a scannable verdict and comparison data before any explanation."
+  },
+  {
+   "h2": "Why 1080p Ultra Is the Sweet Spot for a GPU Under $400",
+   "h3_points": [
+    "How resolution, VRAM and raster load interact",
+    "Where upscaling (DLSS/FSR/XeSS) changes the math",
+    "Ray tracing reality check at this price tier"
+   ],
+   "purpose": "Explain the technical reasoning so readers understand what 'ultra at 1080p' actually demands and why sub-$400 cards can deliver it."
+  },
+  {
+   "h2": "Top Picks: Best GPUs Under $400 Ranked and Tested",
+   "h3_points": [
+    "NVIDIA GeForce RTX 5060 / RTX 4060 Ti class",
+    "AMD Radeon RX 9060 XT 16GB / RX 7700 XT class",
+    "Intel Arc B580 as the value wildcard"
+   ],
+   "purpose": "Deliver named-product recommendations with pros, cons, VRAM notes and ideal buyer for each card."
+  },
+  {
+   "h2": "Key Buying Factors Before You Pick a GPU Under $400",
+   "h3_points": [
+    "VRAM: 8GB vs 12GB vs 16GB longevity",
+    "PSU wattage, connector type and case clearance",
+    "CPU bottleneck and PCIe lane limits on older boards"
+   ],
+   "purpose": "Cover the compatibility and future-proofing criteria that decide whether a cheap card is actually a good buy for the reader's rig."
+  },
+  {
+   "h2": "New vs Used: When a Secondhand GPU Beats a New One",
+   "h3_points": [
+    "Used RTX 3080 / RX 6800 XT price bands",
+    "Mining-card and warranty risk checks",
+    "Testing a used card before the return window closes"
+   ],
+   "purpose": "Address the strong alternative-purchase intent behind budget GPU searches and give an honest risk framework."
+  },
+  {
+   "h2": "Common Mistakes When Buying a Budget GPU",
+   "h3_points": [
+    "Chasing ray tracing on entry-tier silicon",
+    "Buying 8GB cards for texture-heavy 2026 titles",
+    "Ignoring regional pricing and import markup"
+   ],
+   "purpose": "Prevent costly misbuys and build trust by naming the traps affiliate roundups usually skip."
+  },
+  {
+   "h2": "Practical Tips to Squeeze More FPS From Your Card",
+   "h3_points": [
+    "Undervolt and fan-curve tuning basics",
+    "Driver-level upscaling and frame generation settings",
+    "In-game settings that cost visuals but not frames"
+   ],
+   "purpose": "Give post-purchase actionable value that keeps readers on-page and supports internal links to tuning guides."
+  }
+ ],
+ "faq_questions": [
+  "What is the best GPU under $400 for 1080p ultra gaming in 2026?",
+  "Is 8GB of VRAM still enough for 1080p ultra settings?",
+  "Should I buy a used RTX 3080 instead of a new sub-$400 card?",
+  "Can a GPU under $400 handle ray tracing at 1080p?",
+  "Will a budget GPU be bottlenecked by my older CPU?"
+ ],
+ "bottom_line_angle": "For most 1080p ultra gamers, a 16GB mid-tier card near the $350-$400 mark is the safest buy in 2026 — spend the extra money on VRAM rather than ray-tracing muscle, and only go used if you can verify the card and accept zero warranty."
+}

@@ -1,0 +1,23 @@
+{
+ "title": "SwitchBot Blind Tilt Review 2026: The $70 Motor That Fits Any Blind",
+ "slug": "switchbot-blind-tilt-review",
+ "article": "articles/switchbot-blind-tilt-review.html",
+ "categories": [9],
+ "author": 16,
+ "tags": ["switchbot", "blind tilt", "blinds", "review"],
+ "meta": "We tested the SwitchBot Blind Tilt, a $70 motor that fits existing venetian blinds, and compared it with Aqara, Soma and SwitchBot Curtain.",
+ "thumb": {
+   "id": 942,
+   "badge": "SMART LIFE HUBS",
+   "line1": "SwitchBot Blind Tilt",
+   "highlight": "Retrofit Blind Motor Review",
+   "subtitle": "The $70 motor that fits any blind",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Blind Tilt"],
+     ["\uD83C\uDFE0", "Best Roller", "Aqara E1"],
+     ["\uD83D\uDD17", "Most Versatile", "Soma Shades 2"],
+     ["\uD83E\uDDEA", "For Curtains", "Curtain 3"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

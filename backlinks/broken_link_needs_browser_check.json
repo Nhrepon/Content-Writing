@@ -1,0 +1,22 @@
+[
+ {
+  "site": "sandandsteelfitness.com",
+  "page": "https://www.sandandsteelfitness.com/top-50-list-fitness-equipment-food-and-supplements/",
+  "broken": "http://amzn.to/2FzypTa",
+  "anchor": "Wahoo’s inexpensive bluetooth heart rate monitor",
+  "status": 404,
+  "recheck": 0,
+  "recheck_final": "http://amzn.to/2FzypTa",
+  "why": "second probe inconclusive (timeout)"
+ },
+ {
+  "site": "foxnomad.com",
+  "page": "https://foxnomad.com/2011/08/02/cultural-passwords-gadgets-for-the-road-and-more-a-travel-tech-roundup/",
+  "broken": "http://www.pcworld.com/article/236529/travel_smart_the_best_tech_gear_for_the_road.html",
+  "anchor": "Travel Smart: The Best Tech Gear For The Road",
+  "status": 410,
+  "recheck": 0,
+  "recheck_final": "http://www.pcworld.com/article/236529/travel_smart_the_best_tech_gear_for_the_road.html",
+  "why": "second probe inconclusive (timeout)"
+ }
+]

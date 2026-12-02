@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Home Devices for Basements of 2026 (Humidity and Leak Detection)",
+ "slug": "best-smart-home-devices-for-basements",
+ "article": "articles/best-smart-home-devices-for-basements.html",
+ "categories": [9],
+ "author": 17,
+ "tags": ["basement", "leak detector", "dehumidifier", "buying guide"],
+ "meta": "We compared the best smart home devices for basements of 2026, from leak sensors and dehumidifiers to sump pump monitors.",
+ "thumb": {
+   "id": 958,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best for Basements",
+   "highlight": "Humidity and Leak Detection",
+   "subtitle": "Water and damp - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Leak Detector", "Aqara Leak"],
+     ["\uD83D\uDCA7", "Best Dehumidifier", "Midea 2,500"],
+     ["\uD83D\uDCCA", "Best Room Monitor", "SwitchBot Meter Pro"],
+     ["\uD83D\uDD0C", "Best Sump Monitor", "Shelly Plus 1PM"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

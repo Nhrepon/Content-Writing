@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Pet Feeders of 2026 (PetKit vs SureFeed vs WOpet)",
+ "slug": "best-smart-pet-feeders",
+ "article": "articles/best-smart-pet-feeders.html",
+ "categories": [9],
+ "author": 24,
+ "tags": ["pet feeder", "petkit", "surefeed", "wopet"],
+ "meta": "We compared the best smart pet feeders of 2026, from the PetKit PuraMax 2 and SureFeed microchip feeder to WOpet and PetLibro.",
+ "thumb": {
+   "id": 945,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Smart Pet Feeders",
+   "highlight": "PetKit vs SureFeed vs WOpet",
+   "subtitle": "Timed and microchip feeders - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "PetKit PuraMax 2"],
+     ["\uD83D\uDC36", "Best Multi-Pet", "SureFeed"],
+     ["\uD83D\uDCB0", "Best Value", "WOpet SmartFeeder"],
+     ["\uD83E\uDD67", "Best Reliable", "PetLibro Granary"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Home Devices for Home Offices of 2026 (Focus and Comfort)",
+ "slug": "best-smart-home-devices-for-home-offices",
+ "article": "articles/best-smart-home-devices-for-home-offices.html",
+ "categories": [9],
+ "author": 11,
+ "tags": ["home office", "air quality", "lighting", "buying guide"],
+ "meta": "We compared the best smart home devices for home offices of 2026, from CO2 monitors and purifiers to monitor light bars and power strips.",
+ "thumb": {
+   "id": 955,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best for Home Offices",
+   "highlight": "Focus and Comfort",
+   "subtitle": "Air, light and desk power - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Air Monitor", "SwitchBot Meter Pro"],
+     ["\uD83D\uDCA8", "Best Purifier", "Levoit 300S"],
+     ["\uD83D\uDCA1", "Best Desk Light", "BenQ ScreenBar"],
+     ["\uD83D\uDD0C", "Best Power Strip", "Kasa HS300"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "title": "Reolink RLC-810A Review 2026: The 4K PoE Camera That Punches Up",
+ "slug": "reolink-rlc-810a-review",
+ "article": "articles/reolink-rlc-810a-review.html",
+ "categories": [9],
+ "author": 15,
+ "tags": ["reolink", "poe camera", "4k", "review"],
+ "meta": "We tested the Reolink RLC-810A, a 4K PoE camera with local detection and no subscription, and compared it with the 811A, 510A and Amcrest.",
+ "thumb": {
+   "id": 930,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Reolink RLC-810A",
+   "highlight": "4K PoE Camera Review",
+   "subtitle": "8MP, PoE, local detection - honest tested review",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "RLC-810A"],
+     ["\uD83D\uDD0C", "With Zoom", "RLC-811A"],
+     ["\uD83D\uDCB0", "Cheaper 4K", "RLC-510A"],
+     ["\uD83D\uDCF8", "Alternative", "Amcrest 4K"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

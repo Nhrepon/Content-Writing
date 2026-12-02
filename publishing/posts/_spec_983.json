@@ -1,0 +1,23 @@
+{
+ "title": "Best Ergonomic Keyboards of 2026 (Kinesis vs Logitech Ergo vs Microsoft Sculpt)",
+ "slug": "best-ergonomic-keyboards",
+ "article": "articles/best-ergonomic-keyboards.html",
+ "categories": [225, 5],
+ "author": 8,
+ "tags": ["ergonomic keyboard", "split keyboard", "wrist pain", "buying guide"],
+ "meta": "We compared the best ergonomic keyboards of 2026, from the Logitech Ergo K860 and Kinesis Freestyle to the Keychron Q11.",
+ "thumb": {
+   "id": 983,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Ergonomic",
+   "highlight": "Keyboards",
+   "subtitle": "Shoulder width beats a flat board",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Logitech Ergo K860"],
+     ["\uD83D\uDD27", "Best Adjustable", "Kinesis Freestyle2"],
+     ["\uD83D\uDD10", "Best Split Mech", "Keychron Q11"],
+     ["\uD83D\uDCB0", "Best Budget", "Perixx 512"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

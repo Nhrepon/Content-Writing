@@ -1,0 +1,23 @@
+{
+ "title": "SwitchBot Lock Pro Review 2026: The Retrofit Lock That Fits Any Door",
+ "slug": "switchbot-lock-pro-review",
+ "article": "articles/switchbot-lock-pro-review.html",
+ "categories": [9],
+ "author": 14,
+ "tags": ["switchbot", "smart lock", "retrofit", "review"],
+ "meta": "We tested the SwitchBot Lock Pro on a rented front door, and compared it with the Lock Ultra, August, Aqara and Nuki.",
+ "thumb": {
+   "id": 927,
+   "badge": "SMART LIFE HUBS",
+   "line1": "SwitchBot Lock Pro",
+   "highlight": "Retrofit Lock Review",
+   "subtitle": "Fits over your deadbolt - honest tested review",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Lock Pro"],
+     ["\uD83D\uDCF1", "Fingerprint", "Lock Ultra"],
+     ["\uD83D\uDD10", "Most Polished", "August Wi-Fi"],
+     ["\uD83C\uDFE0", "Apple Home", "Aqara U200"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

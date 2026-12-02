@@ -1,0 +1,74 @@
+{
+ "primary_keyword": "kindle paperwhite kobo",
+ "secondary_keywords": [
+  "kindle paperwhite kobo libra colour",
+  "kindle paperwhite vs kobo clara bw",
+  "kindle paperwhite kobo alternative",
+  "kindle paperwhite kobo equivalent"
+ ],
+ "search_intent": "Library-focused readers want a side-by-side Kindle Paperwhite vs Kobo Libra decision that settles which e-reader actually handles Libby/OverDrive borrowing, EPUB files and long-term book ownership best before they buy.",
+ "h2_sections": [
+  {
+   "h2": "Kindle Paperwhite vs Kobo Libra: The Direct Answer for Library Lovers",
+   "h3_points": [
+    "Verdict in 3 lines: Kobo for one-tap Libby, Kindle for Amazon volume",
+    "Spec table: screen size, ppi, weight, waterproofing, storage, price band",
+    "Who should stop reading and just buy which"
+   ],
+   "purpose": "Satisfy the comparison query above the fold with a scannable answer plus hard specs so featured-snippet and AI-overview extraction is trivial."
+  },
+  {
+   "h2": "How Library Borrowing Actually Works on Each Device",
+   "h3_points": [
+    "Kobo Libra Colour + OverDrive built into the store; multiple library cards",
+    "Kindle Paperwhite + Libby 'Read with Kindle' (US-only, Amazon account delivery)",
+    "Return flows, hold queues, offline loans, Adobe DRM EPUB reality check"
+   ],
+   "purpose": "Explain the mechanism behind the recommendation — the real differentiator for this audience — and set correct regional expectations to prevent returns."
+  },
+  {
+   "h2": "Top Picks: Kindle Paperwhite Models and Their Kobo Equivalents",
+   "h3_points": [
+    "Kindle Paperwhite (12th gen) & Paperwhite Signature Edition vs Kobo Libra Colour",
+    "Budget lane: Kindle Paperwhite vs Kobo Clara BW / Clara Colour",
+    "Wildcard alternatives: Kobo Sage, PocketBook Era, Boox Page for open formats"
+   ],
+   "purpose": "Map every named product to a use case and price tier so affiliate links land on the right SKU instead of a generic 'best ereader' shrug."
+  },
+  {
+   "h2": "Key Buying Factors: Screen, Formats, Ecosystem Lock-In",
+   "h3_points": [
+    "7in Kaleido 3 color vs 6.8–7in mono Carta: contrast trade-off in plain terms",
+    "EPUB/PDF/CBZ native support vs Send-to-Kindle conversion and Calibre",
+    "Buttons, left-hand mode, audiobook pairing, battery weeks, repairability"
+   ],
+   "purpose": "Give the decision criteria that survive past launch-day hype, including honest downsides of color E Ink and Amazon's format walled garden."
+  },
+  {
+   "h2": "Common Mistakes When Choosing Between Kindle Paperwhite and Kobo",
+   "h3_points": [
+    "Assuming Libby-to-Kindle works outside the US or on all library titles",
+    "Buying color for novels; ignoring frontlight warmth and text crispness",
+    "Forgetting ads/Special Offers, region-locked stores, and non-transferable libraries"
+   ],
+   "purpose": "Pre-empt the top regret triggers and refund reasons, building trust and reducing affiliate return rates."
+  },
+  {
+   "h2": "Practical Setup Tips for Heavy Library Readers",
+   "h3_points": [
+    "Stack multiple library cards in Kobo; use holds + tags to build a queue",
+    "Calibre workflow: EPUB→Kindle, series metadata, sideloading over USB",
+    "Battery and comfort hacks: warm light schedules, airplane mode, case + strap"
+   ],
+   "purpose": "Deliver post-purchase utility that earns bookmarks, internal links to setup guides, and accessory affiliate opportunities."
+  }
+ ],
+ "faq_questions": [
+  "Can I borrow library books on a Kindle Paperwhite the same way I can on a Kobo Libra?",
+  "Is the Kobo Libra Colour a true Kindle Paperwhite equivalent or a different class of device?",
+  "Should I get the Kobo Clara BW instead of the Libra Colour if I only read black-and-white novels?",
+  "Does Kobo support EPUB and PDF without converting, and does Kindle need Calibre?",
+  "If I switch from Kindle to Kobo, do I lose the books I already bought?"
+ ],
+ "bottom_line_angle": "For library-first readers, the Kobo Libra Colour wins on borrowing friction and format freedom — native OverDrive, multiple cards, EPUB without conversion — while the Kindle Paperwhite remains the better buy for US-only Libby users who also live inside Amazon's cheaper, deeper catalog; pick by where your books come from, not by spec sheet, and choose Clara BW over Libra Colour if you never need color or page-turn buttons."
+}

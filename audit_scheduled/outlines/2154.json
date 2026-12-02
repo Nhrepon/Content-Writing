@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "cases",
+ "secondary_keywords": [
+  "best airflow pc cases",
+  "mesh front mid tower cases",
+  "pc cases for high airflow builds",
+  "mid tower cases with best cooling"
+ ],
+ "search_intent": "Commercial-investigation: builders want a ranked shortlist of airflow-first mid-tower PC cases plus the thermal, clearance and noise data needed to pick one for their GPU/CPU budget.",
+ "h2_sections": [
+  {
+   "h2": "Best Airflow PC Cases of 2026: Quick Answer Table",
+   "h3_points": [
+    "Top 7 picks at a glance",
+    "Price tier + fan count + GPU clearance",
+    "Who each case suits"
+   ],
+   "purpose": "Satisfy the instant-answer intent above the fold with a scannable comparison table and one-line verdicts."
+  },
+  {
+   "h2": "Why Airflow-First Cases Matter More Than Looks",
+   "h3_points": [
+    "Mesh vs glass front thermals",
+    "GPU hotspot and CPU delta explained",
+    "Fan curve noise trade-off"
+   ],
+   "purpose": "Explain the mechanism (intake restriction, static pressure, positive/negative pressure) so readers trust the ranking criteria."
+  },
+  {
+   "h2": "Our Top Mid Tower Cases, Tested and Ranked",
+   "h3_points": [
+    "Fractal Design North / Meshify 2",
+    "Lian Li Lancool 216 & III",
+    "Corsair 4000D Airflow, Phanteks XT Pro Ultra, Montech AIR 903 MAX"
+   ],
+   "purpose": "Deliver named-product reviews with pros/cons, measured temps and real build photos to earn affiliate clicks."
+  },
+  {
+   "h2": "How We Judge Cases: Buying Factors That Actually Change Temps",
+   "h3_points": [
+    "Front panel porosity and dust filters",
+    "GPU length, cooler height, radiator support",
+    "Cable routing, PSU shroud, front I/O"
+   ],
+   "purpose": "Give a transparent scoring rubric and a checklist readers can apply to any case not on the list."
+  },
+  {
+   "h2": "Budget vs Premium Cases: Where Extra Money Is Wasted",
+   "h3_points": [
+    "Sub-$80 value champs",
+    "When $150+ is justified",
+    "Included fans vs buying your own"
+   ],
+   "purpose": "Match price-sensitive and enthusiast segments; capture 'cheap airflow case' long-tail demand."
+  },
+  {
+   "h2": "Common Case-Buying Mistakes to Avoid",
+   "h3_points": [
+    "Glass-front traps and choked intakes",
+    "Ignoring GPU sag/clearance with 3.5-slot cards",
+    "Over-fanning and turbulence noise"
+   ],
+   "purpose": "Reduce returns and build regret; add E-E-A-T through experience-based warnings."
+  },
+  {
+   "h2": "Practical Setup Tips for Any Airflow Case",
+   "h3_points": [
+    "Intake/exhaust layout templates",
+    "Filter cleaning cadence and dust control",
+    "Fan curve tuning for quiet cooling"
+   ],
+   "purpose": "Post-purchase utility that boosts dwell time and internal links to fan/AIO guides."
+  }
+ ],
+ "faq_questions": [
+  "Are mesh front cases really cooler than tempered glass fronts?",
+  "How many fans do I need in a mid tower case for good airflow?",
+  "What case fits a 340mm GPU and a 360mm AIO?",
+  "Is the Corsair 4000D Airflow still worth buying in 2026?",
+  "Do dust filters restrict airflow enough to raise temperatures?"
+ ],
+ "bottom_line_angle": "For most 2026 builds, a mesh-front mid tower with two or three included 140mm intakes beats any glass-front showpiece on temps and noise per dollar — buy the Lancool 216 or 4000D Airflow class unless you specifically need dual-radiator room, and spend the savings on fans or storage rather than RGB."
+}

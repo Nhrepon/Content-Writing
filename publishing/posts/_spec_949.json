@@ -1,0 +1,23 @@
+{
+ "title": "Best Whole-Home Audio of 2026 (Sonos vs Bose vs Apple HomePod)",
+ "slug": "best-whole-home-audio",
+ "article": "articles/best-whole-home-audio.html",
+ "categories": [9],
+ "author": 21,
+ "tags": ["whole home audio", "sonos", "bose", "homepod"],
+ "meta": "We compared the best whole-home audio of 2026, from the Sonos Era 100 and Arc to the Bose Smart Soundbar 600 and Apple HomePod 2.",
+ "thumb": {
+   "id": 949,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Whole-Home Audio",
+   "highlight": "Sonos vs Bose vs HomePod",
+   "subtitle": "Multi-room, soundbars and smart speakers",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Multi-Room", "Sonos Era 100"],
+     ["\uD83D\uDCFB", "Best Soundbar", "Sonos Arc"],
+     ["\uD83C\uDFA7", "Best TV + Music", "Bose 600"],
+     ["\uD83D\uDCB0", "Best Smart Speaker", "HomePod 2"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

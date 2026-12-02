@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "portable power stations",
+ "secondary_keywords": [
+  "portable power stations for camping",
+  "portable power stations with solar panels",
+  "best portable power stations under $500",
+  "portable power stations amazon"
+ ],
+ "search_intent": "Campers want a shortlist of specific sub-$500 portable power stations that can actually run their gear, plus honest capacity/runtime math and solar-pairing advice before they buy.",
+ "h2_sections": [
+  {
+   "h2": "Best Portable Power Stations for Camping Under $500: Quick Answer",
+   "h3_points": [
+    "Top 5 at-a-glance table: capacity, watts, weight, price band",
+    "Best overall vs best value vs lightest carry",
+    "Who should skip the sub-$500 tier entirely"
+   ],
+   "purpose": "Satisfy the comparison shopper in the first screen with a scannable verdict table and clear category winners."
+  },
+  {
+   "h2": "How Portable Power Stations Work (and Why Watts Matter More Than Marketing)",
+   "h3_points": [
+    "Wh vs W: stored energy vs what it can run at once",
+    "LiFePO4 vs lithium-ion cycle life and cold-weather behavior",
+    "Inverter losses: expect ~85% usable capacity"
+   ],
+   "purpose": "Build the technical literacy needed to judge every pick and prevent the most common overspend/undersize error."
+  },
+  {
+   "h2": "The 5 Best Camping Power Stations Under $500, Tested by Use Case",
+   "h3_points": [
+    "Jackery Explorer 300 / EcoFlow River 3 for weekend tent trips",
+    "Anker SOLIX C300 & Bluetti AC70 for car camping and CPAP nights",
+    "Bluetti EB3A / Anker 521 as budget and ultralight picks"
+   ],
+   "purpose": "Deliver named-product depth with real specs, runtime examples, and tradeoffs mapped to distinct camping styles."
+  },
+  {
+   "h2": "Portable Power Stations With Solar Panels: What Actually Recharges in the Field",
+   "h3_points": [
+    "Real-world panel output vs rated watts (expect 50-70%)",
+    "MPPT input limits and matching a 100W folding panel",
+    "Multi-day off-grid math: daily draw vs daily harvest"
+   ],
+   "purpose": "Capture the high-intent solar long-tail and set realistic expectations about self-sustaining setups on a budget."
+  },
+  {
+   "h2": "Key Buying Factors: Sizing Your Station Before You Checkout",
+   "h3_points": [
+    "Build a watt-hour budget: phone, lights, fan, cooler, CPAP",
+    "Port mix, pass-through charging, UPS mode, app control",
+    "Weight, handle design, warranty length, and noise"
+   ],
+   "purpose": "Give readers a repeatable sizing method so they choose correctly rather than copying a pick blindly."
+  },
+  {
+   "h2": "Common Mistakes Campers Make With Portable Power Stations",
+   "h3_points": [
+    "Buying Wh without checking surge/inverter ceiling",
+    "Running a 12V fridge on AC instead of the DC port",
+    "Storing at 0%, leaving units in hot cars, trusting sale-price MSRPs"
+   ],
+   "purpose": "Preempt returns and disappointment while adding trust-building honesty competitors omit."
+  },
+  {
+   "h2": "Practical Tips: Packing, Charging, and Getting More Nights Per Charge",
+   "h3_points": [
+    "Charge from the car's 12V socket while driving between sites",
+    "DC-first rule, eco mode, and shutting off the inverter overnight",
+    "Airline/campground rules, cold-night insulation, storage at 60-80%"
+   ],
+   "purpose": "Extend value past purchase with actionable field habits that improve runtime and battery lifespan."
+  }
+ ],
+ "faq_questions": [
+  "What size portable power station do I need for a weekend camping trip?",
+  "Can a power station under $500 run a portable fridge or a CPAP machine overnight?",
+  "Are portable power stations with solar panels worth it, or should I just buy extra capacity?",
+  "How long do these power stations take to recharge from a wall outlet or car socket?",
+  "Is it cheaper to buy a portable power station on Amazon or direct from the brand?"
+ ],
+ "bottom_line_angle": "Under $500 you're buying 250-750Wh of LiFePO4 convenience, not off-grid independence — pick by your actual watt-hour budget and DC port needs, add a 100W panel only if you'll camp more than two nights, and ignore inflated 'was' prices."
+}

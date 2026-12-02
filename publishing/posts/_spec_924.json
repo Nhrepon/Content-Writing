@@ -1,0 +1,23 @@
+{
+ "title": "Home Assistant Green Review 2026: The $99 Plug-and-Play Local Hub",
+ "slug": "home-assistant-green-review",
+ "article": "articles/home-assistant-green-review.html",
+ "categories": [9],
+ "author": 5,
+ "tags": ["home assistant", "smart home hub", "local control", "review"],
+ "meta": "We tested the Home Assistant Green, the $99 local smart home hub, and compared it with the Yellow and the radio add-ons.",
+ "thumb": {
+   "id": 924,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Home Assistant Green",
+   "highlight": "Local Hub Review",
+   "subtitle": "Full local Home Assistant for $99 - honest review",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Value", "HA Green"],
+     ["\uD83D\uDD0C", "More Storage", "HA Yellow"],
+     ["\uD83E\uDDBE", "Best Radio", "Connect ZBT-2"],
+     ["\uD83D\uDCE6", "Budget Radio", "SkyConnect"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

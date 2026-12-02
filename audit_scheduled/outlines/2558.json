@@ -1,0 +1,74 @@
+{
+ "primary_keyword": "rechargeable batteries",
+ "secondary_keywords": [
+  "rechargeable batteries aa",
+  "rechargeable batteries with charger",
+  "rechargeable batteries for xbox controller",
+  "rechargeable batteries for solar lights"
+ ],
+ "search_intent": "Shoppers want a trustworthy, current shortlist of USB-C rechargeable AA batteries plus clear guidance on capacity claims, chargers, and device fit before buying.",
+ "h2_sections": [
+  {
+   "h2": "Best USB-C Rechargeable Batteries AA Picks for 2026 (Quick Answer)",
+   "h3_points": [
+    "Top overall: Paleblue Earth 1.5V USB-C AA (~1700mAh/2550mWh)",
+    "Budget pick: EBL / HiQuick USB-C AA 4-packs",
+    "Best AAA + bundle-with-charger options"
+   ],
+   "purpose": "Deliver the direct answer and named products above the fold for skim-and-buy intent."
+  },
+  {
+   "h2": "How USB-C Rechargeable Batteries Work (and Why mWh Beats mAh)",
+   "h3_points": [
+    "Internal Li-ion cell + buck converter to steady 1.5V",
+    "mWh vs mAh math: why '3000mAh' claims mislead",
+    "Flat voltage curve vs NiMH sag; low self-discharge"
+   ],
+   "purpose": "Explain the mechanism so readers can judge inflated capacity marketing themselves."
+  },
+  {
+   "h2": "Top Rechargeable Batteries With Charger: Tested Picks by Use Case",
+   "h3_points": [
+    "Xbox/controller: Paleblue, Tenavolts 1.5V Li-ion",
+    "Solar lights & outdoor: Eneloop Pro / LADDA NiMH instead",
+    "Multi-port USB-C cables vs dedicated NiMH smart chargers"
+   ],
+   "purpose": "Match real named products to the highest-volume use-case queries with honest trade-offs."
+  },
+  {
+   "h2": "Key Buying Factors: Capacity, Cycle Life, Cost per Charge",
+   "h3_points": [
+    "Real usable energy, cycle count (500-1000+), warranty",
+    "Price-per-cell and price in Bangladesh / import availability",
+    "Safety marks, charge time, LED indicators, storage temp"
+   ],
+   "purpose": "Give a decision framework covering specs, regional pricing, and safety."
+  },
+  {
+   "h2": "Common Mistakes to Avoid With Rechargeable Batteries",
+   "h3_points": [
+    "Mixing Li-ion 1.5V cells into series-only or high-drain devices",
+    "Trusting sudden cutoff (no low-battery warning) in controllers",
+    "Using them in smoke alarms, medical gear, or hot solar fixtures"
+   ],
+   "purpose": "Prevent returns and safety issues; builds trust and dwell time."
+  },
+  {
+   "h2": "Practical Tips to Make Rechargeable Batteries Last Longer",
+   "h3_points": [
+    "Charge every 3-6 months in storage; avoid full drains",
+    "Label and rotate matched sets; clean contacts",
+    "Travel, cold-weather, and emergency-kit routines"
+   ],
+   "purpose": "Actionable post-purchase value that earns links and repeat visits."
+  }
+ ],
+ "faq_questions": [
+  "Are USB-C rechargeable AA batteries as good as Eneloop NiMH?",
+  "Can I use USB-C rechargeable batteries in an Xbox controller?",
+  "Do USB-C rechargeable AA batteries work in solar lights?",
+  "Why do USB-C AA batteries list mWh instead of mAh?",
+  "How much do rechargeable batteries cost in Bangladesh, and are they worth importing?"
+ ],
+ "bottom_line_angle": "USB-C rechargeable AAs are genuinely convenient for controllers, toys, and travel kits, but their real capacity is lower than the label suggests and they cut off without warning — buy Paleblue-class cells for convenience, stick with Eneloop/LADDA NiMH for solar lights, high-drain gear, and anything safety-critical."
+}

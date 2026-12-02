@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Home Devices for RVs and Vans of 2026 (12V and Portable)",
+ "slug": "best-smart-home-devices-for-rvs-and-vans",
+ "article": "articles/best-smart-home-devices-for-rvs-and-vans.html",
+ "categories": [9],
+ "author": 18,
+ "tags": ["rv", "van", "12v", "off-grid"],
+ "meta": "We compared the best smart home devices for RVs and vans of 2026, from battery monitors and portable power to 12V fridges and roof fans.",
+ "thumb": {
+   "id": 959,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best for RVs and Vans",
+   "highlight": "12V and Portable",
+   "subtitle": "Power first - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Battery Monitor", "Victron SmartShunt"],
+     ["\uD83D\uDD0B", "Best Portable Power", "EcoFlow River 3"],
+     ["\uD83E\uDDCA", "Best 12V Fridge", "Dometic CFX3"],
+     ["\uD83C\uDF2C\uFE0F", "Best 12V Ventilation", "MaxxAir MaxxFan"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

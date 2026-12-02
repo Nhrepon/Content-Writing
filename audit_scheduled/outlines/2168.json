@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "handheld gaming pcs",
+ "secondary_keywords": [
+  "handheld gaming pcs compared",
+  "handheld gaming pcs ranked",
+  "handheld gaming pcs with oled",
+  "handheld gaming pcs 2026"
+ ],
+ "search_intent": "Shoppers researching handheld gaming PCs in 2026 want a head-to-head comparison of the ROG Ally and Legion Go (plus Steam Deck OLED and rivals) with real specs, performance trade-offs, pricing, and a clear recommendation for their use case.",
+ "h2_sections": [
+  {
+   "h2": "Best Handheld Gaming PCs of 2026: Quick Answer and Ranked Comparison",
+   "h3_points": [
+    "Top pick at a glance: ROG Ally X vs Legion Go 2 vs Steam Deck OLED",
+    "Ranked table: chip, screen, RAM, battery Wh, weight, price band",
+    "Who each device is actually for"
+   ],
+   "purpose": "Satisfy the direct-answer intent immediately with a scannable ranked table so featured-snippet and AI-overview traffic gets value above the fold."
+  },
+  {
+   "h2": "How Handheld Gaming PCs Work (and Why the Chip Isn't the Whole Story)",
+   "h3_points": [
+    "APU + shared memory: why Z2 Extreme / Ryzen Z1 tiers matter less than TDP",
+    "TDP watts, cooling, and sustained vs burst FPS",
+    "Windows 11 handhelds vs SteamOS: driver and shader-cache reality"
+   ],
+   "purpose": "Build topical authority and explain the mechanism behind benchmark gaps so readers can interpret specs instead of chasing marketing numbers."
+  },
+  {
+   "h2": "ROG Ally vs Legion Go Compared: Head-to-Head by Category",
+   "h3_points": [
+    "Display: 7in 120Hz LCD/VRR vs 8.8in high-res panel vs OLED contrast",
+    "Performance and thermals at 15W / 25W / turbo plugged-in",
+    "Ergonomics, detachable controllers, hall-effect sticks, software (Armoury Crate vs Legion Space)"
+   ],
+   "purpose": "Deliver the core comparison promised in the title with category-by-category verdicts and affiliate link placements per device."
+  },
+  {
+   "h2": "Handheld Gaming PCs With OLED and Other Top Picks Worth Buying",
+   "h3_points": [
+    "Steam Deck OLED and Lenovo Legion Go 2 OLED-class panels",
+    "Budget/value tier: base ROG Ally, Ayaneo and OneXPlayer alternatives",
+    "Emulation, cloud streaming, and docked-to-TV picks"
+   ],
+   "purpose": "Capture the 'with oled', 'list', and 'for sale' variants while widening the affiliate product set beyond two devices."
+  },
+  {
+   "h2": "Key Buying Factors: Battery, Screen, Storage, and Total Cost",
+   "h3_points": [
+    "Real-world battery runtime by game type, not Wh on paper",
+    "Storage/SSD upgradeability, microSD limits, RAM allocation to GPU",
+    "Accessories budget: dock, case, charger, controller — plus warranty and where to buy locally"
+   ],
+   "purpose": "Address commercial-investigation sub-intents including 'near me'/'for sale' by covering retail channels, bundles, and true all-in cost."
+  },
+  {
+   "h2": "Common Mistakes When Buying Handheld Gaming PCs",
+   "h3_points": [
+    "Buying peak-TDP benchmarks instead of handheld-mode FPS",
+    "Ignoring weight, grip comfort, and fan noise for long sessions",
+    "Expecting desktop settings at native resolution; skipping return-window testing"
+   ],
+   "purpose": "Reduce buyer's remorse and returns while adding trust signals and E-E-A-T-style honest caveats competitors omit."
+  },
+  {
+   "h2": "Practical Setup Tips to Get More FPS and Battery Life",
+   "h3_points": [
+    "Set per-game TDP profiles, FSR/XeSS upscaling, and frame caps",
+    "VRAM allocation, driver updates, and Windows debloat basics",
+    "Travel and couch setups: power banks, docks, streaming from your main PC"
+   ],
+   "purpose": "Serve post-purchase usage intent, extend dwell time, and create internal-link hooks to accessory and smart-home setup content."
+  }
+ ],
+ "faq_questions": [
+  "Is the ROG Ally or Legion Go better for most people in 2026?",
+  "Which handheld gaming PCs have OLED screens, and is OLED worth the extra cost?",
+  "How long does the battery actually last when playing demanding games?",
+  "Can handheld gaming PCs run Steam, Game Pass, and emulators without tweaking?",
+  "Should I buy a handheld gaming PC now or wait for the next chip generation?"
+ ],
+ "bottom_line_angle": "There is no single winner: the ROG Ally X wins on battery endurance and polished software, the Legion Go wins on screen size and versatility, and Steam Deck OLED wins on value and console-like simplicity — pick by whether you prioritize runtime, display, or hassle-free play, and buy only if you accept 720p–1080p medium settings rather than desktop-grade performance."
+}

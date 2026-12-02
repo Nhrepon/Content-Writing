@@ -1,0 +1,23 @@
+{
+ "title": "TP-Link Tapo P110M Review 2026: The $15 Matter Plug That Reports Power",
+ "slug": "tp-link-tapo-p110m-review",
+ "article": "articles/tp-link-tapo-p110m-review.html",
+ "categories": [9],
+ "author": 17,
+ "tags": ["tapo", "smart plug", "matter", "energy monitoring"],
+ "meta": "We tested the TP-Link Tapo P110M, a $15 Matter smart plug with energy monitoring, and compared it with Kasa, Amazon and Meross.",
+ "thumb": {
+   "id": 938,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Tapo P110M",
+   "highlight": "Matter Plug Review",
+   "subtitle": "Energy monitoring for $15 - honest tested review",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Tapo P110M"],
+     ["\uD83D\uDCB0", "Budget Matter", "Kasa EP25"],
+     ["\uD83D\uDCCA", "Best Energy Data", "Kasa KP125"],
+     ["\uD83C\uDFE0", "Best for Alexa", "Amazon Smart Plug"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

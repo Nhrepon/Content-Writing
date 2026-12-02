@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "smart switches neutral",
+ "secondary_keywords": [
+  "smart switches no neutral wire required",
+  "smart switches without neutral",
+  "do smart switches need a neutral wire",
+  "best smart switch for old house no neutral"
+ ],
+ "search_intent": "Homeowners with older wiring want to know whether smart switches need a neutral wire and which specific no-neutral models actually work reliably in their wall boxes.",
+ "h2_sections": [
+  {
+   "h2": "Do Smart Switches Need a Neutral Wire? The Short Answer",
+   "h3_points": [
+    "Neutral vs. ground vs. load: what each wire does",
+    "Why most Wi-Fi switches require neutral but some don't",
+    "Quick test: how to spot a neutral in your switch box"
+   ],
+   "purpose": "Answer the core query in the first 100 words with a clear yes/no plus the exception, capturing featured-snippet intent."
+  },
+  {
+   "h2": "How No-Neutral Smart Switches Work (and Why It Matters)",
+   "h3_points": [
+    "Power-stealing through the load and why LEDs flicker",
+    "Bypass capacitors, minimum wattage, and hub-based RF designs",
+    "3-way circuits, metal boxes, and multi-gang heat limits"
+   ],
+   "purpose": "Build technical trust and explain the trade-offs that drive returns, differentiating from thin listicles."
+  },
+  {
+   "h2": "Best Smart Switches With No Neutral Wire Required: 2026 Top Picks",
+   "h3_points": [
+    "Lutron Caseta Diva/Claro (no neutral, Smart Bridge hub)",
+    "Leviton Decora Smart No-Neutral DN6HD / D26HD with companion",
+    "Inovelli Blue Series, Enbrighten/Z-Wave no-neutral, Kasa KS230 kit + bypass"
+   ],
+   "purpose": "Deliver named, verifiable product recommendations mapped to use cases (dimmers, 3-way, Zigbee/Matter, budget) with affiliate placement."
+  },
+  {
+   "h2": "Smart Switches Neutral Wire Requirements: Buying Factors That Decide Compatibility",
+   "h3_points": [
+    "Protocol: Wi-Fi vs. Z-Wave/Zigbee/Caseta CLEAR Connect vs. Matter",
+    "Minimum load, dimmable bulb lists, and neutral-required add-ons",
+    "Box depth, gang count, 3-way/multi-location support, price per switch"
+   ],
+   "purpose": "Give a decision framework and comparison criteria so readers self-select the right SKU before clicking out."
+  },
+  {
+   "h2": "Common Mistakes When Installing Smart Switches Without a Neutral",
+   "h3_points": [
+    "Using ground as a neutral (unsafe and code-violating)",
+    "Skipping the bypass capacitor or ignoring minimum wattage",
+    "Buying neutral-only models like standard Kasa HS200 for old wiring"
+   ],
+   "purpose": "Prevent failed installs and returns; address high-volume pain points found in forums and reviews."
+  },
+  {
+   "h2": "Practical Tips for Retrofitting Older Homes",
+   "h3_points": [
+    "Kill the breaker, verify with a non-contact tester, photograph wiring",
+    "Pairing/hub setup order and fixing LED ghosting or flicker",
+    "When to pull a neutral or hire an electrician instead"
+   ],
+   "purpose": "Provide actionable installation and troubleshooting guidance that increases dwell time and satisfaction."
+  },
+  {
+   "h2": "No-Neutral vs. Rewiring: Cost, Effort, and Honest Trade-Offs",
+   "h3_points": [
+    "Per-switch cost math including hubs and bypass parts",
+    "Limits you accept: load minimums, fewer dimmer options",
+    "When a smart bulb or relay module is the better buy"
+   ],
+   "purpose": "Set realistic expectations and offer alternatives, reinforcing E-E-A-T and reducing buyer's remorse."
+  }
+ ],
+ "faq_questions": [
+  "Can I install a smart switch if there is no neutral wire in the box?",
+  "Do Lutron Caseta switches really work without a neutral?",
+  "Why does my no-neutral smart switch make LED bulbs flicker or glow when off?",
+  "Can I use the ground wire as a neutral for a smart switch?",
+  "Will a no-neutral smart switch work in a 3-way circuit?"
+ ],
+ "bottom_line_angle": "You don't need to rewire your house: Lutron Caseta is the most reliable no-neutral pick for most homes, Leviton's no-neutral Decora line is the best Wi-Fi/Matter alternative, and Inovelli suits smart-home tinkerers — but every no-neutral switch trades away some dimming range and low-load compatibility, so check your bulb wattage and box space before buying."
+}

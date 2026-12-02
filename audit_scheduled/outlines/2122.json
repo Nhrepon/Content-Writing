@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "mechanical keyboards gaming",
+ "secondary_keywords": [
+  "mechanical gaming keyboards under $100",
+  "mechanical gaming keyboards wireless",
+  "mechanical gaming keyboards 60",
+  "are mechanical keyboards better for gaming"
+ ],
+ "search_intent": "Commercial-investigation: a gamer who has heard Hall Effect boards are faster wants to know which magnetic-switch keyboard actually improves their play, what it costs, and whether the rapid-trigger hype is worth paying for.",
+ "h2_sections": [
+  {
+   "h2": "Best Mechanical Keyboards for Gaming in 2026: Quick Answer and Spec Table",
+   "h3_points": [
+    "Top pick overall + best value + best budget at a glance",
+    "Comparison table: switch type, polling rate, actuation range, price band",
+    "Who should skip Hall Effect entirely"
+   ],
+   "purpose": "Satisfy the skim-first buyer immediately with named winners and hard specs above the fold, reducing pogo-sticking."
+  },
+  {
+   "h2": "How Hall Effect Switches Work (and Why They Beat Old-School Mechanicals)",
+   "h3_points": [
+    "Magnet + sensor vs. metal contact leaf: no debounce delay",
+    "Adjustable actuation, Rapid Trigger, SOCD/Snap Tap explained",
+    "Where the latency gain is real vs. marketing math"
+   ],
+   "purpose": "Build topical authority and answer 'are mechanical keyboards better for gaming' with mechanism-level detail rather than hype."
+  },
+  {
+   "h2": "The Best Hall Effect Mechanical Keyboards for Gaming, Tested and Ranked",
+   "h3_points": [
+    "Wooting 80HE / 60HE v2 — software depth benchmark",
+    "Razer Huntsman V3 Pro TKL & SteelSeries Apex Pro Gen 3 — retail availability",
+    "Keychron Q1 HE / K2 HE, Meletrix Boog75, NuPhy Field75 HE — enthusiast picks"
+   ],
+   "purpose": "Deliver the affiliate core: differentiated mini-reviews with pros, cons, ideal user, and honest weaknesses per board."
+  },
+  {
+   "h2": "Budget and Wireless Picks: Mechanical Gaming Keyboards Under $100",
+   "h3_points": [
+    "Under $100: DrunkDeer A75/G65, Aula F75 HE, Madlions MAD60HE",
+    "Under $50 reality check: what you give up (polling, build, software)",
+    "Wireless HE options and why 2.4GHz beats Bluetooth for play"
+   ],
+   "purpose": "Capture the high-volume budget and wireless long-tails while setting truthful expectations on sub-$50 boards."
+  },
+  {
+   "h2": "Buying Factors That Actually Change Your Gameplay",
+   "h3_points": [
+    "Layout: 60% vs 65% vs TKL vs full-size for desk space and mouse swing",
+    "Polling rate, scan rate, and true end-to-end latency",
+    "Software quality, hot-swap support, keycaps, and warranty/RMA"
+   ],
+   "purpose": "Give a decision framework so readers self-select the right SKU instead of buying the most expensive one."
+  },
+  {
+   "h2": "Common Mistakes When Buying Mechanical Keyboards for Gaming",
+   "h3_points": [
+    "Assuming every 'magnetic' board has real Rapid Trigger",
+    "Chasing 8000Hz polling on a 144Hz monitor",
+    "Ignoring tournament rules on SOCD/Snap Tap and null-bind profiles"
+   ],
+   "purpose": "Prevent buyer's remorse, differentiate from spec-copying competitors, and earn trust that lifts conversion."
+  },
+  {
+   "h2": "Setup Tips: Tuning Actuation, Rapid Trigger, and Maintenance",
+   "h3_points": [
+    "Starting profiles: 0.3–0.5mm WASD, deeper for typing/chat",
+    "Per-game tuning for CS2, Valorant, Apex, and osu!",
+    "Firmware updates, calibration drift, lube/stabilizer basics"
+   ],
+   "purpose": "Add post-purchase utility that earns dwell time, backlinks, and repeat visits beyond the buying moment."
+  }
+ ],
+ "faq_questions": [
+  "Are Hall Effect keyboards actually better for gaming than regular mechanical keyboards?",
+  "What is the best mechanical gaming keyboard under $100 in 2026?",
+  "Is a 60% keyboard good for gaming, or will I miss the arrow keys and F-row?",
+  "Do wireless mechanical gaming keyboards add noticeable input lag?",
+  "Is Rapid Trigger or Snap Tap allowed in Valorant and Counter-Strike 2 tournaments?"
+ ],
+ "bottom_line_angle": "Hall Effect is a genuine upgrade for competitive shooters and rhythm games — but the win comes from adjustable actuation and Rapid Trigger, not the 8K polling sticker. Most players should buy a well-supported sub-$150 board like a DrunkDeer or Keychron HE and spend the savings on their mouse and monitor; only buy a Wooting if you'll actually use its software depth."
+}

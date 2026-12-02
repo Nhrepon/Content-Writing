@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Power Strips of 2026 (Kasa HS300 vs Tapo P316M vs Budget)",
+ "slug": "best-smart-power-strips",
+ "article": "articles/best-smart-power-strips.html",
+ "categories": [9],
+ "author": 14,
+ "tags": ["power strip", "smart plug", "energy monitoring", "buying guide"],
+ "meta": "We compared the best smart power strips of 2026, from the Kasa HS300 and Tapo P316M to budget picks, with surge and load notes.",
+ "thumb": {
+   "id": 939,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Smart Power Strips",
+   "highlight": "Multi-Outlet Picks",
+   "subtitle": "Kasa HS300 vs Tapo P316M vs budget",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Kasa HS300"],
+     ["\uD83D\uDD0C", "Best with Matter", "Tapo P316M"],
+     ["\uD83D\uDCB0", "Best Budget", "Kasa KP303"],
+     ["\uD83E\uDDFA", "Best Surge", "Geeni Surge Ultra"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

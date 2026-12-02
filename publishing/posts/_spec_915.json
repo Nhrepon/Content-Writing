@@ -1,0 +1,23 @@
+{
+ "title": "Anker Solix S2000 Review 2026: The 2kWh Portable Backup Tested",
+ "slug": "anker-solix-s2000-review",
+ "article": "articles/anker-solix-s2000-review.html",
+ "categories": [9],
+ "author": 5,
+ "tags": ["anker solix", "portable power", "home backup", "review"],
+ "meta": "We tested the Anker SOLIX S2000, a 2,010Wh portable station with a 1,500W inverter and a 10ms UPS switchover.",
+ "thumb": {
+   "id": 915,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Anker Solix S2000",
+   "highlight": "2kWh Portable Backup",
+   "subtitle": "1500W, 10ms UPS - tested as a home backup",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Anker S2000"],
+     ["\uD83D\uDCB0", "Best Budget", "Jackery 1000 V2"],
+     ["\uD83D\uDD0C", "Fast Charge", "EcoFlow DELTA 2 Max"],
+     ["\uD83D\uDCA1", "Tiny Backup", "Bluetti EB3A"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "bike batteries range",
+ "secondary_keywords": [
+  "best e-bike battery range extenders",
+  "how to increase electric bike battery range",
+  "e-bike battery watt hours explained",
+  "replacement e-bike battery compatibility"
+ ],
+ "search_intent": "Readers want to know which e-bike batteries and range extenders actually deliver more miles in 2026, how much real-world range they can expect from a given watt-hour capacity, and whether an aftermarket pack or second battery is safe and compatible with their bike.",
+ "h2_sections": [
+  {
+   "h2": "Best E-Bike Batteries and Range Extenders of 2026: Quick Answer",
+   "h3_points": [
+    "Top picks at a glance table",
+    "Real-world miles per Wh benchmark",
+    "Who should buy vs skip"
+   ],
+   "purpose": "Satisfy the direct-answer intent immediately with a scannable shortlist and honest range expectations before any deep explanation."
+  },
+  {
+   "h2": "How Bike Battery Range Actually Works: Watt-Hours, Voltage and Real Miles",
+   "h3_points": [
+    "Wh = volts x amp-hours math",
+    "15-25 Wh per mile typical draw",
+    "Why claimed range is inflated"
+   ],
+   "purpose": "Build the technical literacy readers need to compare packs and debunk marketing range claims, establishing topical authority."
+  },
+  {
+   "h2": "Top E-Bike Batteries and Range Extenders Tested and Compared",
+   "h3_points": [
+    "Bosch PowerMore 250 and PowerTube 750",
+    "Specialized Turbo Range Extender, Mahle SmartBike / Fazua Ride 60 packs",
+    "Universal options: EM3ev, Luna Cycle, Grin All-Axle setups"
+   ],
+   "purpose": "Deliver named-product recommendations segmented by drive system (Bosch/Shimano/Specialized vs hub-motor DIY) so readers find their exact match."
+  },
+  {
+   "h2": "Key Buying Factors: Compatibility, Cells, BMS and Safety Certification",
+   "h3_points": [
+    "Proprietary vs open-system connectors",
+    "Samsung/LG/Panasonic cells and UL 2849 / EN 15194",
+    "Weight, mounting and warranty trade-offs"
+   ],
+   "purpose": "Cover the decision criteria that prevent expensive or dangerous purchases, especially fire-safety certification after recent e-bike battery incidents."
+  },
+  {
+   "h2": "Common Mistakes That Kill Bike Battery Range (and Batteries)",
+   "h3_points": [
+    "Cheap unbranded packs and mismatched voltage",
+    "Storing at 100% or freezing temps",
+    "Over-relying on throttle and max assist"
+   ],
+   "purpose": "Address high-anxiety failure modes and cheap-pack risks, differentiating the article from pure product roundups."
+  },
+  {
+   "h2": "Practical Tips to Extend E-Bike Battery Range Today",
+   "h3_points": [
+    "Tire pressure, cadence and eco-mode strategy",
+    "Cold-weather insulation and 20-80% charging",
+    "Dual-battery switching and parallel wiring basics"
+   ],
+   "purpose": "Give free, immediately actionable range gains so the piece delivers value even to readers who never buy anything."
+  },
+  {
+   "h2": "Cost Per Mile: Is a Range Extender Worth It in 2026?",
+   "h3_points": [
+    "Price-per-Wh comparison across picks",
+    "Extender vs second full battery vs bigger pack",
+    "Degradation, cycle life and resale reality"
+   ],
+   "purpose": "Close the commercial-intent loop with transparent economics and affiliate-friendly comparison framing."
+  }
+ ],
+ "faq_questions": [
+  "How many miles can I really get from a 500Wh e-bike battery?",
+  "Can I add a range extender to any e-bike, or only certain brands?",
+  "Are aftermarket e-bike batteries safe, and what certification should I look for?",
+  "Does using a range extender void my e-bike warranty?",
+  "Should I buy a second battery or one larger-capacity pack?"
+ ],
+ "bottom_line_angle": "Most riders don't need a new battery — they need accurate Wh math and better assist habits; but if you genuinely ride past 40 miles, buy a brand-matched, UL-certified extender rather than a cheap universal pack, because compatibility and fire safety matter far more than headline capacity."
+}

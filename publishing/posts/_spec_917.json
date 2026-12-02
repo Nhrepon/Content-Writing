@@ -1,0 +1,23 @@
+{
+ "title": "Best Whole-Home Backup Batteries of 2026 (Tesla Powerwall 3 vs Anker vs EcoFlow)",
+ "slug": "best-whole-home-backup-batteries",
+ "article": "articles/best-whole-home-backup-batteries.html",
+ "categories": [9],
+ "author": 18,
+ "tags": ["home battery", "backup power", "solar", "buying guide"],
+ "meta": "We compared the best whole-home backup batteries of 2026, from the Tesla Powerwall 3 to Anker, EcoFlow, FranklinWH and Enphase.",
+ "thumb": {
+   "id": 917,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Home Backup Batteries",
+   "highlight": "Whole-Home Power Picks",
+   "subtitle": "Powerwall 3 vs Anker vs EcoFlow - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Installed", "Powerwall 3"],
+     ["\uD83D\uDD0B", "Most Expandable", "Anker E10"],
+     ["\uD83C\uDFE0", "Best Management", "FranklinWH"],
+     ["\uD83E\uDDF1", "Best Modular", "Enphase 5P"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

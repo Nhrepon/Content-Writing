@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "bluetooth transmitters old",
+ "secondary_keywords": [
+  "best bluetooth fm transmitter for old car",
+  "bluetooth fm transmitter with bass boost",
+  "how to connect bluetooth to car without aux",
+  "bluetooth fm transmitter static noise fix"
+ ],
+ "search_intent": "Owners of older cars without Bluetooth or aux inputs want a ranked, tested shortlist of FM transmitters that actually sound clean, plus clear guidance on picking one and eliminating static.",
+ "h2_sections": [
+  {
+   "h2": "Best Bluetooth Transmitters for Old Cars in 2026: Quick Answer",
+   "h3_points": [
+    "Top overall: Nulaxy KM18 / KM30 series",
+    "Best sound: Lencent / Roav SmartCharge F2 (Anker)",
+    "Budget pick under $20 vs. premium $40+"
+   ],
+   "purpose": "Deliver the direct answer above the fold with named products, price bands, and a one-line reason each wins so scanners convert immediately."
+  },
+  {
+   "h2": "How Bluetooth FM Transmitters Work in Older Cars (and Why Sound Quality Varies)",
+   "h3_points": [
+    "Phone → Bluetooth codec → FM carrier → car antenna",
+    "Why empty FM frequencies matter more than wattage",
+    "Cigarette-lighter power vs. USB-only models"
+   ],
+   "purpose": "Explain the signal chain so readers understand the physics behind static and can troubleshoot instead of returning the product."
+  },
+  {
+   "h2": "Top Bluetooth Transmitters for Old Cars: Tested Picks by Use Case",
+   "h3_points": [
+    "Nulaxy KM30 (bass boost + 3.1A dual USB charging)",
+    "Anker Roav SmartCharge F2 (auto frequency scan, app EQ)",
+    "Lencent T25 / IMDEN / COMSOON budget tier; Avantree Roadtrip for aux-equipped classics"
+   ],
+   "purpose": "Provide the affiliate core: 5-6 real named models with specs, pros/cons, ideal driver profile, and honest weaknesses."
+  },
+  {
+   "h2": "Key Buying Factors Before You Buy a Bluetooth Transmitter for an Old Car",
+   "h3_points": [
+    "Bluetooth 5.x, codec support, and mic/CVC noise cancelling",
+    "Voltage display, QC3.0/PD charging, fuse-safe draw",
+    "Display readability, knob vs. buttons, gooseneck flexibility"
+   ],
+   "purpose": "Give a decision framework mapped to real driving needs (calls, charging, night visibility) rather than spec-sheet fluff."
+  },
+  {
+   "h2": "Common Mistakes That Make Bluetooth FM Transmitters Sound Bad",
+   "h3_points": [
+    "Broadcasting on a crowded station like 88.1 or 107.9",
+    "Max phone volume + max transmitter gain = clipping",
+    "Cheap unregulated chargers introducing alternator whine"
+   ],
+   "purpose": "Pre-empt the top negative-review causes, reduce returns, and build trust through candid failure-mode coverage."
+  },
+  {
+   "h2": "Practical Setup Tips: Dialing In a Clean Signal in Any Old Car",
+   "h3_points": [
+    "Scan for dead air with the engine running, then lock it",
+    "Set phone at ~80%, transmitter mid, head unit to taste",
+    "Ground-loop isolator, antenna check, and when to switch to aux/cassette adapter"
+   ],
+   "purpose": "Actionable step-by-step tuning workflow that makes even a budget transmitter usable, boosting dwell time and satisfaction."
+  },
+  {
+   "h2": "When an FM Transmitter Isn't the Right Fix for Your Old Car",
+   "h3_points": [
+    "Cars with working aux or cassette decks",
+    "Head-unit swap vs. $25 dongle cost-benefit",
+    "Dense metro areas with no open FM spectrum"
+   ],
+   "purpose": "Honest counter-recommendation that captures adjacent intent and signals editorial integrity over pure commission chasing."
+  }
+ ],
+ "faq_questions": [
+  "Do Bluetooth FM transmitters work in any car with a cigarette lighter?",
+  "Why does my Bluetooth FM transmitter have static or buzzing, and how do I stop it?",
+  "Is a Bluetooth FM transmitter better than an aux or cassette adapter?",
+  "Can I take hands-free calls and charge two phones at the same time?",
+  "Will a Bluetooth FM transmitter drain my car battery if I leave it plugged in?"
+ ],
+ "bottom_line_angle": "For most pre-2005 cars, a $25-$40 Nulaxy or Anker Roav transmitter is the cheapest genuinely good upgrade — but sound quality depends far more on finding an empty FM frequency and setting sane volume levels than on which brand you buy; if your city's FM band is saturated or your car has an aux port, skip the transmitter entirely."
+}

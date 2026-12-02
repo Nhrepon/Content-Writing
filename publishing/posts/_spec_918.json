@@ -1,0 +1,23 @@
+{
+ "title": "Tesla Powerwall 3 vs Anker Solix E10: Which Backup Battery Wins?",
+ "slug": "tesla-powerwall-3-vs-anker-solix-e10",
+ "article": "articles/tesla-powerwall-3-vs-anker-solix-e10.html",
+ "categories": [9],
+ "author": 18,
+ "tags": ["powerwall", "anker solix", "home battery", "comparison"],
+ "meta": "We compared the Tesla Powerwall 3 and the Anker SOLIX E10 on capacity, output, solar input, expansion, warranty and installed cost.",
+ "thumb": {
+   "id": 918,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Powerwall 3 vs E10",
+   "highlight": "Head to Head",
+   "subtitle": "Tesla vs Anker - capacity, output and real cost",
+   "cards": [
+     ["\uD83D\uDD0B", "More Power", "Powerwall 3"],
+     ["\uD83E\uDDF1", "More Expandable", "Anker E10"],
+     ["\uD83C\uDFD7", "Built-in Solar", "Powerwall 3"],
+     ["\uD83D\uDCB0", "Hardware Value", "Anker E10"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

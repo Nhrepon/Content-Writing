@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "power supplies gaming",
+ "secondary_keywords": [
+  "best power supplies for gaming pc",
+  "power supplies for gaming pc",
+  "good power supplies for gaming pc",
+  "80 plus gold power supply for gaming"
+ ],
+ "search_intent": "Commercial-investigation intent: a gamer building or upgrading a PC wants a shortlist of reliable 80 Plus Gold PSUs with the right wattage and connectors, plus clear guidance on how to choose one without overpaying.",
+ "h2_sections": [
+  {
+   "h2": "Best Power Supplies for Gaming PCs of 2026: Quick Answer Table",
+   "h3_points": [
+    "Top 7 Gold-rated picks at a glance",
+    "Wattage, ATX 3.1 support, price tier",
+    "Best overall vs best value vs SFF"
+   ],
+   "purpose": "Satisfy the direct-answer need immediately with a scannable comparison table so readers get value before scrolling."
+  },
+  {
+   "h2": "Why Gold-Rated Power Supplies Matter for Gaming PCs",
+   "h3_points": [
+    "80 Plus Gold efficiency vs Bronze/Platinum",
+    "Transient spikes from RTX/Radeon GPUs",
+    "Heat, fan noise, and electricity cost math"
+   ],
+   "purpose": "Explain the technical 'why' behind the Gold rating and GPU transient loads to build trust and justify the recommendation criteria."
+  },
+  {
+   "h2": "How We Ranked These Power Supplies for Gaming Builds",
+   "h3_points": [
+    "OEM platform and capacitor quality",
+    "Cybenetics/80 Plus verification, warranty length",
+    "Cable count, 12V-2x6 safety, noise data"
+   ],
+   "purpose": "Establish transparent methodology and E-E-A-T signals that differentiate the listicle from thin affiliate roundups."
+  },
+  {
+   "h2": "Top Gold Power Supplies for Gaming PCs: Detailed Picks",
+   "h3_points": [
+    "Corsair RM850x / Seasonic Focus GX-850 ATX 3.1",
+    "be quiet! Pure Power 12 M 750W, MSI MAG A850GL",
+    "SFX picks: Corsair SF750, Cooler Master V SFX Gold"
+   ],
+   "purpose": "Deliver the core commercial payload with real named products, specs, pros/cons, and who each unit is actually for."
+  },
+  {
+   "h2": "Key Buying Factors: Wattage, Connectors, and Modularity",
+   "h3_points": [
+    "Wattage sizing by GPU tier (4070 to 5090)",
+    "ATX 3.1 / PCIe 5.1 and native 12V-2x6 cables",
+    "Fully modular vs semi, rail design, case clearance"
+   ],
+   "purpose": "Cover the decision criteria shoppers filter on, capturing long-tail queries about wattage and connector compatibility."
+  },
+  {
+   "h2": "Common Mistakes When Buying Power Supplies for Gaming",
+   "h3_points": [
+    "Buying watts instead of build quality",
+    "Reusing old cables or daisy-chained adapters",
+    "Cheap no-name units and fake efficiency badges"
+   ],
+   "purpose": "Address risk-averse searcher concerns and reduce returns/bad purchases while targeting mistake-based long-tails."
+  },
+  {
+   "h2": "Practical Setup Tips to Get the Most From Your PSU",
+   "h3_points": [
+    "Fan orientation, airflow, and dust filters",
+    "Seating 12V-2x6 fully; cable routing basics",
+    "Headroom for future GPU upgrades, warranty registration"
+   ],
+   "purpose": "Provide post-purchase utility that increases dwell time and supports internal links to build and cooling guides."
+  }
+ ],
+ "faq_questions": [
+  "How many watts do I need for a gaming PC in 2026?",
+  "Is 80 Plus Gold worth it over Bronze for gaming?",
+  "Do I need an ATX 3.1 power supply for an RTX 50-series GPU?",
+  "Are 750W power supplies enough for most gaming builds?",
+  "Which power supply brands are actually reliable?"
+ ],
+ "bottom_line_angle": "For most 2026 gaming builds, a quality 750W–850W 80 Plus Gold ATX 3.1 unit from a proven OEM is the sweet spot — buy for platform quality, native 12V-2x6 cabling, and a 10-year warranty rather than raw wattage, and only step up to 1000W+ for flagship GPUs or heavy overclocking."
+}

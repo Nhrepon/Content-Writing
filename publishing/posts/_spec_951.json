@@ -1,0 +1,23 @@
+{
+ "title": "Aqara Doorbell Camera G400 Review 2026: 2K, PoE and Local AI for $100",
+ "slug": "aqara-doorbell-camera-g400-review",
+ "article": "articles/aqara-doorbell-camera-g400-review.html",
+ "categories": [9],
+ "author": 4,
+ "tags": ["aqara", "g400", "doorbell", "review"],
+ "meta": "We tested the Aqara Doorbell Camera G400, a $100 wired doorbell with 2K, PoE, local AI and a local RTSP stream.",
+ "thumb": {
+   "id": 951,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Aqara Doorbell G400",
+   "highlight": "2K PoE Doorbell Review",
+   "subtitle": "Local AI and RTSP for $100 - honest review",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Aqara G400"],
+     ["\uD83D\uDD0C", "Best New Build", "G400 PoE Kit"],
+     ["\uD83E\uDD16", "Best for NVR", "Reolink PoE"],
+     ["\uD83D\uDCB0", "Best Budget", "Tapo D230"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

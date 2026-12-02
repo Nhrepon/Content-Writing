@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "obd scanners",
+ "secondary_keywords": [
+  "obd scanner for iphone",
+  "obd scanners at harbor freight",
+  "obd scanners amazon",
+  "obd scanners review"
+ ],
+ "search_intent": "Shoppers want a fast, trustworthy shortlist of Bluetooth OBD2 scanners that actually work with their phone and car, plus honest guidance on price tiers, app compatibility, and where to buy.",
+ "h2_sections": [
+  {
+   "h2": "Best OBD Scanners of 2026: Quick Answer Table",
+   "h3_points": [
+    "Top 6 picks by use case and price",
+    "iOS vs Android compatibility flags",
+    "Live data, ABS/SRS, and bidirectional support at a glance"
+   ],
+   "purpose": "Satisfy the immediate comparison intent above the fold with a scannable spec/price table and one-line verdicts."
+  },
+  {
+   "h2": "How Bluetooth OBD2 Scanners Actually Work (and What They Can't Read)",
+   "h3_points": [
+    "OBD2 port, ELM327 chipsets, and Mode $06 data",
+    "Generic powertrain codes vs manufacturer-specific ABS/airbag/transmission",
+    "Why 1996+ US cars are covered but pre-OBD2 and some EU diesels aren't"
+   ],
+   "purpose": "Build technical trust and set realistic expectations before readers spend money."
+  },
+  {
+   "h2": "Our Top OBD Scanners Reviewed: Real Products, Real Tradeoffs",
+   "h3_points": [
+    "BlueDriver ProSensor, OBDLink MX+ / CX, Veepeak OBDCheck BLE+",
+    "Autel MaxiAP AP200, Foxwell NT530, Launch X431 series",
+    "Budget clones vs genuine chips: connection drops and firmware risk"
+   ],
+   "purpose": "Deliver named-product depth with pros, cons, app costs, and who each pick is wrong for."
+  },
+  {
+   "h2": "Buying Factors That Matter More Than Price",
+   "h3_points": [
+    "Bluetooth LE vs classic BT vs Wi-Fi dongles for iPhone",
+    "App subscription traps and free-app pairings (Car Scanner, Torque Pro)",
+    "Vehicle coverage lookup, freeze-frame data, and update policy"
+   ],
+   "purpose": "Give a decision framework so readers can self-select instead of blindly copying the top pick."
+  },
+  {
+   "h2": "Where to Buy: Amazon, Harbor Freight, or Local Auto Parts Stores",
+   "h3_points": [
+    "Harbor Freight Bauer/Icon handhelds vs Bluetooth dongles",
+    "Amazon counterfeit and chipset-clone warning signs",
+    "Free code scans at AutoZone/O'Reilly vs owning a scanner"
+   ],
+   "purpose": "Capture 'for sale', 'near me', 'amazon', and 'harbor freight' commercial-investigation queries honestly."
+  },
+  {
+   "h2": "Common Mistakes That Waste Money or Misdiagnose Your Car",
+   "h3_points": [
+    "Clearing codes before diagnosing the root cause",
+    "Assuming a $20 dongle reads ABS or does relearns",
+    "Leaving cheap dongles plugged in and draining the battery"
+   ],
+   "purpose": "Reduce buyer's remorse and returns while signaling hands-on expertise."
+  },
+  {
+   "h2": "Practical Tips: Reading Codes Like a Technician",
+   "h3_points": [
+    "Log live data and fuel trims on a test drive",
+    "Cross-check P-codes with freeze-frame and pending codes",
+    "When to stop DIY and pay a shop diagnostic fee"
+   ],
+   "purpose": "Add post-purchase utility that earns dwell time, backlinks, and repeat visits."
+  }
+ ],
+ "faq_questions": [
+  "Do Bluetooth OBD2 scanners work with iPhone?",
+  "Can a cheap OBD2 scanner read ABS and airbag codes?",
+  "Is the Harbor Freight OBD scanner worth buying over a Bluetooth dongle?",
+  "Will an OBD2 scanner drain my car battery if I leave it plugged in?",
+  "Can I clear a check engine light and pass an emissions test?"
+ ],
+ "bottom_line_angle": "Most drivers only need a $30-$100 Bluetooth dongle with a solid app; pay more only if you genuinely need ABS/SRS or bidirectional tests, and never trust a code alone as a diagnosis."
+}

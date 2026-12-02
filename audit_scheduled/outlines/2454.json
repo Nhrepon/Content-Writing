@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "zigbee hubs",
+ "secondary_keywords": [
+  "zigbee hubs for home assistant",
+  "best zigbee 3.0 hub",
+  "are zigbee hubs universal",
+  "multiple zigbee hubs in one house"
+ ],
+ "search_intent": "Readers want a short, honest shortlist of Zigbee coordinators/hubs that work cleanly with Home Assistant (ZHA or Zigbee2MQTT), plus clarity on whether hubs are interchangeable and how many they need.",
+ "h2_sections": [
+  {
+   "h2": "Best Zigbee Hubs of 2026: Quick Answer Table",
+   "h3_points": [
+    "Top pick: SMLIGHT SLZB-06/06M PoE coordinator",
+    "Budget USB: Sonoff ZBDongle-E vs ZBDongle-P",
+    "Comparison table: chip, radio, price band, HA support"
+   ],
+   "purpose": "Satisfy the immediate 'which one do I buy' intent above the fold with a scannable verdict table and affiliate-ready product names."
+  },
+  {
+   "h2": "How Zigbee Hubs Actually Work (and Why Home Assistant Changes the Choice)",
+   "h3_points": [
+    "Coordinator vs router vs end device",
+    "Zigbee 3.0 mesh, channels and Wi-Fi overlap",
+    "ZHA vs Zigbee2MQTT vs vendor cloud hubs"
+   ],
+   "purpose": "Build the mental model that explains why a raw coordinator beats a locked cloud hub, and set up the buying criteria."
+  },
+  {
+   "h2": "The Best Zigbee Hubs for Home Assistant, Tested and Ranked",
+   "h3_points": [
+    "SMLIGHT SLZB-06M, Home Assistant Connect ZBT-1, Sonoff ZBDongle-E",
+    "Network/Ethernet picks: SLZB-06p7, TubesZB EFR32",
+    "When a Hubitat C-8 Pro or Aqara M3 still makes sense"
+   ],
+   "purpose": "Deliver the core review section with real named products, pros/cons, ideal user, and honest limitations per pick."
+  },
+  {
+   "h2": "Are Zigbee Hubs Universal? Compatibility Rules That Trip People Up",
+   "h3_points": [
+    "One coordinator per Zigbee network",
+    "Aqara/Tuya quirks and non-standard clusters",
+    "Matter bridges, Thread border routers ≠ Zigbee hubs"
+   ],
+   "purpose": "Directly answer the 'are zigbee hubs universal' query and prevent expensive compatibility mistakes."
+  },
+  {
+   "h2": "Key Buying Factors: Radio Chip, Placement, and Multiple Zigbee Hubs",
+   "h3_points": [
+    "EFR32MG21/MG24 vs CC2652P vs CC2652P7",
+    "USB extension cables, PoE placement, interference",
+    "Running multiple zigbee hubs on separate channels"
+   ],
+   "purpose": "Give a decision framework covering hardware, range, and scaling so readers can match a hub to their home size and device count."
+  },
+  {
+   "h2": "Common Mistakes When Setting Up Zigbee Hubs",
+   "h3_points": [
+    "Plugging the dongle straight into a USB 3.0 port",
+    "Migrating coordinators without a backup/restore plan",
+    "Too few routers, battery devices as mesh backbone"
+   ],
+   "purpose": "Reduce returns and frustration; capture long-tail troubleshooting intent and build trust through candid warnings."
+  },
+  {
+   "h2": "Practical Setup Tips for a Rock-Solid Zigbee Network",
+   "h3_points": [
+    "Channel 15/20/25 planning around 2.4GHz Wi-Fi",
+    "Pairing order: mains routers first, then sensors",
+    "Backups, OTA firmware, and when to add a second hub"
+   ],
+   "purpose": "Provide actionable post-purchase value that keeps readers on page and supports internal links to Home Assistant guides."
+  }
+ ],
+ "faq_questions": [
+  "Are Zigbee hubs universal, or do I need one per brand?",
+  "Can I run multiple Zigbee hubs with one Home Assistant instance?",
+  "Do I need a Zigbee hub if my devices support Matter or Wi-Fi?",
+  "Is the Sonoff ZBDongle-E or ZBDongle-P better for Zigbee2MQTT?",
+  "How many Zigbee devices can one hub handle before I need another?"
+ ],
+ "bottom_line_angle": "For Home Assistant users, skip consumer cloud hubs: an Ethernet/PoE coordinator like the SMLIGHT SLZB-06M is the best long-term buy, while a $25–$40 Sonoff dongle on a USB extension cable covers most homes — and no Zigbee hub is truly universal, so choose based on your software stack, not the brand logo."
+}

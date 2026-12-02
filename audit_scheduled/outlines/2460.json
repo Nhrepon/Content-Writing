@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "outdoor smart plugs",
+ "secondary_keywords": [
+  "outdoor smart plugs that work with alexa",
+  "outdoor smart plugs for christmas lights",
+  "outdoor smart plugs home assistant",
+  "outdoor smart plugs that work with google home"
+ ],
+ "search_intent": "Shoppers want a shortlist of genuinely weatherproof outdoor smart plugs they can buy now, with clear IP ratings, voice-assistant and Home Assistant compatibility, and guidance on safe outdoor use for lights, pumps and holiday decor.",
+ "h2_sections": [
+  {
+   "h2": "Best Outdoor Smart Plugs of 2026: Quick Comparison",
+   "h3_points": [
+    "Top 6 picks at a glance: price band, IP rating, protocol",
+    "Best overall / best budget / best for Alexa / best local-control",
+    "What 'weatherproof' actually certifies (IP44 vs IP65 vs IP66)"
+   ],
+   "purpose": "Satisfy the direct-answer intent in the first screen with a scannable comparison table and named winners so readers get value before scrolling."
+  },
+  {
+   "h2": "How Outdoor Smart Plugs Work and Why Weatherproofing Matters",
+   "h3_points": [
+    "Wi-Fi 2.4GHz vs Zigbee/Z-Wave vs Matter-over-Thread range realities",
+    "Gasketed housings, drain paths, UV-stable plastics and cold-weather limits",
+    "Relay amp ratings, resistive vs inductive loads, GFCI interaction"
+   ],
+   "purpose": "Build technical trust and explain the failure modes (water ingress, radio drop-off through exterior walls) that separate real outdoor units from indoor plugs in a bag."
+  },
+  {
+   "h2": "Top Picks Tested: Real Outdoor Smart Plugs Worth Buying",
+   "h3_points": [
+    "Kasa EP40A / TP-Link Kasa outdoor 2-outlet; Wyze Plug Outdoor; GE Cync Outdoor",
+    "Zigbee/local options: SONOFF S60/S26 outdoor-rated, Third Reality, Innr, Sylvania Smart+",
+    "Heavy-duty and multi-zone: Woods/WiOn, Feit Electric outdoor, Treatlife dual-outlet"
+   ],
+   "purpose": "Deliver the affiliate core with specific models, independent outlet control, measured Wi-Fi range notes, pros/cons and who each pick suits."
+  },
+  {
+   "h2": "Key Buying Factors: Alexa, Google Home, Home Assistant and Load Limits",
+   "h3_points": [
+    "Outdoor smart plugs that work with Alexa and Google Home without extra hubs",
+    "Home Assistant paths: Zigbee2MQTT/ZHA, local Tuya, Matter, ESPHome flashing",
+    "Amps/watts per outlet, LED driver inrush, timer/astronomical scheduling, energy monitoring"
+   ],
+   "purpose": "Match the ecosystem-specific long-tails and give a decision framework readers can apply to any model, including future-proofing via Matter."
+  },
+  {
+   "h2": "Using Outdoor Smart Plugs for Christmas Lights and Seasonal Displays",
+   "h3_points": [
+    "Daisy-chaining limits, LED string wattage math, and total-load headroom",
+    "Sunset/sunrise schedules, Alexa routines, multi-plug scene grouping",
+    "Cold-weather storage, off-season unplugging, Costco/warehouse-club seasonal bundles"
+   ],
+   "purpose": "Capture the highest-volume seasonal query with actionable setup guidance and honest notes on retail availability and multipack pricing."
+  },
+  {
+   "h2": "Common Mistakes That Kill Outdoor Smart Plugs",
+   "h3_points": [
+    "Mounting socket-up, submerging, or using an indoor plug in a 'weatherproof' box",
+    "Overloading with heaters/pumps and ignoring inductive-load ratings",
+    "Buying cloud-only 5GHz plugs, skipping GFCI outlets, blocking firmware updates"
+   ],
+   "purpose": "Prevent returns and safety issues while differentiating the article from thin listicles that ignore electrical code and load realities."
+  },
+  {
+   "h2": "Practical Setup Tips for Reliable Year-Round Use",
+   "h3_points": [
+    "Placement for signal: mesh nodes, outdoor APs, Zigbee router repeaters",
+    "Weatherproofing add-ons: drip loops, mounting height, silicone covers, cord strain relief",
+    "Maintenance cadence, labeling outlets, fallback manual control and outage recovery"
+   ],
+   "purpose": "Give post-purchase value that boosts dwell time and reduces support-style comments, plus natural internal-link hooks to mesh Wi-Fi and smart-home guides."
+  }
+ ],
+ "faq_questions": [
+  "Are outdoor smart plugs actually waterproof, or just water-resistant?",
+  "Which outdoor smart plugs work with Alexa and Google Home without a hub?",
+  "Can I use outdoor smart plugs with Home Assistant for fully local control?",
+  "How many strings of Christmas lights can one outdoor smart plug handle?",
+  "Do outdoor smart plugs need a GFCI outlet, and can they be left out all winter?"
+ ],
+ "bottom_line_angle": "Buy for the IP rating and the load rating, not the marketing word 'weatherproof': a two-outlet IP64/IP65 Wi-Fi plug like the Kasa EP40A is the right default for most patios and holiday lights, while Zigbee or Matter models are the smarter buy if you want local Home Assistant control and no cloud dependency — and no outdoor smart plug should ever run a heater, pump or submerged fixture."
+}

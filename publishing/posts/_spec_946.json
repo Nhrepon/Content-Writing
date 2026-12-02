@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Pet Doors of 2026 (SureFlap vs PetSafe vs Microchip)",
+ "slug": "best-smart-pet-doors",
+ "article": "articles/best-smart-pet-doors.html",
+ "categories": [9],
+ "author": 13,
+ "tags": ["pet door", "sureflap", "petsafe", "microchip"],
+ "meta": "We compared the best smart pet doors of 2026, from the SureFlap DualScan and PetSafe SmartDoor to collar-key and hands-free models.",
+ "thumb": {
+   "id": 946,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Smart Pet Doors",
+   "highlight": "SureFlap vs PetSafe",
+   "subtitle": "Microchip and collar-key doors - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "SureFlap DualScan"],
+     ["\uD83E\uDD67", "Best No-App", "SureFlap Microchip"],
+     ["\uD83D\uDC36", "Best for Dogs", "PetSafe SmartDoor"],
+     ["\uD83D\uDCB0", "Best Budget", "PetSafe Electronic"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

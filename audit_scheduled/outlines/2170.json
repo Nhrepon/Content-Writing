@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "retro handhelds",
+ "secondary_keywords": [
+  "retro handhelds that play ps2",
+  "retro handhelds comparison",
+  "retro handhelds 2026",
+  "retro handhelds uk"
+ ],
+ "search_intent": "Shoppers want a ranked, spec-verified shortlist of sub-$150 retro handhelds plus honest guidance on which emulation tiers (PS1/N64/Dreamcast/PSP/GameCube/PS2) each device actually handles before they buy.",
+ "h2_sections": [
+  {
+   "h2": "Best Retro Handhelds Under $150 in 2026: Quick Answer Table",
+   "h3_points": [
+    "Top 6 picks with price, chipset, screen",
+    "Highest console tier each one runs well",
+    "One-line 'buy this if' verdict per device"
+   ],
+   "purpose": "Satisfy the direct-answer intent above the fold with a scannable comparison table so readers get value in 10 seconds and stay for detail."
+  },
+  {
+   "h2": "How Emulation Actually Works on Cheap Retro Handhelds",
+   "h3_points": [
+    "SoC + GPU drivers matter more than RAM",
+    "Firmware layers: stock OS vs muOS, Knulli, ROCKNIX",
+    "Why 'supports PS2' rarely means 'plays PS2 well'"
+   ],
+   "purpose": "Build trust and topical depth by explaining the technical reality behind marketing claims, setting up the buying criteria section."
+  },
+  {
+   "h2": "Retro Handhelds Comparison: The Top Picks Tested by Console Tier",
+   "h3_points": [
+    "Anbernic RG35XX H / RG40XX V — best budget all-rounders",
+    "Retroid Pocket 4 Pro & Pocket Mini — PSP/GameCube sweet spot",
+    "Miyoo A30, TrimUI Smart Pro, Powkiddy RGB30 — niche shapes and screens"
+   ],
+   "purpose": "Deliver the core commercial payload with real named products, per-device strengths/weaknesses, and affiliate-ready differentiation instead of a generic list."
+  },
+  {
+   "h2": "Retro Handhelds That Play PS2: What $150 Really Buys",
+   "h3_points": [
+    "AetherSX2/NetherSX2 performance on Dimensity 900 vs Snapdragon",
+    "Games that run full speed vs games that don't",
+    "When to stretch the budget or buy used Android instead"
+   ],
+   "purpose": "Capture the high-intent long-tail query honestly, managing expectations and preventing returns while positioning a realistic upgrade path."
+  },
+  {
+   "h2": "Key Buying Factors: Screen, Controls, Battery and Where You Buy",
+   "h3_points": [
+    "4:3 vs 16:9 aspect ratio and integer scaling",
+    "Hall-effect sticks, d-pad quality, shoulder button feel",
+    "UK/EU import duties, warranty and AliExpress vs local stock"
+   ],
+   "purpose": "Cover decision-critical specs and regional purchase friction (retro handhelds uk) that competing roundups skip, improving conversion and dwell time."
+  },
+  {
+   "h2": "Common Mistakes Buyers Make With Retro Handhelds",
+   "h3_points": [
+    "Trusting preloaded ROM cards and stock microSD failures",
+    "Buying for GameCube/PS2 on an Allwinner/H700 chip",
+    "Ignoring community firmware support before purchase"
+   ],
+   "purpose": "Reduce buyer's remorse and add E-E-A-T-style experience signals; naturally targets reddit/discord community sentiment queries."
+  },
+  {
+   "h2": "Practical Setup Tips From the Retro Handhelds Community",
+   "h3_points": [
+    "Flash a fresh SanDisk/Samsung card, install muOS or Knulli",
+    "Per-core settings, shaders and save-state hygiene",
+    "Where to learn: r/SBCGaming, retro handhelds Discord servers, retrohandhelds.gg"
+   ],
+   "purpose": "Provide post-purchase utility that earns bookmarks, backlinks and repeat visits while organically covering discord/gg/reddit related searches."
+  }
+ ],
+ "faq_questions": [
+  "What is the best retro handheld under $150 in 2026?",
+  "Can any retro handheld under $150 actually play PS2 games?",
+  "Is the Anbernic RG35XX H better than the Miyoo Mini Plus or TrimUI Smart Pro?",
+  "Are retro handhelds legal to buy, and where do the games come from?",
+  "Where can I buy retro handhelds in the UK without import fees or long waits?"
+ ],
+ "bottom_line_angle": "Under $150 you can buy flawless 8-bit through PS1 emulation and solid N64/Dreamcast/PSP on the right chip — but true PS2 handheld gaming still sits above this budget, so pick your device by the highest console you actually plan to play, not by the box's claim."
+}

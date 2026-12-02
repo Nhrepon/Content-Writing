@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "whole home wifi",
+ "secondary_keywords": [
+  "whole home wifi system",
+  "whole home wifi 3-pack",
+  "whole home wifi extender",
+  "whole home wifi unifi"
+ ],
+ "search_intent": "Homeowners with large or multi-story houses want a ranked, spec-backed shortlist of mesh WiFi systems that actually eliminate dead zones, plus clear guidance on node count, placement, and whether to buy retail or rent from their ISP.",
+ "h2_sections": [
+  {
+   "h2": "Best Whole Home WiFi Mesh Systems of 2026: Quick Answer and Comparison Table",
+   "h3_points": [
+    "Top pick overall vs. best value vs. best for 5,000+ sq ft",
+    "Side-by-side table: coverage, WiFi standard, ports, price per node",
+    "Who each system is wrong for"
+   ],
+   "purpose": "Satisfy the immediate comparison intent above the fold with a scannable verdict table and named winners so readers get an answer in under 30 seconds."
+  },
+  {
+   "h2": "How Whole Home WiFi Actually Works (and Why Extenders Fail Big Houses)",
+   "h3_points": [
+    "Mesh nodes, one SSID, seamless roaming vs. repeater halving",
+    "Wireless vs. Ethernet vs. MoCA backhaul explained",
+    "Why square footage claims are marketing math"
+   ],
+   "purpose": "Build technical trust and explain the mechanism behind the recommendations, targeting informational sub-intent around extenders and mesh architecture."
+  },
+  {
+   "h2": "The 6 Best Whole Home WiFi Systems We'd Buy in 2026",
+   "h3_points": [
+    "TP-Link Deco BE63/BE85, ASUS ZenWiFi BT10, eero Max 7",
+    "Netgear Orbi 970 Series, Ubiquiti UniFi Dream Router + U7 Pro APs",
+    "Budget: Deco X55 3-pack and Wyze Mesh Router Pro"
+   ],
+   "purpose": "Deliver the core commercial payload with real named products, honest pros/cons, ideal home size, and affiliate-ready positioning per pick."
+  },
+  {
+   "h2": "Buying Factors That Matter More Than Speed Ratings",
+   "h3_points": [
+    "Node count and layout: when a 3-pack beats a 2-pack",
+    "Tri-band dedicated backhaul, 2.5GbE ports, Multi-Link Operation",
+    "Subscription paywalls, app control, Thread/Matter smart-home radios"
+   ],
+   "purpose": "Give a decision framework that filters the shortlist by home construction, ISP speed tier, device count, and smart-home ecosystem needs."
+  },
+  {
+   "h2": "ISP Whole Home WiFi vs. Buying Your Own: Verizon, Frontier, and Spectrum Compared",
+   "h3_points": [
+    "Monthly rental fees vs. 3-year retail ownership cost",
+    "Verizon Whole Home WiFi and Frontier Smart WiFi hardware limits",
+    "Bridge mode, double NAT, and keeping your fiber ONT"
+   ],
+   "purpose": "Capture branded long-tail queries and resolve the rent-vs-buy fork that most competitor articles ignore, with concrete cost math."
+  },
+  {
+   "h2": "Common Whole Home WiFi Mistakes That Create New Dead Zones",
+   "h3_points": [
+    "Too many nodes, daisy-chained hops, closet-hidden routers",
+    "Trusting DFS channels near airports and radar",
+    "Mixing brands or leaving legacy IoT on 2.4GHz-only SSIDs"
+   ],
+   "purpose": "Preempt returns and reader frustration by naming specific failure patterns, boosting dwell time and E-E-A-T credibility."
+  },
+  {
+   "h2": "Setup and Optimization Tips for Large Homes",
+   "h3_points": [
+    "Node placement rules: halfway points, open shelves, wired where possible",
+    "Running MoCA over existing coax or flat Cat6 along baseboards",
+    "Firmware cadence, band steering for smart bulbs, guest/IoT VLANs"
+   ],
+   "purpose": "Provide actionable post-purchase implementation steps that convert readers into confident buyers and earn links/bookmarks."
+  }
+ ],
+ "faq_questions": [
+  "How many mesh nodes do I need for a 4,000 square foot house?",
+  "Is a whole home WiFi system better than a WiFi extender?",
+  "Should I rent whole home WiFi from Verizon or Frontier instead of buying my own?",
+  "Do I need WiFi 7 for a whole home mesh system in 2026?",
+  "Can I use a mesh system with my existing ISP modem or fiber gateway?"
+ ],
+ "bottom_line_angle": "For most large homes, a tri-band WiFi 7 3-pack like the TP-Link Deco BE63 hits the sweet spot of coverage and cost; skip ISP rentals unless you value zero-effort support, and remember that one Ethernet or MoCA backhaul run improves performance more than upgrading to a pricier mesh kit."
+}

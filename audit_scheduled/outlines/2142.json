@@ -1,0 +1,84 @@
+{
+ "primary_keyword": "webcams twitch",
+ "secondary_keywords": [
+  "webcams for twitch streaming",
+  "best twitch webcams",
+  "webcams for xbox twitch streaming",
+  "1080p60 webcam for OBS"
+ ],
+ "search_intent": "Streamers want a short, trustworthy shortlist of webcams that deliver a genuinely clean 1080p60 facecam feed in OBS or console streaming, plus the settings and capture hardware needed to actually get that frame rate.",
+ "h2_sections": [
+  {
+   "h2": "Best Webcams for Twitch in 2026: Quick Answer Table",
+   "h3_points": [
+    "Top 5 picks with sensor, max mode, price band",
+    "Which ones truly do 1080p60 vs upscaled 30fps",
+    "Best value pick under $100"
+   ],
+   "purpose": "Satisfy the direct-answer intent above the fold with a scannable comparison table and one-line verdicts so readers can decide without scrolling."
+  },
+  {
+   "h2": "Why 1080p60 Matters for Your Twitch Facecam (and When It Doesn't)",
+   "h3_points": [
+    "Facecam crop size vs perceived resolution",
+    "Twitch bitrate budget: 6000 kbps split with gameplay",
+    "When 1080p30 or 720p60 is the smarter trade"
+   ],
+   "purpose": "Explain the technical reality behind 'clean feed' claims so readers understand the resolution/framerate/bitrate tradeoff before buying."
+  },
+  {
+   "h2": "Top Webcams for Twitch Streaming: Tested Picks and Real Alternatives",
+   "h3_points": [
+    "Elgato Facecam MK.2 and Facecam Pro: uncompressed vs 4K60",
+    "Razer Kiyo Pro Ultra, Logitech MX Brio, Insta360 Link 2",
+    "Budget: Logitech C922/C920 limits, NexiGo N930AF, Razer Kiyo X",
+    "Mirrorless upgrade path: Sony ZV-E10 II + Elgato Cam Link 4K"
+   ],
+   "purpose": "Deliver named-product depth with honest pros/cons, real 1080p60 capability notes, and a mirrorless option for readers ready to outgrow webcams."
+  },
+  {
+   "h2": "Webcams for Xbox Twitch Streaming: Console Setup That Actually Works",
+   "h3_points": [
+    "Xbox native Twitch app camera support and UVC limits",
+    "Lightstream Studio vs capture card + OBS routing",
+    "PS5 HD Camera caveat and Remote Play workaround"
+   ],
+   "purpose": "Capture the distinct console sub-intent with accurate platform limitations and two concrete workflows instead of vague advice."
+  },
+  {
+   "h2": "Key Buying Factors: Sensor, Lens, Low Light, and Software Control",
+   "h3_points": [
+    "Sensor size and f-stop for dim RGB-lit rooms",
+    "Fixed vs autofocus, FOV, and manual exposure lock",
+    "UVC plug-and-play, USB bandwidth, mount and privacy shutter"
+   ],
+   "purpose": "Give a decision framework readers can apply to any model, including specs manufacturers hide behind marketing terms."
+  },
+  {
+   "h2": "Common Webcam Mistakes That Ruin a Twitch Feed",
+   "h3_points": [
+    "Trusting '4K' boxes that cap at 30fps",
+    "Auto-exposure pumping and autofocus hunting on stream",
+    "USB hub bottlenecks, dropped frames, and backlight blowout"
+   ],
+   "purpose": "Pre-empt the failure modes that cause returns and bad streams, building trust through specificity."
+  },
+  {
+   "h2": "Practical Setup Tips for a Clean 1080p60 Facecam in OBS",
+   "h3_points": [
+    "OBS source settings: MJPEG/YUY2, resolution/FPS override",
+    "Key light placement, exposure lock, white balance, LUT/filter order",
+    "Framing, crop, and encoder priority for gameplay vs cam"
+   ],
+   "purpose": "Turn the purchase into results with copyable settings and lighting steps, extending dwell time and earning saves/shares."
+  }
+ ],
+ "faq_questions": [
+  "Do I really need a 1080p60 webcam for Twitch, or is 1080p30 enough?",
+  "What is the best budget webcam for Twitch streaming under $100?",
+  "Can I use a USB webcam to stream on Twitch from an Xbox Series X?",
+  "Is the Elgato Facecam worth it over a Logitech MX Brio or C920?",
+  "Why does my webcam look grainy or laggy in OBS even though it says 1080p60?"
+ ],
+ "bottom_line_angle": "For most Twitch streamers a locked-exposure 1080p60 webcam like the Elgato Facecam MK.2 plus one cheap key light beats any 4K webcam running at 30fps — spend on lighting and manual control before sensor megapixels, and only go mirrorless once your channel earns it."
+}

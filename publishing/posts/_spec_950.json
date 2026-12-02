@@ -1,0 +1,23 @@
+{
+ "title": "Best Privacy-First Voice Assistants of 2026 (Apple vs Home Assistant vs Local)",
+ "slug": "best-privacy-first-voice-assistants",
+ "article": "articles/best-privacy-first-voice-assistants.html",
+ "categories": [9],
+ "author": 27,
+ "tags": ["voice assistant", "privacy", "home assistant", "siri"],
+ "meta": "We compared the best privacy-first voice assistants of 2026, from Apple's on-device Siri to a Home Assistant local voice pipeline and offline DIY assistants.",
+ "thumb": {
+   "id": 950,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Private Voice Assistants",
+   "highlight": "Apple vs Home Assistant vs Local",
+   "subtitle": "On-device and offline voice - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Big-Brand", "Apple Siri"],
+     ["\uD83D\uDEE1\uFE0F", "Best Fully Local", "Home Assistant"],
+     ["\uD83D\uDD0C", "Best Offline DIY", "Rhasspy Style"],
+     ["\uD83D\uDCB0", "Best Alexa Privacy", "Amazon Alexa"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

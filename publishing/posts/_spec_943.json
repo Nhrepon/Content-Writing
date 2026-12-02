@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Soil Moisture Sensors of 2026 (Ecowitt vs Xiaomi vs Budget)",
+ "slug": "best-smart-soil-moisture-sensors",
+ "article": "articles/best-smart-soil-moisture-sensors.html",
+ "categories": [9],
+ "author": 23,
+ "tags": ["soil sensor", "ecowitt", "zigbee", "gardening"],
+ "meta": "We compared the best smart soil moisture sensors of 2026, from the Ecowitt WH51 and Xiaomi Mi Flora to budget Zigbee and Bluetooth picks.",
+ "thumb": {
+   "id": 943,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Soil Sensors",
+   "highlight": "Ecowitt vs Xiaomi",
+   "subtitle": "Moisture probes that actually help",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Ecowitt WH51"],
+     ["\uD83C\uDF31", "Best Budget Zigbee", "ThirdReality Gen2"],
+     ["\uD83C\uDF3A", "Best Bluetooth", "Xiaomi Mi Flora"],
+     ["\uD83D\uDCB0", "Best Beginner", "Govee Bluetooth"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

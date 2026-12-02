@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "cpu coolers",
+ "secondary_keywords": [
+  "cpu coolers for ryzen 7 9800x3d",
+  "cpu coolers with lcd screen",
+  "cpu coolers aio",
+  "cpu coolers for ryzen 7 7800x3d"
+ ],
+ "search_intent": "Shoppers comparing air towers and AIO liquid CPU coolers want a fast, noise-and-temperature-backed shortlist of specific models that fit their socket, case, and budget before buying.",
+ "h2_sections": [
+  {
+   "h2": "Best CPU Coolers of 2026: Quick Answer Table",
+   "h3_points": [
+    "Winner per category at a glance",
+    "Air vs AIO price, dBA, delta-T columns",
+    "Socket AM5/LGA1851 fit check"
+   ],
+   "purpose": "Satisfy the direct-answer intent in the first screen with a scannable comparison table so readers get picks without scrolling."
+  },
+  {
+   "h2": "How CPU Coolers Actually Work (and Why Noise Beats Peak Temps)",
+   "h3_points": [
+    "Heatpipes, fin stacks, static pressure",
+    "AIO pump, cold plate, radiator loop",
+    "Delta-T over ambient vs raw °C"
+   ],
+   "purpose": "Build technical trust and explain why a quieter cooler at equal temps is the better buy, framing the whole comparison."
+  },
+  {
+   "h2": "Top Air CPU Coolers Tested: Quiet Towers Under $120",
+   "h3_points": [
+    "Thermalright Peerless Assassin 120 SE / Phantom Spirit 120 EVO",
+    "Noctua NH-D15 G2 and NH-U12A",
+    "be quiet! Dark Rock Pro 5 low-profile clearance"
+   ],
+   "purpose": "Deliver named, real-product recommendations with measured noise-normalized results for the value-driven majority of searchers."
+  },
+  {
+   "h2": "Best AIO CPU Coolers With LCD Screens and 360mm Radiators",
+   "h3_points": [
+    "Arctic Liquid Freezer III Pro 360 value king",
+    "NZXT Kraken Elite 360 RGB / Corsair iCUE Link Titan 360 RX LCD",
+    "Lian Li Galahad II LCD screen software caveats"
+   ],
+   "purpose": "Capture the high-intent 'cpu coolers with screens' and 'cpu coolers aio' queries while honestly weighing display gimmicks against cooling gain."
+  },
+  {
+   "h2": "Buying Factors: Socket Fit, Case Clearance, and Ryzen X3D Thermals",
+   "h3_points": [
+    "Cooler height, RAM and GPU clearance",
+    "Ryzen 7 9800X3D / 7800X3D heat-density behavior",
+    "Warranty, pump lifespan, mounting hardware"
+   ],
+   "purpose": "Cover compatibility and platform-specific decision criteria that prevent returns and match long-tail CPU-specific searches."
+  },
+  {
+   "h2": "Common CPU Cooler Mistakes That Cost You Degrees",
+   "h3_points": [
+    "Radiator mounted below pump, air in loop",
+    "Overkill 360mm on a 65W chip",
+    "Ignoring fan curves and paste spread"
+   ],
+   "purpose": "Address post-purchase pain points and differentiate from thin affiliate listicles with genuinely useful troubleshooting insight."
+  },
+  {
+   "h2": "Practical Setup Tips for a Silent Build",
+   "h3_points": [
+    "BIOS fan curve and PWM hysteresis tuning",
+    "Push/pull vs single-fan radiator configs",
+    "Where to buy: Best Buy, Micro Center, online stock"
+   ],
+   "purpose": "Give actionable optimization steps plus local/retail buying guidance to capture 'near me' and 'best buy' intent variants."
+  }
+ ],
+ "faq_questions": [
+  "Is an AIO liquid cooler actually better than a good air cooler?",
+  "What CPU cooler should I use for a Ryzen 7 9800X3D?",
+  "Are CPU coolers with LCD screens worth the extra money?",
+  "How do I know if a CPU cooler will fit my case and RAM?",
+  "How loud is a 360mm AIO compared to a dual-tower air cooler?"
+ ],
+ "bottom_line_angle": "For most builders a $40-90 dual-tower air cooler matches or beats a 360mm AIO once you normalize for noise; pay more only for sustained high-wattage loads, tight cases, or because you genuinely want the LCD screen."
+}

@@ -1,0 +1,23 @@
+{
+ "title": "Best Local-Only Smart Home Hubs of 2026 (Home Assistant vs Hubitat vs SmartThings)",
+ "slug": "best-local-only-smart-home-hubs",
+ "article": "articles/best-local-only-smart-home-hubs.html",
+ "categories": [9],
+ "author": 5,
+ "tags": ["smart home hub", "home assistant", "hubitat", "local control"],
+ "meta": "We compared the best local-only smart home hubs of 2026, from Home Assistant Green and Hubitat to SmartThings, with privacy and reliability notes.",
+ "thumb": {
+   "id": 922,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Local-Only Hubs",
+   "highlight": "No-Cloud Smart Home",
+   "subtitle": "Home Assistant vs Hubitat vs SmartThings",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "HA Green"],
+     ["\uD83D\uDD0B", "Most Reliable", "Hubitat Elevation"],
+     ["\uD83D\uDCB0", "Best Budget", "SmartThings Station"],
+     ["\uD83D\uDD0C", "Best Expandable", "HA Yellow"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

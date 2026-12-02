@@ -1,0 +1,23 @@
+{
+ "title": "Best Smart Dimmers of 2026 (Lutron Caseta vs Leviton vs Kasa)",
+ "slug": "best-smart-dimmers",
+ "article": "articles/best-smart-dimmers.html",
+ "categories": [9],
+ "author": 9,
+ "tags": ["smart dimmer", "lutron", "leviton", "kasa"],
+ "meta": "We compared the best smart dimmers of 2026, from the Lutron Caseta and Leviton to Kasa and Feit, with neutral-wire and LED notes.",
+ "thumb": {
+   "id": 941,
+   "badge": "SMART LIFE HUBS",
+   "line1": "Best Smart Dimmers",
+   "highlight": "Lutron vs Leviton vs Kasa",
+   "subtitle": "Neutral-wire and LED notes - honest picks",
+   "cards": [
+     ["\uD83C\uDFC6", "Best Overall", "Kasa KS225"],
+     ["\uD83D\uDEE1\uFE0F", "Best No-Neutral", "Lutron Caseta"],
+     ["\uD83D\uDCA1", "Best LED", "Leviton D26HD"],
+     ["\uD83D\uDCB0", "Best Budget", "Feit Electric"]
+   ],
+   "footer": "smartlifehubs.com"
+ }
+}

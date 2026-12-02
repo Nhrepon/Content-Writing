@@ -1,0 +1,83 @@
+{
+ "primary_keyword": "smart bulbs work",
+ "secondary_keywords": [
+  "smart bulbs work with alexa",
+  "smart bulbs work with google home",
+  "smart bulbs work with apple homekit and siri",
+  "do smart bulbs work with any lamp"
+ ],
+ "search_intent": "Readers want to know which smart bulbs actually work straight out of the box without a separate hub or bridge, which voice ecosystem each one supports, and which specific model to buy for their lamps and Wi-Fi setup.",
+ "h2_sections": [
+  {
+   "h2": "Do Smart Bulbs Work Without a Hub? The Short Answer",
+   "h3_points": [
+    "Wi-Fi vs Zigbee vs Thread: who needs a bridge",
+    "Hub-free vs 'hub optional' marketing claims",
+    "Quick compatibility table: Alexa, Google, HomeKit, Matter"
+   ],
+   "purpose": "Answer the core query in the first 100 words with a clear yes/conditional verdict plus a scannable comparison table so featured-snippet and AI-overview traffic is satisfied immediately."
+  },
+  {
+   "h2": "How Hub-Free Smart Bulbs Actually Work",
+   "h3_points": [
+    "2.4GHz Wi-Fi direct-to-router connection explained",
+    "Bluetooth fallback and why range drops",
+    "Matter over Wi-Fi vs Matter over Thread border router"
+   ],
+   "purpose": "Build technical trust and pre-empt the two biggest failure points (5GHz-only networks and Thread border-router confusion) before readers reach the product list."
+  },
+  {
+   "h2": "Best Smart Bulbs That Work Without a Hub in 2026: Top Picks",
+   "h3_points": [
+    "LIFX A19 / LIFX Color 1100lm — best true hub-free Wi-Fi bulb",
+    "TP-Link Kasa KL135 & Tapo L535E — best budget Alexa/Google pick",
+    "Philips Hue White & Color (Bluetooth mode) + Nanoleaf Essentials Matter — best HomeKit/Siri options"
+   ],
+   "purpose": "Deliver the commercial payload with real named SKUs, honest pros/cons, price bands, lumen output and affiliate CTAs mapped to each ecosystem."
+  },
+  {
+   "h2": "Which Smart Bulbs Work With Alexa, Google Home, Siri and HomeKit?",
+   "h3_points": [
+    "Native skill vs Matter pairing vs HomeKit code",
+    "Bulbs that skip Apple Home entirely",
+    "Multi-ecosystem bulbs and multi-admin limits"
+   ],
+   "purpose": "Capture the four highest-volume related queries in one authoritative section and route readers to the right pick for their existing speaker or phone."
+  },
+  {
+   "h2": "Key Buying Factors Before You Buy",
+   "h3_points": [
+    "Base type, dimmer switches and enclosed fixtures",
+    "Lumens, CRI, tunable white range and colour accuracy",
+    "Router device limits, 5GHz band-splitting and local control"
+   ],
+   "purpose": "Cover the practical purchase criteria including 'do smart bulbs work with any lamp', reducing returns and boosting dwell time with decision-grade detail."
+  },
+  {
+   "h2": "Common Mistakes That Stop Smart Bulbs Working",
+   "h3_points": [
+    "Pairing on a merged 5GHz SSID",
+    "Leaving the wall switch or old dimmer on",
+    "Buying Zigbee-only bulbs assuming no hub needed"
+   ],
+   "purpose": "Address the top post-purchase complaints and negative-review themes, positioning the blog as the troubleshooter rather than just a listicle."
+  },
+  {
+   "h2": "Practical Setup Tips for Reliable Everyday Use",
+   "h3_points": [
+    "Split SSIDs and reserve DHCP IPs during setup",
+    "Group bulbs by room, not by fixture",
+    "Automations, schedules and firmware update habits"
+   ],
+   "purpose": "Give actionable post-purchase value that earns bookmarks, backlinks and internal links to router, smart-speaker and automation guides."
+  }
+ ],
+ "faq_questions": [
+  "Do smart bulbs work without a hub or bridge?",
+  "Do smart bulbs work with any lamp or light fixture?",
+  "Are there smart bulbs that work on 5GHz Wi-Fi?",
+  "Which smart bulbs work with Apple Home and Siri without extra hardware?",
+  "Do smart bulbs still work if the internet goes down or the wall switch is off?"
+ ],
+ "bottom_line_angle": "Yes — genuinely hub-free smart bulbs exist, but only Wi-Fi and Bluetooth models truly need nothing extra; LIFX is the safest all-round hub-free buy, Kasa/Tapo wins on price for Alexa and Google households, and Apple Home users should choose a Matter-over-Wi-Fi or Bluetooth HomeKit bulb rather than assume any Hue or Zigbee bulb will pair without a bridge or border router."
+}

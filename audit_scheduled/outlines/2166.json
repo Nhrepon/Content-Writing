@@ -1,0 +1,84 @@
+{
+ "primary_keyword": "gaming monitors console",
+ "secondary_keywords": [
+  "best gaming monitors for PS5",
+  "120Hz monitor for Xbox Series X",
+  "HDMI 2.1 gaming monitor for console",
+  "good gaming monitors for console under $300"
+ ],
+ "search_intent": "Console owners want a short, trustworthy list of monitors that actually unlock PS5/Xbox Series X|S features (4K 120Hz, VRR, HDR) at their budget, plus clear guidance on which specs matter and which are wasted money.",
+ "h2_sections": [
+  {
+   "h2": "Best Gaming Monitors for Console in 2026: Quick Answer Table",
+   "h3_points": [
+    "Top 7 picks by budget and use case",
+    "Price, panel, HDMI version, max console refresh",
+    "One-line 'buy this if' verdict per model"
+   ],
+   "purpose": "Satisfy the immediate comparison intent above the fold with a scannable spec/price table and affiliate-ready pick names."
+  },
+  {
+   "h2": "What Your Console Can Actually Output (and Why Most Gaming Monitors Waste It)",
+   "h3_points": [
+    "PS5 vs Xbox Series X vs Series S output ceilings",
+    "HDMI 2.1 bandwidth, DSC and the 4K120 trap",
+    "VRR, ALLM, HDR10 vs Dolby Vision support gaps"
+   ],
+   "purpose": "Build technical trust and explain the mechanism behind the recommendations so readers understand why cheap '165Hz' monitors cap at 60Hz on console."
+  },
+  {
+   "h2": "The Best Gaming Monitors for Console, Tested and Ranked",
+   "h3_points": [
+    "Best overall 4K 120Hz: Samsung Odyssey OLED G8 / LG UltraGear 27GR93U",
+    "Best value 1440p 120Hz: Gigabyte M27Q X, AOC Q27G3XMN mini-LED",
+    "Best premium OLED: Alienware AW2725DF / ASUS ROG Swift PG27UCDM",
+    "Best budget under $250: LG 27GP850-B, Dell G2724D"
+   ],
+   "purpose": "Deliver the core product reviews with real named models, measured strengths, honest weaknesses and who each one is wrong for."
+  },
+  {
+   "h2": "Key Buying Factors: Size, Resolution, Panel and Ports",
+   "h3_points": [
+    "27in 1440p vs 32in 4K at desk distance",
+    "IPS vs VA vs OLED vs mini-LED for HDR and burn-in",
+    "Port count, USB-C/KVM, speakers and headphone passthrough"
+   ],
+   "purpose": "Give a decision framework readers can apply to any listing, including new 2026 models not covered in the picks."
+  },
+  {
+   "h2": "Common Mistakes When Buying Gaming Monitors for Console",
+   "h3_points": [
+    "Trusting DisplayPort-only high refresh claims",
+    "Buying ultrawide or 240Hz+ for a 120Hz console",
+    "Ignoring HDMI cable rating, HDR peak nits and firmware VRR bugs"
+   ],
+   "purpose": "Prevent expensive returns and capture long-tail 'does X work with PS5' queries while reinforcing E-E-A-T."
+  },
+  {
+   "h2": "Setup Tips to Actually Get 120Hz, VRR and HDR Working",
+   "h3_points": [
+    "PS5/Xbox settings checklist and resolution test screen",
+    "Enable HDMI Enhanced/Deep Color, Game Mode, correct HDMI port",
+    "Console HDR calibration, black-level match, audio routing"
+   ],
+   "purpose": "Provide post-purchase practical value that earns dwell time, backlinks and reduces 'my monitor only does 60Hz' complaints."
+  },
+  {
+   "h2": "Monitor vs TV for Console Gaming: Which Should You Buy?",
+   "h3_points": [
+    "Input lag, size-per-dollar and couch vs desk reality",
+    "When a 42in LG C-series OLED beats any monitor",
+    "Hybrid setups: one screen for PC and console"
+   ],
+   "purpose": "Address the adjacent comparison intent honestly, keeping readers on-site instead of bouncing to a TV roundup."
+  }
+ ],
+ "faq_questions": [
+  "Do I need an HDMI 2.1 monitor to play PS5 or Xbox Series X at 120Hz?",
+  "Is 1440p 120Hz better than 4K 60Hz for console gaming?",
+  "Does the Xbox Series S benefit from a 4K gaming monitor?",
+  "Will an OLED monitor burn in from console HUDs and static menus?",
+  "Can I use a 240Hz or ultrawide gaming monitor with a PS5?"
+ ],
+ "bottom_line_angle": "For most console players a good 27-inch 1440p 120Hz IPS monitor around $250-$350 delivers 90% of the experience; pay up for 4K HDMI 2.1 or OLED only if you also game on PC or sit close enough to see it, and never buy a monitor whose headline refresh rate lives on DisplayPort your console can't use."
+}
